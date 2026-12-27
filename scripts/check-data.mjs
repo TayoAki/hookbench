@@ -43,6 +43,8 @@ for (const b of boards) {
       need(t?.lines.every((x) => b.hooks.some((h) => h.id === x && h.t === "v" && h.q)) && t?.shots.every((x) => b.hooks.some((h) => h.id === x && h.t === "s" && h.pic)), `${at2} should only use real opening lines, word for word, and first shots with a picture`);
       need(t && b.hooks.find((h) => h.id === t.lines[0])?.from === from[0] && t.shots[0] === p.s, `${at2} should start with the winning video's own opening`);
     }
+    if (p.fits) { const real = (l, t) => l?.length && l.every((x) => b.hooks.some((h) => h.id === x && h.t === t && (t === "s" ? h.pic : h.q)));
+      need(real(p.fits.lines, "v") && real(p.fits.shots, "s") && p.fits.lines.every((v) => real(p.fits.words?.[v], "w")), `${at}: "${p.title}" can only be mixed with real lines and shots from the reference videos`); }
     need(p.draft?.secs <= 60, `${at}: "${p.title}" runs over a minute, and longer videos hit half as often`);
     const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
     need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);

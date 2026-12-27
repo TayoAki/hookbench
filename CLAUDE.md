@@ -113,6 +113,14 @@ The person's own results are in their browser (`hookbench:me`, `hookbench:log`),
 - No clear difference: talking or not, how fast it cuts, bright or dark, food held up to the camera.
 - Not measured: value and calls to action. That needs transcripts from both hits and misses. YouTube started refusing requests after about 1,000 lookups in an hour, so collect slowly, over days, and stop when it says no.
 
+## The top 10
+
+The site scores every mix of a spoken line, words on screen, first shot and video, and lists the best 10. Put `fits` on each idea: `{lines, words, shots}`, the ids of the openings that make sense with it. `words` lists the words on screen for each spoken line, and they have to say the same thing as the line. Leave out any opening that promises something the video doesn't show. Only use real lines and shots from the reference videos.
+
+- The forecast only knows the topic, hook style, length and first shot, so many mixes tie. Ties go to pieces from bigger hits. That's a sensible order, not a tested one.
+- The list is what to test first. Never call its first place the best video.
+- Each pair of lines shows once per winning video, so the 10 aren't the same video with small changes to the shot.
+
 ## Drafts
 
 A draft shows what a planned video could look like: every shot, drawn, and played at the speed of the script. It sits on the video as `draft: { secs, shots: [...] }`. Each shot has:
