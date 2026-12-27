@@ -1,0 +1,20 @@
+{
+ "pov": "^pov\\b|\\bpov\\s*[:|]",
+ "when": "^when (you|the|your|a|my|i|it|we|they|someone)\\b",
+ "what/everything I": "^(what|everything|all the \\w+) i\\b",
+ "question": "\\?",
+ "with me": "\\bwith me\\b|\\bgrwm\\b",
+ "day in the life": "day in (the|my|a) life|come (to work|with me)|(day|night) (in|as) (a|the)",
+ "how to / how I": "^how (to|i|we|much|my|do)\\b",
+ "versus": "\\bvs\\.?\\b|versus|before (and|&) after",
+ "stop / never / mistake": "^(stop|never|don'?t)\\b|\\b(mistakes?|worst|avoid|stop doing)\\b",
+ "for someone": "\\b(for|to) my (husband|wife|boyfriend|girlfriend|kids?|son|daughter|mom|family|coworkers?|nurse)|^(packing|making) my (husband|wife|daughter|son)",
+ "nobody tells you": "nobody|no one|secrets?\\b|truth|wish (i|some)|things (they|i|you|nurses)|what (they|it)'?s? (really|don)",
+ "I / confession": "^i(['’]m|['’]ve|['’]ll|['’]d)?\\b",
+ "me (skit)": "^me\\b",
+ "number up front": "^\\$?\\d+|\\b\\d+ (things|ways|tips|reasons|signs|foods|meals|ingredient)",
+ "time stamps": "time.?stamp",
+ "money": "\\$\\s?\\d|\\bsalary|how much i make|paid\\b",
+ "calls out a viewer": "^(if you|to (the|those|anyone|all|every)|nurses|new grads?|hey|dear)\\b",
+ "part of a series": "\\bpart \\d|\\bep(isode)?\\.? ?\\d|\\bday \\d+"
+}

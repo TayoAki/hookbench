@@ -43,16 +43,27 @@ Put the same `norm` on `from` in any template made from the video. Never estimat
 
 ## Forecasts
 
-`public/data/odds.json` holds what real Shorts did against their creator's usual, grouped by the idea they match. The page replays them at the person's own size. To make one for a new board:
+`public/data/odds.json` holds seven small models. Each one gives the chance that a Short reaches some share of the creator's usual views (0.1x up to 10x). The page joins them up into odds, a typical result and a range. `scripts/forecast.js` makes and tests them.
 
-1. Get every Short from every creator on the board, flops included. Leave out the board's own videos, which were picked for doing well, and anything under 7 days old.
-2. For each idea, match past videos by what they're about, using words in the title. Give each creator at most 10 videos' worth of weight.
-3. Test it before you trust it: forecast each creator from the others, then compare what it said with what happened. Put the result in `test`. If it does no better than guessing, say so on the page.
-4. Group the same videos by hook style, and compare each style with the *same creators'* other videos, holding the topic constant. Shuffle the scores to see how good the best style looks by luck alone. Only list styles in `hooks` that beat that. `x` is how much the style multiplies views, pulled toward 1 when there's little data. Take each video's own hook effect out of its row, so the page can put any hook back in.
-5. For `bench`, use TikTok, the only place where saves and shares are public. Store the middle, top quarter and top tenth, per 1,000 views. Skip rate and retention are private to each creator, so they can only come from the person's own videos.
-6. Store scores, sizes and weights only. No titles, names, links or transcripts.
+To make one for a new board:
 
-Say plainly what it can't do. In the first test it couldn't tell which idea would be a 5x breakout.
+1. **Collect widely.** Run about 18 searches around the topic, then get every Short from every creator you find. Aim for 200 creators, flops included. Save it as `{creator: [[id, views, title], ...newest first]}` outside this repo.
+2. **Leave out the ones that would flatter it.** Put these in the skip list: every video a search turned up (search favors hits), the board's own videos, and anything under 7 days old.
+3. **Describe the topic** in `scripts/topics/<board>.json`: the two halves of the topic, and the words that mark each idea. Watch for words inside words. "eat" also matches "great".
+4. **Run it.** `node scripts/forecast.js creators.json scripts/topics/<board>.json scripts/topics/hooks.json skip.json > model.json`. If the videos are in a browser tab, paste the function there instead.
+5. **Read `test` first.** Each creator is forecast by models that never saw them. Compare `miss` with `missIfAverage`: if it isn't lower, the model does no better than guessing the average, so say so on the page. `picks` is how often a hit gets better odds than a miss, and 0.5 is a coin flip.
+6. **List a hook style in `pick` only if** its `luck` is under 0.02. With 18 styles, about one looks good by chance at 0.05.
+7. For `bench`, use TikTok, the only place where saves and shares are public. Store the middle, top quarter and top tenth, per 1,000 views. Skip rate and retention are private to each creator, so they can only come from the person's own videos.
+8. Store the models and counts only. No titles, names, links or transcripts.
+
+A change to the method stays only if it lowers `miss` on creators it hasn't seen. What's been tried so far:
+
+- Kept: account size, how spiky the last 20 views are, recent form, and the creator's own record with videos like this one.
+- Dropped: matching past videos by idea and copying their results (the first two versions). It looked fine on the creators it came from, and on new ones it was close to a coin flip.
+- Dropped: guessing saves from the caption. It predicts saves a little, but those guesses don't predict views.
+- After posting, a real save rate does help. In 452 TikToks, videos under 0.7x their creator's usual save rate hit 13 times in 100, and the rest 22.
+
+The person's own results are in their browser (`hookbench:me`, `hookbench:log`), and the page feeds them into the models. They aren't in this repo. If they share them in chat, use them, but don't commit them.
 
 ## Drafts
 

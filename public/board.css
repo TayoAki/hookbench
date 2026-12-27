@@ -127,3 +127,4 @@ dialog textarea{width:100%;min-height:270px;border:1.5px solid var(--rule);borde
 #panel dl.pay{margin:14px 0 0;grid-template-columns:60px 1fr;gap:6px 10px;font-size:15px}.pay dd b{font-weight:600}
 .race .three li{grid-template-columns:minmax(0,5fr) minmax(0,5fr) 40px 54px}.race .three .hd{min-height:26px;font-size:14px;color:var(--soft);font-weight:600}.race .hd span:nth-child(n+3){text-align:right}.race li>.sv{color:var(--soft);font-size:18px}
 @media(max-width:640px){.race .three li{grid-template-columns:minmax(0,1fr) 40px 50px}.race .three .hd span:nth-child(2){display:none}}
+.posted{border-top:1px solid var(--rule);margin-top:16px;padding-top:12px}.posted .res{margin:8px 0;padding-bottom:6px}.posted .res p{margin:2px 0 0}.posted .res .link{padding:0}#lf label{display:block;margin-top:14px}#lf input{width:160px;display:block}#lf p{margin:2px 0 6px}

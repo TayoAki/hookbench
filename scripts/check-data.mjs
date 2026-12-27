@@ -35,15 +35,19 @@ for (const b of boards) {
     need(flat(S.map((s) => s.say).join(" ")) === spoken(p.script), `${d} doesn't say the same words as its script`);
   }
 }
-// Forecasts: the counts have to match the rows, and no idea can point at a video plan that isn't there.
+// Forecasts: every model needs one number per input, and the odds have to fall as the bar rises.
 const odds = await read("odds");
-const count = (s) => s.split(";").reduce((n, g) => n + g.split(":")[1].split("/").reduce((m, q) => m + q.split("=")[1].split(",").length, 0), 0);
 for (const [id, o] of Object.entries(odds)) {
-  const b = boards.find((x) => x.id === id);
-  need(b, `odds: no board called ${id}`);
-  need(o.made && o.videos > 0 && o.creators > 0 && o.near && o.test?.length && count(o.mid) >= 100 && count(o.all) >= 300, `odds ${id}: something is missing`);
-  for (const h of o.hooks ?? []) need(h.id && h.name && h.x > 0.3 && h.x < 4 && h.hit && h.rest && new RegExp(h.test, "i"), `odds ${id}: hook style ${h.id} is missing something`);
-  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && i.like && i.creators > 0 && count(i.rows) === i.n && (!o.bench || o.bench.ideas[k]?.saves >= 0), `odds ${id}: idea ${k} doesn't add up`);
+  const b = boards.find((x) => x.id === id), at = `odds ${id}`;
+  need(b, `${at}: no board called ${id}`);
+  const inputs = 1 + o.hooks.length + o.topics.length + 3 + 2 + 4 + 2;
+  need(o.b.length === o.at.length && o.b.every((m) => m.length === inputs && m.every(Number.isFinite)), `${at}: every model needs ${inputs} numbers`);
+  need(o.at.every((t, i) => !i || t > o.at[i - 1]), `${at}: the marks in "at" should go up`);
+  for (const r of o.hooks) try { new RegExp(r, "i"); } catch { need(false, `${at}: a hook pattern doesn't work: ${r}`); }
+  for (const k of o.pick) need(k.id && k.name && o.hooks[k.at] && k.hit >= 0 && k.rest >= 0, `${at}: hook style ${k.id} is missing something`);
+  need(o.unseen > 0 && o.tested > 0 && o.record.length >= 3 && o.test.length >= 3 && o.test.every((t) => t.every((n) => n >= 0 && n <= 100)), `${at}: it needs a test on creators it didn't learn from`);
+  need(Number.isFinite(o.typical.skew) && Number.isFinite(o.typical.form) && Number.isFinite(o.typical.sd), `${at}: typical numbers are missing`);
+  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && o.topics.includes(k) && i.like && i.n > 0 && o.bench.ideas[k]?.saves >= 0, `${at}: idea ${k} doesn't add up`);
 }
 for (const t of templates) {
   need(LINK.test(t.from?.url) && t.from.vid && t.name && t.hear && t.read && t.see && t.cta && t.fmt && t.edit && t.topic && t.value && t.angle && t.when, `template ${t.id}: something is missing`);
