@@ -50,6 +50,18 @@ for (const b of boards) {
     need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);
     need(p.title && p.value && p.angle && p.cta && p.fmt && p.edit && p.script && ["edu", "story", "auth"].includes(p.type), `${at}: "${p.title}" is missing one of its seven parts or its script`);
     if (p.eps) need(p.eps.length && p.eps.every((e) => e.t && e.sum && /^CHARACTERS$/m.test(e.gen) && /No establishing shot/.test(e.gen)), `${at}: "${p.title}" has an episode without its characters or opening`);
+    // Short dramas: the "never" rules learned from flops, for everything a script can break. The rest (how often to post) is on the page.
+    if (b.kind === "drama") {
+      const WHO = /\b(she|he|her|his|him|they|my|me|i|girl|boy|man|woman|wife|husband|mom|dad|mother|father|grandma|grandmother|daughter|son|sister|brother|cousin|ceo|boss|owner|investor|chef|dishwasher|florist|mechanic|maid|waitress|bride|groom|family)\b/i;
+      for (const t of [p.title, ...p.eps.map((e) => e.up).filter(Boolean)]) {
+        need(t.length >= 20, `${at}: the title "${t}" is under 20 characters, and titles that short flop more`);
+        need(WHO.test(t), `${at}: the title "${t}" has no person in it, and those flop more`);
+        need(t.length <= 100, `${at}: the title "${t}" is over YouTube's 100 characters`);
+      }
+      need(b.hooks.find((h) => h.id === p.s)?.look?.two, `${at}: "${p.title}" opens on one person alone, and hits do that less`);
+      need(p.eps.length < 2 || p.eps.every((e) => e.up || p.eps[0].t === e.t || !p.mix), `${at}: "${p.title}" has an episode without its own title to post it as`);
+      for (const e of p.eps) need(e.neg && e.neg.split(",").length <= 26 && !/\bno\b/i.test(e.neg), `${at}: "${p.title}", episode "${e.t}" needs a negative prompt: a short list of things to keep out, without the word "no"`);
+    }
     if (!p.draft) continue;
     const d = `${at}: the draft of "${p.title}"`, S = p.draft.shots;
     need(S.length >= 4 && S[0].at === 0 && S.every((s, i) => !i || s.at > S[i - 1].at) && p.draft.secs > S.at(-1).at, `${d}: its shots are out of order or run past the end`);

@@ -1382,37 +1382,37 @@
    }
   },
   "parts": {
-   "pairs": 108,
-   "creators": 60,
-   "right": 61,
-   "checked": 14,
+   "pairs": 188,
+   "creators": 93,
+   "right": 57,
+   "checked": 24,
    "look": [
     {
      "k": "two",
      "name": "Two or more people",
-     "hits": 51,
-     "misses": 34,
-     "luck": 0.01,
-     "yes": 0.27,
-     "no": -0.2
+     "hits": 48,
+     "misses": 36,
+     "luck": 0.006,
+     "yes": 0.22,
+     "no": -0.16
     },
     {
      "k": "crowd",
      "name": "Others watching",
      "hits": 12,
-     "misses": 5,
-     "luck": 0.077,
-     "yes": 0.29,
-     "no": -0.03
+     "misses": 6,
+     "luck": 0.036,
+     "yes": 0.23,
+     "no": -0.02
     },
     {
      "k": "text",
      "name": "Words on the first frame",
-     "hits": 22,
+     "hits": 26,
      "misses": 31,
-     "luck": 0.049,
-     "yes": -0.3,
-     "no": 0.11
+     "luck": 0.121,
+     "yes": 0,
+     "no": 0
     }
    ],
    "length": {
@@ -1425,6 +1425,79 @@
     ],
     "luck": 0.078
    }
+  },
+  "dont": [
+   {
+    "k": "gap",
+    "say": "Never post twice within 6 hours.",
+    "why": "Drama videos posted within 6 hours of the last one hit 8 times in 100, against 25 (148 videos, 44 creators)."
+   },
+   {
+    "k": "remake",
+    "say": "Never remake a video that flopped.",
+    "why": "Remakes of a flop hit 13 times in 100, against 24 (380 videos, 60 creators). Change the idea instead. After one flop, the next video flops twice as often."
+   },
+   {
+    "k": "short",
+    "say": "Never use a title under 20 characters.",
+    "why": "Titles that short hit 17 times in 100, against 26 (217 videos, 37 creators)."
+   },
+   {
+    "k": "nobody",
+    "say": "Never write a title with no person in it.",
+    "why": "These flopped 21 times in 100, against 16 (1,907 videos, 101 creators). Say who it happened to."
+   },
+   {
+    "k": "alone",
+    "say": "Never open on one person alone.",
+    "why": "Two or more people were in the first frame of 48% of hits and 36% of misses (188 pairs)."
+   },
+   {
+    "k": "quiet",
+    "say": "Never go quiet for 5 days.",
+    "why": "The first video after a gap that long flopped 42 times in 100, against 24. That is only 48 videos, but nurse creators showed it too."
+   },
+   {
+    "k": "lean",
+    "say": "Never let an episode need the one before it.",
+    "why": "By episodes 9 to 14, a series gets about half of episode 1's views, so most viewers never saw the start."
+   }
+  ],
+  "threw": {
+   "say": "I put 80 flops next to 80 hits by the same creators and labeled them without knowing which was which. They looked almost the same, so none of these are rules:",
+   "at": [
+    [
+     "Words on screen",
+     33,
+     31
+    ],
+    [
+     "Dark picture",
+     18,
+     18
+    ],
+    [
+     "Title card or poster",
+     6,
+     4
+    ],
+    [
+     "Black bars",
+     9,
+     9
+    ],
+    [
+     "Nobody's face showing",
+     24,
+     21
+    ],
+    [
+     "Black or blank screen",
+     3,
+     3
+    ]
+   ],
+   "also": "Length, emojis, capitals, hashtags and sad stories made no clear difference either. Rules like \"never open on a black screen\" may still be good taste, but the flops don't prove them."
   },
   "batch": {
    "all": {
