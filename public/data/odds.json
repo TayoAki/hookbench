@@ -1348,6 +1348,18 @@
      "k3",
      "k7"
     ]
+   },
+   "wd1": {
+    "like": "weddings",
+    "kind": "k1",
+    "n": 937,
+    "creators": 91,
+    "hit": 13,
+    "rest": 12,
+    "luck": 0.352,
+    "kinds": [
+     "k1"
+    ]
    }
   },
   "picks": 64,
@@ -1498,6 +1510,64 @@
     ]
    ],
    "also": "Length, emojis, capitals, hashtags and sad stories made no clear difference either. Rules like \"never open on a black screen\" may still be good taste, but the flops don't prove them."
+  },
+  "run": {
+   "lo": 13,
+   "hi": 20,
+   "all": [
+    [
+     1,
+     17,
+     118
+    ],
+    [
+     4,
+     46,
+     90
+    ],
+    [
+     8,
+     72,
+     62
+    ],
+    [
+     12,
+     87,
+     51
+    ],
+    [
+     16,
+     92,
+     44
+    ]
+   ],
+   "small": [
+    [
+     1,
+     20,
+     53
+    ],
+    [
+     4,
+     43,
+     33
+    ],
+    [
+     8,
+     60,
+     17
+    ],
+    [
+     12,
+     76,
+     12
+    ],
+    [
+     16,
+     82,
+     10
+    ]
+   ]
   },
   "batch": {
    "all": {

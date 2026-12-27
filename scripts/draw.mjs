@@ -71,6 +71,17 @@ const beard = (c, mouth) => path("M61 136Q62 169 90 169T119 136Q115 146 104 143Q
 const harlanP = (face) => person({ top: "#22282b", trim: "#0f1416", hair: "short", hairC: "#77736e", badge: false, ...deep, face }) + path("M74 188L90 212L106 188L98 184H82z", "#fff") + path("M90 200l-12-7v14zM90 200l12-7v14z", "#0f1416") + beard("#8d8984", face === "angry" ? "M82 155q8-6 16 0" : "M82 153h16");
 const augustP = (face) => person({ top: "#fffaf0", trim: "#ddd3bf", hair: "short", badge: false, skin: "#6f4430", skinD: "#5c3725", face }) + path("M44 206L74 192L88 250V320H36z", navy) + path("M136 206L106 192L92 250V320H144z", navy) + beard("#241a18", "M82 151q9 7 17-1");
 const gown = (x, y, s = 1, r = 0) => at(x, y, s, path("M-16-34L-8-30Q0-22 8-30L16-34L14-4Q40 34 38 62Q0 74-38 62Q-40 34-14-4z", "#fffdf8") + path("M-14-4H14l1 6H-15z", "#e6dfd0") + line("M-12 14Q-22 38-22 62M4 14Q6 40 4 66M14 12Q26 36 24 62", "#e6dfd0", 2), r);
+// What the Dress Knew: the fitting room, three brides and their groom
+const bridal = () => fill("#f0d9d3") + [8, 66, 124].map((x) => rect(x, 22, 48, 150, "#c08a4e", 24) + rect(x + 4, 26, 40, 142, "#dcecee", 20) + line(`M${x + 12} 60l16-18M${x + 12} 84l26-28`, "#ffffff", 3)).join("") + rect(0, 236, 180, 84, "#c9958a");
+const sofaRow = crowd.bind(null, 168, "#b98a86", "#a97a76");
+const stage2 = oval(90, 268, 88, 20, "#fff7f2") + oval(90, 264, 88, 18, "#f7e4dc");
+const wite = { top: "#fffdf8", trim: "#e3d8ce", badge: false };
+const keiraP = (face) => person({ ...wite, hair: "tail", hairC: "#b5482a", skin: C.skin2, skinD: C.skin2D, face }), joyP = (face) => person({ ...wite, hair: "bun", skin: "#7a4a33", skinD: "#6a3f2b", face, neck: "round" }), hannahP = (face) => person({ ...wite, hair: "tail", hairC: "#17181c", skin: "#e2b48e", skinD: "#cd9d76", face });
+const elliotP = (face) => person({ top: "#7d8a90", trim: "#66737a", hair: "short", hairC: "#cfa35f", badge: false, skin: C.skin2, skinD: C.skin2D, face });
+const inesP = (face) => person({ top: "#23272b", trim: "#0f1416", hair: "bun", hairC: "#1a1413", badge: false, skin: "#c58a63", skinD: "#ad754f", face }) + line("M72 78L110 92", C.y, 4) + (face === "oh" || face === "shock" ? "" : line("M83 151q7 3 14 0", "#a3262a", 4.5));
+const roses = (x, y, s = 1, r = 0) => at(x, y, s, path("M-16 0L0 52L16 0z", "#dff0ea") + [[-12, -6], [0, -12], [12, -6], [-6, 2], [7, 2]].map(([a, b]) => dot(a, b, 8, C.r) + dot(a - 1, b - 2, 4, "#e2685a")).join(""), r);
+const scissors = (x, y, s = 1, r = 0) => at(x, y, s, line("M-7 0L9-46M7 0L-9-46", "#dfe7ea", 6) + `<circle cx="-10" cy="10" r="10" fill="none" stroke="${C.r}" stroke-width="5"/><circle cx="10" cy="10" r="10" fill="none" stroke="${C.r}" stroke-width="5"/>`, r);
+const ring = (x, y) => `<circle cx="${x}" cy="${y}" r="7" fill="none" stroke="${C.y}" stroke-width="3.5"/>` + path(`M${x - 5} ${y - 9}l5-7 5 7-5 5z`, "#e8fbff");
 const pen = (x, y, r = 30) => at(x, y, 1, rect(-3, -26, 6, 44, C.ink, 2) + path("M-3 18h6l-3 9z", C.y), r);
 
 const one2 = (bg, a, x = "") => bg + a + x;
@@ -276,6 +287,12 @@ const shots = {
   "rg1d": rickhouse() + guests() + at(-36, 62, 0.8, dessaP("angry")) + at(74, 66, 0.8, harlanP("flat")) + gown(92, 250, 0.85, -12) + arm(20, 300, 70, 248, { cut: 0.6, sleeve: navy, skin: deep.skin, w: 16 }),
   "rg1e": one2(rickhouse(), dessaP("flat"), arm(156, 312, 142, 214, { cut: 0.5, sleeve: navy, skin: deep.skin }) + mallet(142, 176, 1.25, 12) + dot(145, 212, 12, deep.skin)),
   "rg1f": rickhouse() + guests() + at(-38, 78, 0.76, dessaP("shock", 1)) + at(66, 50, 0.88, augustP("smile")),
+  "wd1a": bridal() + sofaRow() + at(38, 70, 0.46, keiraP("angry")) + at(108, 70, 0.46, hannahP("angry")) + at(73, 58, 0.48, joyP("angry")) + oval(114, 222, 78, 17, "#fff7f2") + oval(114, 218, 78, 14, "#f7e4dc") + at(-52, 74, 0.78, elliotP("shock")) + roses(74, 262, 0.85, 14),
+  "wd1b": one2(bridal() + sofaRow(), joyP("angry"), arm(150, 316, 158, 226, { cut: 0.6, sleeve: "#e3d8ce", skin: "#7a4a33" })),
+  "wd1c": one2(bridal(), inesP("flat"), arm(152, 314, 140, 236, { cut: 0.55, sleeve: "#0f1416", skin: "#c58a63" }) + scissors(140, 214, 1.15, 12)),
+  "wd1d": bridal() + sofaRow() + at(-36, 72, 0.78, keiraP("flat")) + at(74, 62, 0.8, elliotP("oh")) + arm(120, 300, 74, 256, { cut: 0.6, sleeve: "#66737a", skin: C.skin2, w: 16 }),
+  "wd1e": bridal() + stage2 + [[20, C.skin2, 150], [82, "#7a4a33", 116], [146, "#e2b48e", 150]].map(([x, c, y]) => arm(x, 330, x + 6, y, { cut: 0.45, sleeve: "#fffdf8", skin: c, w: 26 }) + ring(x + 6, y - 2)).join(""),
+  "wd1f": bridal() + rect(112, 14, 68, 230, "#9d4a4f") + line("M124 16v226M140 16v226M156 16v226M172 16v226", "#7f383d", 4) + at(-34, 70, 0.8, inesP("smile")) + at(78, 82, 0.74, elliotP("shock")) + book(36, 268, 0.95, -6),
   "dr8f": yard() + path("M0 320L70 206h40L180 320z", "#b79663") + truck(20, 116, 1.25) + line("M168 150v-60h-20", C.o, 7) + line("M148 90v50", C.ink, 4),
 };
 function many2(list, f) { return list.map((a) => f(...a)).join(""); }

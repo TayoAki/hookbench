@@ -3922,6 +3922,32 @@
      "crowd": 1,
      "text": 0
     }
+   },
+   {
+    "id": "v3b",
+    "t": "v",
+    "x": "What's this all about?",
+    "from": "e11",
+    "q": true
+   },
+   {
+    "id": "w3b",
+    "t": "w",
+    "x": "What's this all about?",
+    "from": "e11",
+    "q": true
+   },
+   {
+    "id": "s3w",
+    "t": "s",
+    "x": "A man walks into a full room, and everyone he has been lying to turns around at once",
+    "from": "e4",
+    "pic": "wd1a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
    }
   ],
   "strs": [
@@ -4070,9 +4096,232 @@
      "The groom"
     ],
     "from": "e3"
+   },
+   {
+    "id": "t3w",
+    "name": "The liar walks in, and it keeps getting worse",
+    "beats": [
+     "Three brides",
+     "Which one",
+     "The door",
+     "The excuse",
+     "The rings",
+     "The fourth"
+    ],
+    "from": "e3"
    }
   ],
   "plan": [
+   {
+    "id": "wd1",
+    "title": "I Met Two Other Brides at My Wedding Dress Fitting. We Had the Same Groom",
+    "topic": "Three brides meet at a dress fitting, and they have the same groom",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v3b",
+    "w": "w3b",
+    "s": "s3w",
+    "str": "t3w",
+    "value": "You understand it one second before he does, and then it gets worse",
+    "cta": "Cut on his face as the curtain opens",
+    "fmt": "Cinematic live action",
+    "edit": "Hold all three brides in one shot for a full second. A new face on every cut, and the rings in close-up. No music until the curtain moves.",
+    "keep": false,
+    "script": "THREE BRIDES\n[Elliot walks in with a bunch of roses. Three brides in three wedding dresses turn around on the round platform. Two families stare at him from the sofa]\nELLIOT: What's this all about?\nKEIRA: Say hello to your fiancée, Elliot.\n\nWHICH ONE\n[Joy looks at the other two]\nJOY: Which one?\n\nTHE DOOR\n[Elliot backs toward the door. Ines is standing in front of it with her scissors]\nINES: Three dresses. One groom. I checked twice.\n\nTHE EXCUSE\n[Elliot reaches for Keira]\nELLIOT: I can explain. Keira, honey.\nJOY: That's what he calls me.\n\nTHE RINGS\n[Keira holds up her ring. Joy and Hannah hold up theirs. All three are the same]\nKEIRA: Same ring, too. He bought in bulk.\n\nTHE FOURTH\n[Ines opens her order book and looks at Elliot over the top of it. Behind him, the changing room curtain moves]\nINES: There's a fourth dress, ladies.",
+    "draft": {
+     "secs": 29,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "wd1a",
+       "film": "Three brides turn around on the platform",
+       "say": "ELLIOT: What's this all about? KEIRA: Say hello to your fiancée, Elliot."
+      },
+      {
+       "at": 6,
+       "pic": "wd1b",
+       "film": "Joy looks at the other two",
+       "say": "JOY: Which one?"
+      },
+      {
+       "at": 9,
+       "pic": "wd1c",
+       "film": "Elliot backs toward the door",
+       "say": "INES: Three dresses. One groom. I checked twice."
+      },
+      {
+       "at": 14,
+       "pic": "wd1d",
+       "film": "Elliot reaches for Keira",
+       "say": "ELLIOT: I can explain. Keira, honey. JOY: That's what he calls me."
+      },
+      {
+       "at": 20,
+       "pic": "wd1e",
+       "film": "Keira holds up her ring",
+       "say": "KEIRA: Same ring, too. He bought in bulk."
+      },
+      {
+       "at": 25,
+       "pic": "wd1f",
+       "film": "Ines opens her order book",
+       "say": "INES: There's a fourth dress, ladies."
+      }
+     ]
+    },
+    "mix": {
+     "topic": "e6",
+     "value": "e3",
+     "cta": "e2",
+     "fmt": "e2",
+     "edit": "e2"
+    },
+    "test": {
+     "lines": [
+      "v3b",
+      "v37",
+      "v36"
+     ],
+     "shots": [
+      "s3w",
+      "s32",
+      "s37"
+     ],
+     "notes": {
+      "v3b": "Elliot says it as they all turn around. This is the main version.",
+      "v37": "Keira asks him as he walks in. Joy and Hannah wait for the answer too.",
+      "v36": "Keira says it when Joy steps onto the platform. Joy answers, \"So is mine.\" Then Elliot walks in.",
+      "s32": "The roses hit the floor in front of everyone.",
+      "s37": "Keira and Elliot, face to face."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v3b",
+      "v37",
+      "v36"
+     ],
+     "words": {
+      "v3b": [
+       "w3b"
+      ],
+      "v37": [
+       "w37"
+      ],
+      "v36": [
+       "w36"
+      ]
+     },
+     "shots": [
+      "s3w",
+      "s32",
+      "s37"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Same Groom",
+      "up": "I Met Two Other Brides at My Wedding Dress Fitting. We Had the Same Groom",
+      "sum": "A groom walks into the fitting room and finds three brides waiting for him. There is a fourth dress.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Elliot walks into the fitting room, and three brides in three wedding dresses turn around on the platform.\n\nCHARACTERS\nKEIRA, 28. A bride. Pale skin, long red curls, white strapless wedding dress.\nJOY, 33. A bride. Dark brown skin, short locs, white lace wedding dress with long sleeves.\nHANNAH, 30. A bride. Straight black hair, plain white satin wedding dress.\nELLIOT, 35. The groom. Sandy hair, gray suit, gold watch.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nElliot walks in with a bunch of roses. Three brides in three wedding dresses turn around on the round platform. Two families stare at him from the sofa.\n\nELLIOT: What's this all about?\n\nKEIRA: Say hello to your fiancée, Elliot.\n\nJoy looks at the other two.\n\nJOY: Which one?\n\nElliot backs toward the door. Ines is standing in front of it with her scissors.\n\nINES: Three dresses. One groom. I checked twice.\n\nElliot reaches for Keira.\n\nELLIOT: I can explain. Keira, honey.\n\nJOY: That's what he calls me.\n\nKeira holds up her ring. Joy and Hannah hold up theirs. All three are the same.\n\nKEIRA: Same ring, too. He bought in bulk.\n\nInes opens her order book and looks at Elliot over the top of it. Behind him, the changing room curtain moves.\n\nINES: There's a fourth dress, ladies.\n\nThe curtain opens. Cut on Elliot.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, the fourth bride's face, brides who look alike, empty sofa, fighting",
+      "alt": "“What are you doing? My wedding is tomorrow.” Keira says it when Joy steps onto the platform. Joy answers, \"So is mine.\""
+     },
+     {
+      "t": "I Built You First",
+      "up": "My Father Sold His Truck for My Wedding Dress and Told Everyone It Broke Down",
+      "sum": "The groom's mother wants a muddy truck towed. The bride's father has already sold it, and the dress explains why.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 2\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Cynthia bangs on the shop window at a muddy truck outside, and the bride's whole family turns around.\n\nCHARACTERS\nWILLA, 26. A bride. Light brown skin, long dark waves, white wedding dress with a full skirt.\nHANK, 61. Her father. Weathered skin, gray mustache, brown work jacket, cap in his hands.\nCYNTHIA, 59. The groom's mother. Pale skin, blond bob, camel coat, big sunglasses on her head.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nCynthia bangs on the shop window. A muddy old truck is parked outside. Willa turns around on the platform, and her family looks up from the sofa.\n\nCYNTHIA: Whose truck is this? Tow it now.\n\nWILLA: That's my dad's truck.\n\nHank turns his cap around in his hands.\n\nHANK: Not anymore.\n\nWILLA: You said it broke down.\n\nOutside, a man in overalls gets into the truck and drives it away. Hank watches it go.\n\nHANK: I said I'd be walking.\n\nInes ties a ribbon around the waist of the dress.\n\nINES: The balance was paid this morning. Cash.\n\nWilla looks down at the dress, and then at him.\n\nWILLA: Dad. You built that truck.\n\nHANK: I built you first.\n\nWilla steps off the platform and puts her arms around him. Cynthia takes the sunglasses off her head and finds her car keys.\n\nCYNTHIA: Hank. Can I drive you home?\n\nHank looks up. Cut on his face.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, a shiny new truck, a tow truck, price tags, Cynthia smiling at the start",
+      "alt": "“I told you to leave.” Cynthia says it to Hank when his boots leave mud on the floor."
+     },
+     {
+      "t": "Late Again",
+      "up": "My Boss Fired Me in My Wedding Dress. Then His Wife Walked Out in Hers",
+      "sum": "A boss storms into a bride's lunch hour to fire her. Then a curtain opens, and his own wife is in a wedding dress.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 3\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Brent storms into the fitting room and points at Nina on the platform, in front of her bridesmaids.\n\nCHARACTERS\nNINA, 27. A bride. Brown skin, black ponytail, white knee-length wedding dress.\nBRENT, 45. Her boss. Pale skin, thinning brown hair, blue suit, phone in his hand.\nSHEILA, 43. Brent's ex-wife. Pale skin, short silver-blond hair, ivory wedding dress, red shoes.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nBrent storms in with his phone in his hand and points at Nina on the platform. Her bridesmaids stop talking.\n\nBRENT: You're late again. This company isn't your playground.\n\nNINA: It's my lunch hour, Brent.\n\nBrent snaps his fingers at her.\n\nBRENT: Not anymore. You're fired.\n\nThe changing room curtain opens. Sheila steps out in an ivory wedding dress and red shoes.\n\nSHEILA: Brent?\n\nBRENT: Sheila? Why are you wearing that?\n\nSheila steps up onto the platform beside Nina.\n\nSHEILA: I'm getting married in June.\n\nBRENT: You're married to me.\n\nInes pins the back of the dress without looking up.\n\nINES: Not since Tuesday.\n\nSHEILA: I told you at dinner. You were working.\n\nBrent looks at his phone, and then at Sheila. Nina taps her wrist.\n\nNINA: You're late again, Brent.\n\nCut on Brent.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, Sheila before the curtain opens, a gray office, shouting faces, Brent in a wedding suit",
+      "alt": "“People like you don't get to make mistakes in front of me.” Brent says it to Nina in front of her bridesmaids."
+     },
+     {
+      "t": "Then She's My Sister",
+      "up": "My Daughter Recognized the Bride and Told Everyone the Truth About Her Dad",
+      "sum": "A little girl knows the bride, and her mother thinks the worst. The truth is twenty-four years old.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 4\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Rosie points at the bride on the platform, and every bridesmaid on the sofa turns to look.\n\nCHARACTERS\nDANA, 36. A customer. Brown skin, shoulder-length curls, green raincoat.\nROSIE, 6. Her daughter. Brown skin, two short braids, yellow dress.\nLENA, 24. A bride. Brown skin, long curls, white off-the-shoulder wedding dress.\nPAUL, 48. Dana's husband. Brown skin, gray at the temples, blue sweater, two bunches of flowers.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nRosie pulls on her mother's sleeve and points at Lena, the bride on the platform. The bridesmaids on the sofa turn to look.\n\nROSIE: I've seen her in our house before with Daddy.\n\nDana drops the dress bag she's holding.\n\nDANA: When was she in our house?\n\nLENA: You must be Dana.\n\nDana walks up to the platform.\n\nDANA: How do you know my name?\n\nLENA: He said he'd told you.\n\nDana starts to pull off her wedding ring.\n\nDANA: How long has this been going on?\n\nLENA: Twenty-four years. I'm his daughter.\n\nDana stops, with the ring halfway off. Paul walks in with two bunches of flowers and freezes. Rosie looks at Lena, and then at him.\n\nROSIE: Then she's my sister?\n\nCut on Dana's face.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, Paul before the last shot, kissing, Lena looking guilty, a second child",
+      "alt": "“What are you doing? My wedding is tomorrow.” Lena says it when Rosie touches her veil. Then Rosie stares at her."
+     },
+     {
+      "t": "In Case You Need to Leave",
+      "up": "My Father Sewed a Key Into My Wedding Dress in Case I Needed to Leave",
+      "sum": "The night before the wedding, a key falls out of the hem. The groom wants it.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 5\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Josie walks in on Ines cutting open the hem of her wedding dress, with her mother and the groom behind her.\n\nCHARACTERS\nJOSIE, 27. A bride. Pale skin, light brown braid, denim jacket over a white slip.\nBRADY, 32. The groom. Pale skin, neat blond hair, navy blazer.\nRUTH, 57. Her mother. Pale skin, gray-brown bun, long gray coat.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nJosie walks in with her mother and Brady behind her. Ines is cutting open the hem of her wedding dress on the table.\n\nJOSIE: What are you doing? My wedding is tomorrow.\n\nINES: Your father sewed this hem himself.\n\nJosie stops in front of the table.\n\nJOSIE: Dad died in March.\n\nInes shakes the hem. A small brass key drops onto the table.\n\nBRADY: What's that for?\n\nRUTH: His cabin. He never sold it.\n\nRuth picks up the key and puts it in Josie's hand.\n\nRUTH: He said, in case she needs to leave.\n\nBrady holds out his hand and snaps his fingers.\n\nBRADY: Leave what? Give me that.\n\nJOSIE: He never liked how you do that.\n\nJosie closes her fist around the key. She pulls off her engagement ring and drops it into his open hand.\n\nJOSIE: Here. You can hold this.\n\nBrady looks down at the ring. Cut.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, Brady touching anyone, a big ornate key, Josie wearing the dress, blood",
+      "alt": "“What's this all about?” Brady says it when he sees the open hem."
+     },
+     {
+      "t": "It Fits Me",
+      "up": "My Sister Tried On My Wedding Dress and Told Everyone the Truth About My Groom",
+      "sum": "Claire finds her sister in her wedding dress. It fits her sister perfectly, and that's the problem.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 6\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Claire walks in and finds her sister on the platform in her wedding dress, with the bridesmaids frozen on the sofa.\n\nCHARACTERS\nCLAIRE, 29. The bride. Pale skin, dark bob, red coat.\nROBIN, 32. Her older sister. Pale skin, long dark hair, white fitted wedding dress, a ring on a thin chain around her neck.\nDANIEL, 33. The groom. Pale skin, brown beard, gray sweater, tray of coffees.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nClaire walks in. Her sister Robin is on the platform in her wedding dress. The bridesmaids are frozen on the sofa.\n\nCLAIRE: What are you doing? My wedding is tomorrow.\n\nROBIN: Look at it, Claire. It fits me.\n\nClaire reaches for the zipper. Ines puts a hand on her arm.\n\nCLAIRE: Take it off.\n\nINES: It was never cut for you.\n\nClaire turns to Ines.\n\nCLAIRE: You measured me in June.\n\nINES: He called and changed the numbers.\n\nRobin looks at her sister in the mirror.\n\nROBIN: To mine. He still had them.\n\nCLAIRE: Why would Daniel have your size?\n\nRobin pulls the thin chain out of the dress. A ring hangs on it, the same as the one on Claire's finger.\n\nROBIN: Because he asked me first.\n\nDaniel walks in with a tray of coffees and stops. Cut on Claire.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, Daniel before the last shot, the dress tearing, slapping, Claire wearing white",
+      "alt": "“Where did you sleep last night?” Claire says it to Robin before she sees the dress in the mirror."
+     },
+     {
+      "t": "Every Saturday",
+      "up": "My Grandpa Was Thrown Out in Front of Everyone. He Was Paying for My Wedding Dress",
+      "sum": "A new salesman throws out an old man with a coin jar. The bride on the platform knows him.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 7\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Doug pushes the door open and points an old man with a coin jar back out to the street, while the bride's family watches.\n\nCHARACTERS\nCORA, 25. A bride. Dark brown skin, natural curls, white wedding dress with a long train.\nARTHUR, 84. Her grandfather. Dark brown skin, white beard, flat cap, brown cardigan, a glass coin jar.\nDOUG, 40. The new salesman. Pale skin, slicked hair, tight gray vest.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nDoug holds the door open and points an old man with a coin jar back out to the street. The family on the sofa looks up.\n\nDOUG: I told you to leave.\n\nARTHUR: It's Saturday. I always come Saturdays.\n\nDOUG: You never buy anything.\n\nCora turns around on the platform.\n\nCORA: Grandpa?\n\nArthur hides the jar behind his back.\n\nARTHUR: You weren't supposed to see me, sweetheart.\n\nInes takes the jar from him and sets it on the counter, beside a long row of empty ones.\n\nINES: Five dollars, every Saturday.\n\nCORA: For how long?\n\nARTHUR: Since the day you were born.\n\nInes pushes the full jar back across the counter to him.\n\nINES: It's been paid off since March.\n\nCORA: Then why do you still come?\n\nArthur looks at the sofa. Cora's little sister looks up at him.\n\nARTHUR: For your sister's.\n\nCut on Cora's face.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, Arthur falling, Doug pushing him, paper money, a modern card machine",
+      "alt": "“People like you don't get to make mistakes in front of me.” Doug says it when Arthur's coins spill across the floor."
+     },
+     {
+      "t": "Now Zip Me Up",
+      "up": "My Mom Put On a Wedding Dress at 68. I Tried to Stop Her in Front of Everyone",
+      "sum": "A daughter wants papers signed before her mother marries. The groom has already signed his.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 8\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Paula slaps a stack of papers down at her mother's feet on the platform, in front of all her mother's friends.\n\nCHARACTERS\nJUDITH, 68. A bride. Pale skin, short white hair, tea-length ivory wedding dress.\nPAULA, 43. Her daughter. Pale skin, brown bob, black pantsuit, a folder of papers.\nWALT, 72. The groom. Dark brown skin, white mustache, tweed jacket, hat in his hand.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nPaula slaps a stack of papers down on the platform, at the hem of her mother's wedding dress. Six older women on the sofa stop smiling.\n\nPAULA: Just sign it, Mom. It's for your own good.\n\nJUDITH: You want my house, Paula?\n\nPaula holds out a pen.\n\nPAULA: I'm protecting it. From him.\n\nWalt stands in the doorway with his hat in his hand.\n\nWALT: She's right. Sign it, Judy.\n\nJUDITH: Walt?\n\nWalt walks up to Paula.\n\nWALT: I signed mine this morning.\n\nPAULA: Signed what?\n\nHe puts a house key on a red ribbon in her hand.\n\nWALT: My house. It's yours now.\n\nPAULA: Why would you do that?\n\nWALT: So you'd know it's her I want.\n\nPaula looks at the key. Judith turns her back to her. The zipper of the dress is open.\n\nJUDITH: Now zip me up.\n\nPaula puts the pen down. Cut on her face.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, Walt looking rich, Judith looking frail, bare skin, a courtroom",
+      "alt": "“What are you doing? My wedding is tomorrow.” Judith says it when Paula steps on her hem."
+     },
+     {
+      "t": "She Made Your Lace",
+      "up": "My Father Threw a Stranger Out of My Wedding Dress Fitting. She Was My Mother",
+      "sum": "A father blocks the door. The woman outside made every inch of lace on the dress.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 9\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Ron blocks the door with his arm as a woman in a green coat tries to step inside, and the bridesmaids stand up to look.\n\nCHARACTERS\nABBY, 26. A bride. Pale skin, copper hair in a braid, white wedding dress with lace sleeves.\nRON, 58. Her father. Pale skin, gray crew cut, checked jacket.\nROSALIND, 52. The woman at the door. Pale skin, copper hair going gray, long green coat.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nRon blocks the door with his arm. A woman in a green coat is trying to step inside. The bridesmaids stand up to look.\n\nRON: I told you to leave.\n\nROSALIND: I did. Twenty-six years ago.\n\nAbby turns around on the platform.\n\nABBY: Dad, who is she?\n\nRON: Nobody. She has the wrong shop.\n\nInes lifts Abby's lace sleeve to the light. Rosalind has the same lace on her collar.\n\nINES: She made your lace.\n\nAbby looks from the sleeve to the collar.\n\nABBY: You said she was dead.\n\nRON: I said she was gone.\n\nRosalind doesn't step over his arm.\n\nROSALIND: He sent back every birthday card.\n\nAbby walks to the door in the wedding dress, lifts her father's arm out of the way and holds out her wrist.\n\nABBY: There's a button missing. Can you stay?\n\nCut on Rosalind's face.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, Rosalind inside the shop too early, a hug, a gravestone, photographs",
+      "alt": "“What's this all about?” Abby says it when she hears her father at the door."
+     },
+     {
+      "t": "One Stitch",
+      "up": "My Groom Lied in Front of Everyone. The Truth Was Inside My Wedding Dress",
+      "sum": "A groom can't say where he slept. The answer is in the hem.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 10\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Maya steps down from the platform in her wedding dress and stops Caleb at the door, in front of her bridesmaids.\n\nCHARACTERS\nMAYA, 29. A bride. Brown skin, long black hair, white wedding dress with a wide hem.\nCALEB, 31. The groom. Pale skin, brown stubble, sawdust on his work shirt, bandages on his fingertips.\nJUNE, 28. A bridesmaid. Dark brown skin, short curls, pink dress.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nMaya steps down from the platform in her wedding dress and stops Caleb at the door. Her bridesmaids lean forward on the sofa.\n\nMAYA: Where did you sleep last night?\n\nCALEB: At my brother's.\n\nJUNE: Your brother was at my place.\n\nMaya pulls a long white thread off his shirt. Caleb hides his hands behind his back.\n\nINES: Tell her, or I will.\n\nMaya pulls his hands out. Every fingertip has a bandage on it.\n\nCALEB: I slept here. On that floor.\n\nMAYA: With who?\n\nInes kneels and turns the hem of the dress inside out. Crooked blue stitches run all the way around it.\n\nINES: With that dress. The money ran out.\n\nMaya runs her thumb along the crooked stitches.\n\nCALEB: I only know one stitch.\n\nInes takes out her scissors to fix them. Maya covers the hem with her hand.\n\nMAYA: Leave them in.\n\nMaya kisses his bandaged fingers. Cut.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, blood, a second woman near Caleb, straight neat stitches, the hem shown early",
+      "alt": "“What are you doing? My wedding is tomorrow.” Maya says it when she catches Caleb holding scissors over her dress."
+     },
+     {
+      "t": "Lori",
+      "up": "My Mother-in-Law Insulted the Seamstress. Then Out Came Her Own Wedding Dress",
+      "sum": "The groom's mother says her own dress came from Paris. The old woman at the sewing machine remembers it differently.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 11\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Lorraine knocks the pincushion out of Ines's hand, and pins scatter across the floor in front of the whole family.\n\nCHARACTERS\nNELL, 27. A bride. Dark brown skin, long braids, white wedding dress with a high neck.\nLORRAINE ASH, 62. The groom's mother. Pale skin, blond bob, cream suit, pearls.\nPILAR VALE, 71. Ines's mother, who owns the shop. Light brown skin, silver braid, glasses on a chain, lilac cardigan.\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nLorraine knocks the pincushion out of Ines's hand. Pins scatter across the floor. The whole family on the sofa goes quiet.\n\nLORRAINE: People like you don't get to make mistakes in front of me.\n\nNELL: It was one pin, Lorraine.\n\nLorraine touches her pearls.\n\nLORRAINE: My own dress came from Paris.\n\nAt the back, the sewing machine stops. Pilar takes off her glasses.\n\nPILAR: It came from that back room.\n\nPilar unzips an old garment bag. Inside is a wedding dress from the eighties, with huge sleeves.\n\nPILAR: You never paid for it, Lori.\n\nLORRAINE: Nobody calls me Lori.\n\nPilar takes a broom from behind the door.\n\nPILAR: You swept our floor for a month.\n\nLorraine looks at the pins on the floor. Pilar holds out the broom, and Nell smiles for the first time.\n\nNELL: Go on, Lori.\n\nLorraine takes the broom. Cut.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, a modern dress in the bag, someone stepping on a pin, blood, Pilar laughing",
+      "alt": "“I told you to leave.” Lorraine says it to Ines after the pin."
+     },
+     {
+      "t": "Still Running",
+      "up": "I Told Everyone He Left Me at the Altar. My Wedding Dress Proved I Lied",
+      "sum": "Ines comes to work in yesterday's clothes and a man's coat. He brings back the sleeve she left behind.",
+      "gen": "WHAT THE DRESS KNEW\nEPISODE 12\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Ines sneaks in wearing a man's coat, and Pilar and a sofa full of brides are waiting for her.\n\nCHARACTERS\nINES VALE, 44. Bridal seamstress. Light brown skin, black hair pinned up with a pencil, dark red lipstick, black wrap dress, red pincushion on her wrist.\nPILAR VALE, 71. Ines's mother, who owns the shop. Light brown skin, silver braid, glasses on a chain, lilac cardigan.\nTOMAS, 47. The man who waited. Light brown skin, black hair going gray, open white shirt, dark coat.\n\nSCENE 1. THE FITTING ROOM, VALE BRIDAL. DAY.\n\nThree tall mirrors, a round platform and a long sofa for families.\n\nInes sneaks in at opening time, wearing a man's dark coat and holding her shoes. Pilar and a sofa full of brides are waiting for her.\n\nPILAR: Where did you sleep last night?\n\nINES: I'm forty-four, Mama.\n\nThe door opens behind her. Tomas walks in, his shirt half buttoned, with a torn lace sleeve in his hand.\n\nTOMAS: She forgot this.\n\nPILAR: You left my daughter at the altar!\n\nTomas looks at Ines. She closes her eyes.\n\nTOMAS: Is that what she told you?\n\nINES: Tomas. Don't.\n\nTomas walks to the old wedding dress in the window. It has only one sleeve.\n\nTOMAS: I was there. I waited four hours.\n\nPILAR: Then who tore the dress?\n\nInes puts her shoes down.\n\nINES: I did. On the fence. Running.\n\nTomas holds the torn sleeve against the shoulder of the dress. The edges match. He looks at her over it.\n\nTOMAS: Are you still running?\n\nInes takes a pin from her wrist and pins the sleeve on. Cut.",
+      "neg": "blurry, low quality, flicker, warped faces, extra fingers, extra limbs, duplicate people, faces changing between shots, clothes changing between shots, on-screen text, subtitles, logos, watermarks, title card, narrator, voice-over, crying, a whole dress in the window, kissing, nudity, an empty sofa, a wedding ring on Ines",
+      "alt": "“What's this all about?” Pilar says it when she sees the man's coat."
+     }
+    ],
+    "season": {
+     "title": "What the Dress Knew",
+     "run": true,
+     "who": "Ines sews wedding dresses, and every dress that comes into her fitting room has something hidden in it. Each episode is a whole story with a new bride, so nobody needs to have seen the last one."
+    }
+   },
    {
     "id": "rg1",
     "title": "My Father Caught Me in Another Man's Shirt. Then He Handed Me a Wedding Dress",
@@ -5491,6 +5740,6 @@
    }
   ],
   "note": "Every story here is original. Only the opening lines are quoted, word for word, from the videos on the board.",
-  "rev": 5
+  "rev": 6
  }
 ]
