@@ -263,15 +263,19 @@ let dr=null;
 function openDraft(id){const p=planOf(id);if(!p?.draft)return;const S=p.draft.shots;dr={p,S,t:0,on:false,last:0,cur:-1};$('#dft').textContent=p.title;
  $('#dfn').innerHTML=`${p.draft.secs} seconds, ${S.length} shots. ${esc(p.fmt)}.${drifted(p)?` <b>You've changed the script since this was drawn.</b>${MINE?' <button class="link" data-new>Ask for a new draft</button>':''}`:''}`;
  $('#dfs').innerHTML=S.map((s,i)=>{const c=src(s.ref?.id);return`<li><img src="${shotAt(s)}" alt="" width="46" height="62"><time>${mmss(s.at)}</time><div><button class="f" data-s="${i}">${esc(s.film)}</button><p>${fill(s.say)}</p>${c?`<button class="link" data-r="${i}">See ${esc(c.who)}'s, ${mmss(s.ref.at)}</button>`:''}</div></li>`}).join('');
- real(null);tick3();if(!$('#draft').open)$('#draft').showModal();$('#draft').scrollTop=0}
-function real(i){const s=i==null?null:dr.S[i];pause();$('#reel').hidden=!!s;$('#dfp').textContent=s?'Back to the draft':'Play';$('#dfm').hidden=!!s;screen3.show(s?src(s.ref.id):null);$('#dfs').querySelectorAll('li').forEach((l,n)=>l.classList.toggle('seen',n===i));if(s){dr.t=s.at;dr.cur=-1;tick3();screen3.seek(s.ref.at)}}
-function tick3(){const{S,p}=dr,i=S.findLastIndex(s=>s.at<=dr.t),s=S[i];if(i!==dr.cur){dr.cur=i;$('#rp').src=shotAt(s);$('#rp').alt=s.film;$('#rc').textContent=s.clock||'';$('#rt').textContent=s.title?hook(p.w)?.x||'':'';$('#rg').textContent=s.tag||'';$('#rs').textContent=s.say;$('#rs').className=s.say.length>62?'sm':'';$('#rm').className=s.mark||'';$('#rm').innerHTML=s.mark?`<svg viewBox="0 0 24 24"><path d="${s.mark==='yes'?'M5 13l5 5L19 7':'M6 6l12 12M18 6L6 18'}"/></svg>`:'';$('#reel').dataset.side=s.side||'';
+ real(null);if(!$('#draft').open)$('#draft').showModal();$('#draft').scrollTop=0;start()}
+function real(i){const s=i==null?null:dr.S[i];pause();$('#reel').hidden=!!s;if(s)$('#dfp').textContent='Back to the draft';$('#dfm').hidden=!!s;screen3.show(s?src(s.ref.id):null);$('#dfs').querySelectorAll('li').forEach((l,n)=>l.classList.toggle('seen',n===i));if(s){dr.t=s.at;dr.cur=-1;tick3();screen3.seek(s.ref.at)}}
+function tick3(){const{S,p}=dr,i=Math.max(0,S.findLastIndex(s=>s.at<=dr.t)),s=S[i];if(i!==dr.cur){dr.cur=i;dr.word=-1;$('#rp').src=shotAt(s);$('#rp').style.animationName='drift'+i%4;$('#rp').style.animationDuration=(S[i+1]?.at??p.draft.secs)-s.at+.3+'s';$('#rp').alt=s.film;$('#rc').textContent=s.clock||'';$('#rt').textContent=s.title?hook(p.w)?.x||'':'';$('#rg').textContent=s.tag||'';$('#rs').innerHTML=(s.say.match(/\S*\[[^\]]+\]\S*|\S+/g)||[]).map(w=>`<span data-n="${w.includes('[')?2:1}">${esc(w)}</span>`).join(' ');$('#rs').className=s.say.length>62?'sm':'';$('#rm').className=s.mark||'';$('#rm').innerHTML=s.mark?`<svg viewBox="0 0 24 24"><path d="${s.mark==='yes'?'M5 13l5 5L19 7':'M6 6l12 12M18 6L6 18'}"/></svg>`:'';$('#reel').dataset.side=s.side||'';
   $('#dfs').querySelectorAll('li').forEach((l,n)=>{l.classList.toggle('on',n===i);n===i?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current')});const l=$('#dfs').children[i];if(dr.on&&innerWidth>720)l.scrollIntoView({block:'nearest'})}
+ // The word being said lights up, at the pace of the script
+ const ws=$('#rs').children;let left=(dr.t-s.at)*2.6,w=0;while(w<ws.length-1&&left>=+ws[w].dataset.n)left-=+ws[w++].dataset.n;if(w!==dr.word){ws[dr.word]?.classList.remove('on');ws[w]?.classList.add('on');dr.word=w}
  $('#rb i').style.width=dr.t/p.draft.secs*100+'%';$('#dfm').textContent=`${mmss(dr.t)} of ${mmss(p.draft.secs)}`}
-const pause=()=>{if(dr)dr.on=false;$('#dfp').textContent='Play'};
-function roll(n){if(!dr?.on)return;dr.t+=(n-dr.last)/1000;dr.last=n;if(dr.t>=dr.p.draft.secs){dr.t=dr.p.draft.secs;tick3();pause();dr.t=0;return}tick3();requestAnimationFrame(roll)}
-$('#dfp').onclick=()=>{if($('#reel').hidden)return real(null);if(dr.on)return pause();dr.on=true;$('#dfp').textContent='Pause';dr.last=performance.now();requestAnimationFrame(roll)};
-$('#dfs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r)return real(+b.dataset.r);if($('#reel').hidden)real(null);dr.t=dr.S[+b.dataset.s].at;tick3()});
+const pause=(t='Play')=>{if(dr)dr.on=false;$('#dfp').textContent=t;$('#reel').classList.remove('on')};
+// The first frame can carry a time from just before the click, so the clock starts from the first frame, never from the click.
+function start(){if(!dr||dr.on)return;dr.on=true;dr.last=null;$('#dfp').textContent='Pause';$('#reel').classList.add('on');tick3();requestAnimationFrame(roll)}
+function roll(n){if(!dr?.on)return;dr.t+=Math.max(0,n-(dr.last??n))/1000;dr.last=n;if(dr.t>=dr.p.draft.secs){dr.t=dr.p.draft.secs;tick3();pause('Play again');dr.t=0;dr.cur=-1;return}tick3();requestAnimationFrame(roll)}
+$('#dfp').onclick=$('#rx').onclick=()=>{if($('#reel').hidden){real(null);return start()}dr.on?pause():start()};
+$('#dfs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r)return real(+b.dataset.r);if($('#reel').hidden)real(null);dr.t=dr.S[+b.dataset.s].at;tick3();start()});
 $('#draft').addEventListener('click',e=>{if(e.target===$('#draft'))return $('#draft').close();if(e.target.closest('[data-new]')){const p=dr.p;$('#draft').close();askDraft(p)}});
 $('#draft').addEventListener('close',()=>{pause();screen3.show(null);dr=null});$('#dfx').onclick=()=>$('#draft').close();
 
