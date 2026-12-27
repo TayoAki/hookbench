@@ -18,6 +18,7 @@ for (const b of boards) {
   need(b.topic && b.live === true && Number.isInteger(b.rev) && b.at > 1.7e12 && b.pos, `${at}: needs topic, live, rev, at and pos`);
   need(!twice([...vids, ...b.hooks, ...b.strs, ...b.plan].map((x) => x.id)).length, `${at}: repeated ids ${twice([...vids, ...b.hooks, ...b.strs, ...b.plan].map((x) => x.id))}`);
   for (const v of vids) need(LINK.test(v.url) && v.vid && v.who && v.title && v.views > 0 && v.foll > 0, `${at}: video ${v.id} needs a link, creator, title, views and followers`);
+  for (const v of vids) if (v.all != null) need(v.all >= v.views, `${at}: video ${v.id} has more views than its whole channel`);
   for (const v of vids) if (v.norm) need(/^\d{4}-\d\d-\d\d$/.test(v.norm.on) && (v.norm.avg == null || (v.norm.avg > 0 && v.norm.of >= 5 && v.norm.of <= 20)), `${at}: video ${v.id} has a usual that doesn't add up`);
   for (const h of [...b.hooks, ...b.strs]) { need(!h.from || ids.has(h.from), `${at}: ${h.id} points at a missing video`); need(!h.tpl || templates.some((t) => t.id === h.tpl), `${at}: ${h.id} points at a missing template`); }
   // Nothing on the board is made up: every hook and structure comes from a real hit, and the page shows what that video does.

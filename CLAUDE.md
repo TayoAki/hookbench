@@ -65,7 +65,13 @@ The score is the person's own method: views / the average views of the 20 videos
 - `fb` and `fa`: the floor, which is the middle views of the 8 before and the 8 after. Leave one out if there aren't 8. A floor that goes up 90% or more suggests people stayed. It's a clue, never proof.
 - `mid`: views / the middle one of those before it. The page shows it when one giant earlier video has pulled the average up.
 
-Put the same `norm` on `from` in any template made from the video. Never estimate followers gained without two real, dated follower counts.
+Put the same `norm` on `from` in any template made from the video.
+
+**Followers a video likely brought.** Put the channel's total views on the video as `all`, from the channel's About page, read on the same day as `foll`. The site works out followers × the video's views ÷ all the channel's views. A channel starts at zero followers, so today's count and the day it opened are the two counts this needs. For Instagram, find two real, dated counts. Never guess one.
+
+- Order the templates by this number, biggest first. The site picks the first one whose floor also went up 90% or more.
+- It gives every view on a channel the same worth, so it can't tell which video's viewers were keener. On the one account we could check, it came out at about half of what the creator said.
+- Don't change the estimate to fit the floor. The floor measures views, and on that same account it fell after the biggest video.
 
 ## Forecasts
 

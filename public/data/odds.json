@@ -805,6 +805,10 @@
     "mixed": 59,
     "creators": 28
    }
+  },
+  "follow": {
+   "creators": 22,
+   "per": 1.8
   }
  }
 }
