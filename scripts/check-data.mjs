@@ -1,10 +1,14 @@
 // Checks public/data before every build. If something is wrong the build stops, and the last good version stays live.
 import { readFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
 
 const read = async (f) => JSON.parse(await readFile(new URL(`../public/data/${f}.json`, import.meta.url), "utf8"));
 const wrong = [];
 const need = (ok, what) => { if (!ok) wrong.push(what); };
 const twice = (all) => all.filter((x, i) => all.indexOf(x) !== i);
+// The words of a script that get said out loud: no headings (all capitals), no [cues] on their own line.
+const flat = (s) => s.replace(/\s+/g, " ").trim();
+const spoken = (s) => flat(s.split("\n").map((l) => l.trim()).filter((l) => l && l !== l.toUpperCase() && !/^\[[^\]]*\]$/.test(l)).join(" "));
 const LINK = /^https:\/\/(www\.youtube\.com\/shorts\/[\w-]+|www\.tiktok\.com\/@[\w.-]+\/video\/\d+|www\.instagram\.com\/reel\/[\w-]+\/)$/;
 
 const boards = await read("boards"), templates = await read("templates");
@@ -19,6 +23,15 @@ for (const b of boards) {
     const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
     need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);
     need(p.title && p.value && p.angle && p.cta && p.fmt && p.edit && p.script && ["edu", "story", "auth"].includes(p.type), `${at}: "${p.title}" is missing one of its seven parts or its script`);
+    if (!p.draft) continue;
+    const d = `${at}: the draft of "${p.title}"`, S = p.draft.shots;
+    need(S.length >= 4 && S[0].at === 0 && S.every((s, i) => !i || s.at > S[i - 1].at) && p.draft.secs > S.at(-1).at, `${d}: its shots are out of order or run past the end`);
+    for (const s of S) {
+      need(s.film && s.say && existsSync(new URL(`../public/shots/${s.pic}.svg`, import.meta.url)), `${d}: a shot needs film, say and a picture that exists (${s.pic})`);
+      const v = s.ref && vids.find((x) => x.id === s.ref.id);
+      need(!s.ref || (v && s.ref.at >= 0 && (!v.secs || s.ref.at < v.secs)), `${d}: "${s.film}" points at a missing video or past its end`);
+    }
+    need(flat(S.map((s) => s.say).join(" ")) === spoken(p.script), `${d} doesn't say the same words as its script`);
   }
 }
 for (const t of templates) {

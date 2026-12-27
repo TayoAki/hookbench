@@ -14,7 +14,8 @@ Pushing to `main` puts the change live.
 3. Put the 8 best that fit the topic in `vids`, at most 2 per creator, and the rest in `pool`.
 4. For every video that passes 5x and has talking, read its transcript with times. Write a template with 5 to 11 timed parts.
 5. Write 4 or more hooks of each kind (hear, read, see), 4 structures, and 6 videos. Every video needs all seven parts (topic, hooks, value, angle and structure, CTA, format, editing style) and a script.
-6. Add the board to `public/data/boards.json` and the templates to `public/data/templates.json`. Run `npm run check`, then commit and push.
+6. Draw a draft for every video (see "Drafts" below).
+7. Add the board to `public/data/boards.json` and the templates to `public/data/templates.json`. Run `npm run check`, then commit and push.
 
 ## Rules for the data
 
@@ -25,6 +26,19 @@ Pushing to `main` puts the change live.
 - Titles, parts and templates are in your own words. Never put a transcript, or more than four of a video's words in a row, in this repo.
 - Never invent the person's results. Write `[your ...]` where they need to add their own number or story.
 - The repo is public. No keys, no private information.
+
+## Drafts
+
+A draft shows what a planned video could look like: every shot, drawn, and played at the speed of the script. It sits on the video as `draft: { secs, shots: [...] }`. Each shot has:
+
+- `at`: the second it starts. Allow about 2.6 spoken words a second, 2 seconds at least, and count a `[blank]` as two words.
+- `pic`: a picture in `public/shots`, without `.svg`. `film`: what to film, in a few words. `say`: the words spoken over it.
+- Optional: `title: true` (shows the video's read hook), `clock` (yellow, top left), `tag` (yellow label), `mark` (`yes` or `no`), `side` (`go` is a green frame, `stop` a red one).
+- Optional `ref: { id, at }`: a video on the board and the second where its creator does the same thing. Only use times that come from the video's timed parts.
+
+All the `say` lines together must match the spoken words of the script. If you change a script, change its draft too. `npm run check` tests both.
+
+Pictures are drawn in code. Reuse one if it fits, or add one to `scripts/draw.mjs` from the parts in `scripts/draw-parts.mjs`, then run `npm run draw`. Look at every new picture before you push. Draw nobody recognizable, no logos, no real brands, and never trace a creator's video.
 
 ## Code
 
