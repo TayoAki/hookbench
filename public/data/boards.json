@@ -3276,5 +3276,1803 @@
   ],
   "note": "31 of the 32 are scored against their creator's usual views. One is too new to score. SafiyaMarz and Brooke Loza never speak in theirs, so those two have no timed parts.",
   "rev": 9
+ },
+ {
+  "id": "drama",
+  "topic": "Short dramas for a new account",
+  "live": true,
+  "kind": "drama",
+  "real": "YouTube Shorts, checked Dec 27",
+  "at": 1798381000000,
+  "subs": [
+   "Insulted at work",
+   "Family betrayal",
+   "A wedding goes wrong",
+   "Hidden identity",
+   "A child tells the truth",
+   "Older heroes who win"
+  ],
+  "qs": [
+   {
+    "q": "Why are ReelShort dramas so addictive?",
+    "src": "tvovermind.com",
+    "url": "https://tvovermind.com/why-are-reelshort-dramas-so-addictive/"
+   },
+   {
+    "q": "How long should microdrama episodes be?",
+    "src": "invideo.io",
+    "url": "https://invideo.io/faq/how-long-should-microdrama-episodes-be/"
+   },
+   {
+    "q": "How many episodes should an AI micro-drama season have?",
+    "src": "invideo.io",
+    "url": "https://invideo.io/blog/ai-micro-drama-episodes-per-season/"
+   },
+   {
+    "q": "Do micro-drama apps accept AI-generated series?",
+    "src": "invideo.io",
+    "url": "https://invideo.io/blog/ai-micro-drama-platforms/"
+   },
+   {
+    "q": "Where can you watch them?",
+    "src": "hellomagazine.com",
+    "url": "https://www.hellomagazine.com/film/883721/whats-a-micro-drama-everything-to-know-about-short-vertical-dramas-including-where-to-watch-them/"
+   }
+  ],
+  "vids": [
+   {
+    "id": "e6",
+    "who": "Hearthline America",
+    "plat": "Shorts",
+    "title": "A rival wrecks a wedding dress the night before",
+    "cap": "Paint on the dress",
+    "views": 3300000,
+    "foll": 15700,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/hB5f53ErNgE",
+    "open": {
+     "v": "“What are you doing? My wedding is tomorrow.”",
+     "w": "The same line, as a caption while it is said",
+     "s": "A woman tips a bucket of pink paint over a white dress",
+     "look": {
+      "two": 0,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "hB5f53ErNgE",
+    "secs": 30,
+    "norm": {
+     "on": "2026-10-28",
+     "avg": 114845,
+     "of": 20,
+     "mid": 41,
+     "fb": 87500,
+     "fa": 116500
+    },
+    "all": 12923115
+   },
+   {
+    "id": "e2",
+    "who": "StoryLand",
+    "plat": "Shorts",
+    "title": "A waitress is slapped at a wedding, then the groom walks in",
+    "cap": "Slapped at the wedding",
+    "views": 1500000,
+    "foll": 28300,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/zyMOvO0WlkU",
+    "open": {
+     "v": "“I told you to leave.”",
+     "w": "No words on screen",
+     "s": "A waitress carries a tower of glasses past guests, and it goes flying",
+     "look": {
+      "two": 1,
+      "crowd": 1,
+      "text": 0
+     }
+    },
+    "vid": "zyMOvO0WlkU",
+    "secs": 30,
+    "norm": {
+     "on": "2026-10-08",
+     "avg": 24185,
+     "of": 20,
+     "mid": 161,
+     "fb": 17500,
+     "fa": 75000
+    },
+    "all": 16971300
+   },
+   {
+    "id": "e5",
+    "who": "TalesTruthss",
+    "plat": "Shorts",
+    "title": "A five-year-old recognizes a stranger in the supermarket",
+    "cap": "A child spots her",
+    "views": 342000,
+    "foll": 6510,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/B736Q8F0kv4",
+    "open": {
+     "v": "“I've seen her in our house before with Daddy.”",
+     "w": "No words on screen",
+     "s": "A little girl tugs at her mother in a supermarket aisle, a woman in yellow behind them",
+     "look": {
+      "two": 1,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "B736Q8F0kv4",
+    "secs": 71,
+    "norm": {
+     "on": "2026-07-28",
+     "avg": 4293,
+     "of": 20,
+     "mid": 136.8,
+     "fb": 3050,
+     "fa": 5100
+    },
+    "all": 1243181
+   },
+   {
+    "id": "e3",
+    "who": "StatesideTwists",
+    "plat": "Shorts",
+    "title": "A bride insults the server, who turns out to be family",
+    "cap": "Pick it up",
+    "views": 560000,
+    "foll": 5300,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/qk54-dRa-Jo",
+    "open": {
+     "v": "“People like you don't get to make mistakes in front of me.”",
+     "w": "The same line, as a caption while it is said",
+     "s": "A server holds a tray of champagne, with rows of wedding guests watching",
+     "look": {
+      "two": 1,
+      "crowd": 1,
+      "text": 0
+     }
+    },
+    "vid": "qk54-dRa-Jo",
+    "secs": 30,
+    "norm": {
+     "on": "2026-11-21",
+     "avg": 10054,
+     "of": 20,
+     "mid": 224,
+     "fb": 2150,
+     "fa": 136500
+    },
+    "all": 5837902
+   },
+   {
+    "id": "e4",
+    "who": "HeartOfGoldStories",
+    "plat": "Shorts",
+    "title": "A single dad is fired in front of the whole office",
+    "cap": "Late again",
+    "views": 263000,
+    "foll": 5950,
+    "k": 4,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/a6knMDR8th8",
+    "open": {
+     "v": "“You're late again. This company isn't your playground.”",
+     "w": "No words on screen",
+     "s": "A man walks into a full office holding his daughter's hand",
+     "look": {
+      "two": 1,
+      "crowd": 1,
+      "text": 0
+     }
+    },
+    "vid": "a6knMDR8th8",
+    "secs": 20,
+    "norm": {
+     "on": "2026-08-03",
+     "avg": 8460,
+     "of": 20,
+     "mid": 75.1,
+     "fb": 3400,
+     "fa": 71000
+    },
+    "all": 4220526
+   },
+   {
+    "id": "e8",
+    "who": "Soul Stories",
+    "plat": "Shorts",
+    "title": "A CEO has the wrong man's truck towed",
+    "cap": "Tow it now",
+    "views": 224000,
+    "foll": 40800,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/6EEraqWvr3Q",
+    "open": {
+     "v": "“Whose truck is this? Tow it now.”",
+     "w": "The same line, as a caption while it is said",
+     "s": "A woman swings a bat at a windshield, filmed from the driver's seat",
+     "look": {
+      "two": 1,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "6EEraqWvr3Q",
+    "secs": 132,
+    "norm": {
+     "on": "2026-07-17",
+     "avg": 11005,
+     "of": 20,
+     "mid": 43.5,
+     "fb": 2550,
+     "fa": 38000
+    },
+    "all": 24871893
+   },
+   {
+    "id": "e7",
+    "who": "AfriTales",
+    "plat": "Shorts",
+    "title": "A husband asks where his wife slept",
+    "cap": "Where did you sleep",
+    "views": 78000,
+    "foll": 1130,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/-fXAeUYI7EE",
+    "open": {
+     "v": "“Where did you sleep last night?”",
+     "w": "No words on screen",
+     "s": "A husband and wife face each other in the living room, his hand out",
+     "look": {
+      "two": 1,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "-fXAeUYI7EE",
+    "secs": 72,
+    "norm": {
+     "on": "2026-11-03",
+     "avg": 2069,
+     "of": 20,
+     "mid": 52,
+     "fb": 1550,
+     "fa": 780.5
+    },
+    "all": 279451
+   },
+   {
+    "id": "e1",
+    "who": "nexttubervlog",
+    "plat": "Shorts",
+    "title": "A daughter pushes her mother to sign over the house",
+    "cap": "Just sign it",
+    "views": 79000,
+    "foll": 311,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/ZzyxT04ebys",
+    "open": {
+     "v": "“Just sign it, Mom. It's for your own good.”",
+     "w": "No words on screen",
+     "s": "A woman leans over the table, slides the papers across and holds out a pen",
+     "look": {
+      "two": 0,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "ZzyxT04ebys",
+    "secs": 72,
+    "norm": {
+     "on": "2026-12-06",
+     "avg": 491,
+     "of": 20,
+     "mid": 607.7,
+     "fb": 70.5,
+     "fa": 391
+    },
+    "all": 107537
+   },
+   {
+    "id": "e9",
+    "who": "StatesideTwists",
+    "plat": "Shorts",
+    "title": "A maid takes a hammer to the wedding wall",
+    "cap": "Hammer at the wedding",
+    "views": 1100000,
+    "foll": 5300,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/OX8D3tOWBi0",
+    "open": {
+     "v": "“Your wife is inside that wall.”",
+     "w": "The same line, as a caption while it is said",
+     "s": "A maid swings a sledgehammer at a wall of flowers in front of the groom and guests",
+     "look": {
+      "two": 1,
+      "crowd": 1,
+      "text": 0
+     }
+    },
+    "vid": "OX8D3tOWBi0",
+    "secs": 15,
+    "norm": {
+     "on": "2026-11-22",
+     "avg": 37894,
+     "of": 20,
+     "mid": 440,
+     "fb": 4000,
+     "fa": 86000
+    },
+    "all": 5837902
+   },
+   {
+    "id": "e10",
+    "who": "Humanity Stories",
+    "plat": "Shorts",
+    "title": "A policeman takes a boy's cardboard helicopter",
+    "cap": "Cardboard helicopter",
+    "views": 3100000,
+    "foll": 3350,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/BCjb-ZfzRzk",
+    "open": {
+     "v": "Nobody talks",
+     "w": "No words on screen",
+     "s": "A boy sits in a cardboard helicopter as a policeman walks up",
+     "look": {
+      "two": 1,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "BCjb-ZfzRzk",
+    "secs": 18,
+    "norm": {
+     "on": "2026-04-09",
+     "avg": 12800,
+     "of": 13,
+     "mid": 402.6,
+     "fb": 10250,
+     "fa": 9400
+    },
+    "all": 6146753,
+    "quiet": true
+   },
+   {
+    "id": "e11",
+    "who": "ToonBites",
+    "plat": "Shorts",
+    "title": "A maid is framed for stealing the boss's ring",
+    "cap": "Framed for the ring",
+    "views": 100000,
+    "foll": 10700,
+    "k": 4,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/BLcIwft045U",
+    "open": {
+     "v": "“What's this all about?”",
+     "w": "The same line, as a caption while it is said",
+     "s": "Two men in suits walk in on a fight",
+     "look": {
+      "two": 1,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "BLcIwft045U",
+    "secs": 30,
+    "norm": {
+     "on": "2026-08-25",
+     "avg": 5700,
+     "of": 6,
+     "mid": 25.6,
+     "fa": 6100
+    },
+    "all": 4594245
+   }
+  ],
+  "hooks": [
+   {
+    "id": "v36",
+    "t": "v",
+    "x": "What are you doing? My wedding is tomorrow.",
+    "from": "e6",
+    "q": true,
+    "fit": "Swap in your own big day."
+   },
+   {
+    "id": "w36",
+    "t": "w",
+    "x": "What are you doing? My wedding is tomorrow.",
+    "from": "e6",
+    "q": true,
+    "fit": "Swap in your own big day."
+   },
+   {
+    "id": "s36",
+    "t": "s",
+    "x": "Someone wrecks the one thing that took weeks to make",
+    "from": "e6",
+    "pic": "dr6a",
+    "look": {
+     "two": 1,
+     "crowd": 0,
+     "text": 0
+    }
+   },
+   {
+    "id": "v32",
+    "t": "v",
+    "x": "I told you to leave.",
+    "from": "e2",
+    "q": true
+   },
+   {
+    "id": "w32",
+    "t": "w",
+    "x": "I told you to leave.",
+    "from": "e2",
+    "q": true
+   },
+   {
+    "id": "s32",
+    "t": "s",
+    "x": "Something precious goes flying in front of a room full of people",
+    "from": "e2",
+    "pic": "dr2a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
+   },
+   {
+    "id": "v35",
+    "t": "v",
+    "x": "I've seen her in our house before with Daddy.",
+    "from": "e5",
+    "q": true,
+    "fit": "Say who your child saw, and where."
+   },
+   {
+    "id": "w35",
+    "t": "w",
+    "x": "I've seen her in our house before with Daddy.",
+    "from": "e5",
+    "q": true,
+    "fit": "Say who your child saw, and where."
+   },
+   {
+    "id": "s35",
+    "t": "s",
+    "x": "A child points past you at someone in the room",
+    "from": "e5",
+    "pic": "dr5a",
+    "look": {
+     "two": 1,
+     "crowd": 0,
+     "text": 0
+    }
+   },
+   {
+    "id": "v33",
+    "t": "v",
+    "x": "People like you don't get to make mistakes in front of me.",
+    "from": "e3",
+    "q": true
+   },
+   {
+    "id": "w33",
+    "t": "w",
+    "x": "People like you don't get to make mistakes in front of me.",
+    "from": "e3",
+    "q": true
+   },
+   {
+    "id": "s33",
+    "t": "s",
+    "x": "The boss turns on a server mid-shift, and every guest stops to look",
+    "from": "e3",
+    "pic": "dr3a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
+   },
+   {
+    "id": "v34",
+    "t": "v",
+    "x": "You're late again. This company isn't your playground.",
+    "from": "e4",
+    "q": true
+   },
+   {
+    "id": "w34",
+    "t": "w",
+    "x": "You're late again. This company isn't your playground.",
+    "from": "e4",
+    "q": true
+   },
+   {
+    "id": "s34",
+    "t": "s",
+    "x": "Someone walks in late to a full room, and every head turns",
+    "from": "e4",
+    "pic": "dr4a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
+   },
+   {
+    "id": "v38",
+    "t": "v",
+    "x": "Whose truck is this? Tow it now.",
+    "from": "e8",
+    "q": true,
+    "fit": "Swap the truck for whatever gets taken."
+   },
+   {
+    "id": "w38",
+    "t": "w",
+    "x": "Whose truck is this? Tow it now.",
+    "from": "e8",
+    "q": true,
+    "fit": "Swap the truck for whatever gets taken."
+   },
+   {
+    "id": "s38",
+    "t": "s",
+    "x": "Your truck is wrecked or towed while you watch",
+    "from": "e8",
+    "pic": "dr8a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
+   },
+   {
+    "id": "v37",
+    "t": "v",
+    "x": "Where did you sleep last night?",
+    "from": "e7",
+    "q": true
+   },
+   {
+    "id": "w37",
+    "t": "w",
+    "x": "Where did you sleep last night?",
+    "from": "e7",
+    "q": true
+   },
+   {
+    "id": "s37",
+    "t": "s",
+    "x": "Two people face to face, one of them already angry",
+    "from": "e7",
+    "pic": "dr7a",
+    "look": {
+     "two": 1,
+     "crowd": 0,
+     "text": 0
+    }
+   },
+   {
+    "id": "v31",
+    "t": "v",
+    "x": "Just sign it, Mom. It's for your own good.",
+    "from": "e1",
+    "q": true
+   },
+   {
+    "id": "w31",
+    "t": "w",
+    "x": "Just sign it, Mom. It's for your own good.",
+    "from": "e1",
+    "q": true
+   },
+   {
+    "id": "s31",
+    "t": "s",
+    "x": "Papers slapped down and a pen held out, while others look on",
+    "from": "e1",
+    "pic": "dr1a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
+   }
+  ],
+  "strs": [
+   {
+    "id": "t36",
+    "name": "Wrecked, then rebuilt",
+    "beats": [
+     "The wreck",
+     "The insult",
+     "The dig",
+     "Quiet promise",
+     "The rebuild",
+     "The reveal",
+     "Shock"
+    ],
+    "tpl": "m-wrecked-then-rebuilt",
+    "from": "e6"
+   },
+   {
+    "id": "t32",
+    "name": "Thrown out, then recognized",
+    "beats": [
+     "The blow",
+     "Ordered out",
+     "The ally walks in",
+     "The accusation",
+     "The tie",
+     "The proof",
+     "Cut on the face"
+    ],
+    "tpl": "m-thrown-out-then-recognized",
+    "from": "e2"
+   },
+   {
+    "id": "t35",
+    "name": "Out of a child's mouth",
+    "beats": [
+     "The child calls",
+     "She points",
+     "The line",
+     "The denial",
+     "They know each other",
+     "She says it again",
+     "Home",
+     "The brush-off"
+    ],
+    "tpl": "m-out-of-a-child-s-mouth",
+    "from": "e5"
+   },
+   {
+    "id": "t33",
+    "name": "Insult the help",
+    "beats": [
+     "The tray",
+     "The drop",
+     "The insult",
+     "The tie",
+     "A second insult",
+     "The consequence",
+     "Called off"
+    ],
+    "tpl": "m-insult-the-help",
+    "from": "e3"
+   },
+   {
+    "id": "t34",
+    "name": "Fired, then asked for by name",
+    "beats": [
+     "Walks in late",
+     "Told off in public",
+     "A real reason",
+     "Fired",
+     "Whispers",
+     "A big name arrives",
+     "Asks for him"
+    ],
+    "tpl": "m-fired-then-asked-for-by-name",
+    "from": "e4"
+   },
+   {
+    "id": "t38",
+    "name": "Throws out the one she needs",
+    "beats": [
+     "The smash",
+     "The order",
+     "Everyone hears",
+     "She walks off",
+     "The owner shows up",
+     "They need him"
+    ],
+    "tpl": "m-throws-out-the-one-she-needs",
+    "from": "e8"
+   },
+   {
+    "id": "t37",
+    "name": "The accusation turns around",
+    "beats": [
+     "The question",
+     "The same question back",
+     "The double standard",
+     "Thrown out",
+     "Over",
+     "The invitation",
+     "The twist"
+    ],
+    "tpl": "m-the-accusation-turns-around",
+    "from": "e7"
+   },
+   {
+    "id": "t31",
+    "name": "Sign it, Mom",
+    "beats": [
+     "The papers",
+     "She names it",
+     "The insult",
+     "Who really helped",
+     "The deadline",
+     "The comeback"
+    ],
+    "tpl": "m-sign-it-mom",
+    "from": "e1"
+   }
+  ],
+  "plan": [
+   {
+    "id": "dr1",
+    "title": "My Son Tried to Sell My Laundromat. I Sold It First.",
+    "topic": "A parent who is two steps ahead",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v31",
+    "w": "w31",
+    "s": "s31",
+    "str": "t31",
+    "value": "You want the son to find out she already won",
+    "cta": "Cut on Brett's face, before he can answer",
+    "fmt": "Cinematic live action",
+    "edit": "Washers running under every line, and they stop on \"Monday\". No music until the cut.",
+    "keep": false,
+    "tpl": "m-sign-it-mom",
+    "script": "HOOK\n[Brett slaps a stack of papers on a running washer. Lorna and four customers turn to look. Mr. Dale waits by the door]\nBRETT: Just sign it, Mom. It's for your own good.\n\nTHE SETTING\n[Lorna shuts the lid of her coin tin]\nLORNA: In front of my customers, Brett?\n\nTHE INSULT\n[Brett waves at the full benches]\nBRETT: They can wash somewhere else.\n\nTHE REFUSAL\n[Lorna slides the papers back across the washer]\nLORNA: I can't sign that.\nBRETT: Can't, or won't?\n\nTHE TURN\n[Mr. Dale lowers his pen]\nLORNA: Can't. I sold it Monday.\nBRETT: Sold it? To who?\n\nTHE ALLY\n[Nadia steps out from behind the dryers and holds up a brass key]\nNADIA: To me.\n\nCUT\n[Lorna takes the pen out of Mr. Dale's hand. Cut on Brett's face]\nBRETT: With what money?\nLORNA: Yours.",
+    "draft": {
+     "secs": 27,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr1a",
+       "film": "Brett slaps a stack of papers on a running washer",
+       "say": "BRETT: Just sign it, Mom. It's for your own good."
+      },
+      {
+       "at": 5,
+       "pic": "dr1b",
+       "film": "Lorna shuts the lid of her coin tin",
+       "say": "LORNA: In front of my customers, Brett?"
+      },
+      {
+       "at": 9,
+       "pic": "dr1c",
+       "film": "Brett waves at the full benches",
+       "say": "BRETT: They can wash somewhere else."
+      },
+      {
+       "at": 12,
+       "pic": "dr1d",
+       "film": "Lorna slides the papers back across the washer",
+       "say": "LORNA: I can't sign that. BRETT: Can't, or won't?"
+      },
+      {
+       "at": 16,
+       "pic": "dr1e",
+       "film": "Mr. Dale lowers his pen",
+       "say": "LORNA: Can't. I sold it Monday. BRETT: Sold it? To who?"
+      },
+      {
+       "at": 21,
+       "pic": "dr1f",
+       "film": "Nadia steps out from behind the dryers and holds up a brass key",
+       "say": "NADIA: To me."
+      },
+      {
+       "at": 24,
+       "pic": "dr1g",
+       "film": "Lorna takes the pen out of Mr. Dale's hand. Cut on Brett's face",
+       "say": "BRETT: With what money? LORNA: Yours."
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v31",
+      "v32",
+      "v33"
+     ],
+     "shots": [
+      "s31",
+      "s33",
+      "s32"
+     ],
+     "notes": {
+      "v32": "Brett says it to a customer.",
+      "v33": "Brett says it to Nadia when she drops a basket."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v31",
+      "v32",
+      "v33"
+     ],
+     "words": {
+      "v31": [
+       "w31"
+      ],
+      "v32": [
+       "w32"
+      ],
+      "v33": [
+       "w33"
+      ]
+     },
+     "shots": [
+      "s31",
+      "s33",
+      "s32"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Sold It First",
+      "sum": "Brett brings a buyer on wash day. Lorna has already sold the place to Nadia, with his money.",
+      "gen": "LAST LOAD\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Brett slaps papers on a running washer in front of Lorna and her customers.\n\nCHARACTERS\nLORNA, 67. Owns the laundromat. Grey bun, plum cardigan, a coin tin under her arm.\nBRETT, 38. Her son. Short dark hair, navy blazer, white sneakers.\nNADIA, 29. Works for Lorna. Long dark ponytail, mustard shirt.\nMR. DALE, 52. The buyer. Bald, grey suit, a pen in his hand.\n\nSCENE 1. A LAUNDROMAT. DAY.\n\nBrett slaps a stack of papers on a running washer. Lorna and four customers turn to look. Mr. Dale waits by the door.\n\nBRETT: Just sign it, Mom. It's for your own good.\n\nLorna shuts the lid of her coin tin.\n\nLORNA: In front of my customers, Brett?\n\nBrett waves at the full benches.\n\nBRETT: They can wash somewhere else.\n\nLorna slides the papers back across the washer.\n\nLORNA: I can't sign that.\nBRETT: Can't, or won't?\n\nMr. Dale lowers his pen.\n\nLORNA: Can't. I sold it Monday.\nBRETT: Sold it? To who?\n\nNadia steps out from behind the dryers and holds up a brass key.\n\nNADIA: To me.\n\nLorna takes the pen out of Mr. Dale's hand. Cut on Brett's face.\n\nBRETT: With what money?\nLORNA: Yours."
+     },
+     {
+      "t": "The Breaker",
+      "sum": "Brett shuts off the power with forty people's laundry inside, and says he signed for the lights.",
+      "gen": "LAST LOAD\nEPISODE 2\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: every washer in the room dies at once and the lights go out.\n\nCHARACTERS\nLORNA, 67. Owns the laundromat. Grey bun, plum cardigan, a coin tin under her arm.\nBRETT, 38. Her son. Short dark hair, navy blazer, white sneakers.\nNADIA, 29. Works for Lorna. Long dark ponytail, mustard shirt.\nMR. DALE, 52. The buyer. Bald, grey suit, a pen in his hand.\n\nSCENE 1. THE LAUNDROMAT. NIGHT.\n\nEvery washer stops. The lights go out. Customers stand up in the dark. Brett shuts a metal box on the wall.\n\nBRETT: That was my money, Mom.\n\nLorna switches on a flashlight and points it at him.\n\nLORNA: You owed me since college.\n\nBrett holds up his phone.\n\nBRETT: The power is in my name.\n\nNadia tries the switch. Nothing happens. She puts the brass key on the washer.\n\nNADIA: Forty loads are locked in there.\nBRETT: Then open by Friday noon.\n\nMr. Dale steps in from the street with a folder under his arm.\n\nMR. DALE: Or the bank sells it to me.\n\nLorna turns the flashlight to a dusty dryer in the corner, taped shut. Brett steps in front of it.\n\nLORNA: Move, Brett.\nBRETT: Not that one, Mom."
+     },
+     {
+      "t": "The Key",
+      "sum": "Lorna gets the power back, but Brett talks Nadia out of the key.",
+      "gen": "LAST LOAD\nEPISODE 3\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Brett drops a thick envelope on the washer in front of Nadia.\n\nCHARACTERS\nLORNA, 67. Owns the laundromat. Grey bun, plum cardigan, a coin tin under her arm.\nBRETT, 38. Her son. Short dark hair, navy blazer, white sneakers.\nNADIA, 29. Works for Lorna. Long dark ponytail, mustard shirt.\nMR. DALE, 52. The buyer. Bald, grey suit, a pen in his hand.\n\nSCENE 1. THE LAUNDROMAT. DAY.\n\nThe lights are back on. The washers turn. Brett drops a thick envelope on the washer in front of Nadia.\n\nBRETT: Ten thousand. For one key.\n\nNadia looks at the envelope. The brass key hangs on a cord around her neck.\n\nNADIA: It isn't for sale.\n\nBrett takes a folded letter out of his blazer.\n\nBRETT: Does Mom know you're behind on rent?\n\nNadia stops moving. A customer lowers her basket.\n\nNADIA: You wouldn't tell her.\nBRETT: I'd tell your landlord, too.\n\nNadia takes the cord off her neck and lets the key fall into his hand. Lorna walks in with two coffees and sees it.\n\nLORNA: Nadia? What did you do?\nBRETT: The smart thing, Mom.\n\nBrett walks past Lorna to the taped dryer and puts the key in the lock.\n\nBRETT: Let's see what Dad left."
+     },
+     {
+      "t": "Friday Noon",
+      "sum": "The street turns up with its laundry. Mr. Dale changes sides, Brett loses, and the taped dryer opens.",
+      "gen": "LAST LOAD\nEPISODE 4\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: the key snaps off in the lock of the taped dryer.\n\nCHARACTERS\nLORNA, 67. Owns the laundromat. Grey bun, plum cardigan, a coin tin under her arm.\nBRETT, 38. Her son. Short dark hair, navy blazer, white sneakers.\nNADIA, 29. Works for Lorna. Long dark ponytail, mustard shirt.\nMR. DALE, 52. The buyer. Bald, grey suit, a pen in his hand.\n\nSCENE 1. THE LAUNDROMAT. DAY.\n\nThe key snaps off in the lock. Brett stares at the half in his hand. The wall clock behind him shows a minute to twelve.\n\nLORNA: Wrong dryer, sweetheart.\n\nThe door opens. Customers walk in with baskets, one after another, and drop coins in Lorna's tin.\n\nNADIA: They all paid a year ahead.\n\nMr. Dale picks up the tin and feels the weight of it.\n\nMR. DALE: That's more than you promised me.\nBRETT: You can't do this. We had a deal.\n\nMr. Dale tears the contract in two and gives the pen to Nadia.\n\nMR. DALE: I'd rather have a neighbor.\n\nThe clock reaches twelve. Every washer starts at once. Brett backs out through the baskets.\n\nLORNA: Noon, Brett. We're open.\n\nLorna peels the tape off the dryer and opens it with a coin. She reaches inside and stops.\n\nNADIA: What is it?\nLORNA: His father isn't dead."
+     }
+    ],
+    "season": {
+     "title": "Last Load",
+     "who": "Lorna wants to keep her laundromat open past Friday noon. Her son Brett wants it gone. Nadia, who works for her, holds the key."
+    }
+   },
+   {
+    "id": "dr3",
+    "title": "The Investor Insulted the Dishwasher. Then the Chef Called Her Mom",
+    "topic": "The staff member turns out to be family",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v33",
+    "w": "w33",
+    "s": "s33",
+    "str": "t33",
+    "value": "You want the investor to learn whose food she paid for",
+    "cta": "Cut on Celeste's face, before she can answer",
+    "fmt": "Cinematic live action",
+    "edit": "Guests stay visible behind every shot. Cut faster after \"She's my mother.\"",
+    "keep": false,
+    "tpl": "m-insult-the-help",
+    "script": "HOOK\n[A spoon hits the floor by the pass. The dining room goes quiet. Celeste turns on Rosa]\nCELESTE: People like you don't get to make mistakes in front of me.\n\nSMALL\n[Rosa wipes her hands on her apron. A notebook sticks out of the pocket]\nROSA: It's only a spoon, ma'am.\nCELESTE: Then pick it up.\n\nTHE ALLY\n[Dante puts down his knife and steps between them]\nDANTE: She won't be doing that.\nCELESTE: Dante, she's kitchen help.\n\nTHE TIE\n[Dante takes Rosa's hand]\nDANTE: She's my mother.\n\nONE MORE INSULT\n[Celeste laughs and looks at the guests]\nCELESTE: Your mother washes plates?\nDANTE: My mother wrote the menu.\n\nTHE PROOF\n[Rosa takes out the notebook and lays it on the pass]\nROSA: I never signed it over.\n\nCUT\n[Dante looks at Celeste. Cut on her face]\nDANTE: So what did you buy?",
+    "draft": {
+     "secs": 30,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr3a",
+       "film": "A spoon hits the floor by the pass. The dining room goes quiet. Celeste turns on Rosa",
+       "say": "CELESTE: People like you don't get to make mistakes in front of me."
+      },
+      {
+       "at": 6,
+       "pic": "dr3b",
+       "film": "Rosa wipes her hands on her apron. A notebook sticks out of the pocket",
+       "say": "ROSA: It's only a spoon, ma'am. CELESTE: Then pick it up."
+      },
+      {
+       "at": 11,
+       "pic": "dr3c",
+       "film": "Dante puts down his knife and steps between them",
+       "say": "DANTE: She won't be doing that. CELESTE: Dante, she's kitchen help."
+      },
+      {
+       "at": 16,
+       "pic": "dr3e",
+       "film": "Dante takes Rosa's hand",
+       "say": "DANTE: She's my mother."
+      },
+      {
+       "at": 19,
+       "pic": "dr3d",
+       "film": "Celeste laughs and looks at the guests",
+       "say": "CELESTE: Your mother washes plates? DANTE: My mother wrote the menu."
+      },
+      {
+       "at": 24,
+       "pic": "dr3e",
+       "film": "Rosa takes out the notebook and lays it on the pass",
+       "say": "ROSA: I never signed it over."
+      },
+      {
+       "at": 27,
+       "pic": "dr3f",
+       "film": "Dante looks at Celeste. Cut on her face",
+       "say": "DANTE: So what did you buy?"
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v33",
+      "v32",
+      "v34"
+     ],
+     "shots": [
+      "s33",
+      "s32",
+      "s34"
+     ],
+     "notes": {
+      "v34": "Celeste says it as Rosa comes in through the back door."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v33",
+      "v32",
+      "v34"
+     ],
+     "words": {
+      "v33": [
+       "w33"
+      ],
+      "v32": [
+       "w32"
+      ],
+      "v34": [
+       "w34"
+      ]
+     },
+     "shots": [
+      "s33",
+      "s32",
+      "s34"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Pilot",
+      "sum": "The first episode, ready to generate.",
+      "gen": "THE INVESTOR INSULTED THE DISHWASHER. THEN THE CHEF CALLED HER MOM\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Rosa drops a spoon in front of the opening-night guests, and Celeste turns on her.\n\nCHARACTERS\nROSA, 58. Dishwasher. Grey bun, white apron, a worn notebook in the pocket.\nCELESTE, 41. Investor. Blond bun, red dress, thin gold watch.\nDANTE, 32. Head chef. Short dark hair, white chef's jacket.\n\nSCENE 1. A RESTAURANT KITCHEN. DAY.\n\nA spoon hits the floor by the pass. The dining room goes quiet. Celeste turns on Rosa.\n\nCELESTE: People like you don't get to make mistakes in front of me.\n\nRosa wipes her hands on her apron. A notebook sticks out of the pocket.\n\nROSA: It's only a spoon, ma'am.\nCELESTE: Then pick it up.\n\nDante puts down his knife and steps between them.\n\nDANTE: She won't be doing that.\nCELESTE: Dante, she's kitchen help.\n\nDante takes Rosa's hand.\n\nDANTE: She's my mother.\n\nCeleste laughs and looks at the guests.\n\nCELESTE: Your mother washes plates?\nDANTE: My mother wrote the menu.\n\nRosa takes out the notebook and lays it on the pass.\n\nROSA: I never signed it over.\n\nDante looks at Celeste. Cut on her face.\n\nDANTE: So what did you buy?"
+     }
+    ]
+   },
+   {
+    "id": "dr8",
+    "title": "The Owner Had My Truck Towed. Then Her Best Horse Went Down",
+    "topic": "The rich owner throws out the person she needs",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v38",
+    "w": "w38",
+    "s": "s38",
+    "str": "t38",
+    "value": "You know who he is before she does, and the clock is running",
+    "cta": "Cut on the truck leaving, before anyone runs",
+    "fmt": "Cinematic live action",
+    "edit": "Start inside the truck, looking out. The bag is in the first shot and the last.",
+    "keep": false,
+    "tpl": "m-throws-out-the-one-she-needs",
+    "script": "HOOK\n[A tow hook swings onto a muddy truck. A black medical bag sits on the seat. Guests look over from the fence]\nHELENE: Whose truck is this? Tow it now.\n\nHIS SIDE\n[Owen runs up with his hand out]\nOWEN: Ma'am, I need my bag.\nHELENE: Guests don't park in mud.\n\nTHROWN OUT\n[Helene steps between him and the truck]\nOWEN: I'm not a guest.\nHELENE: Then you're trespassing.\n\nTHE EMERGENCY\n[Jonas runs out of the stable]\nJONAS: Mrs. Ward! The mare's down!\n\nTHE QUESTION\n[Helene grabs his arm]\nHELENE: Where is that vet?\nJONAS: He said he was parking.\n\nCUT\n[Helene turns to Owen. Behind him, the truck pulls out of the gate. Cut on the bag in the window]\nOWEN: My bag is in that truck.",
+    "draft": {
+     "secs": 25,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr8a",
+       "film": "A tow hook swings onto a muddy truck",
+       "say": "HELENE: Whose truck is this? Tow it now."
+      },
+      {
+       "at": 4,
+       "pic": "dr8b",
+       "film": "Owen runs up with his hand out",
+       "say": "OWEN: Ma'am, I need my bag. HELENE: Guests don't park in mud."
+      },
+      {
+       "at": 9,
+       "pic": "dr8c",
+       "film": "Helene steps between him and the truck",
+       "say": "OWEN: I'm not a guest. HELENE: Then you're trespassing."
+      },
+      {
+       "at": 13,
+       "pic": "dr8d",
+       "film": "Jonas runs out of the stable",
+       "say": "JONAS: Mrs. Ward! The mare's down!"
+      },
+      {
+       "at": 16,
+       "pic": "dr8e",
+       "film": "Helene grabs his arm",
+       "say": "HELENE: Where is that vet? JONAS: He said he was parking."
+      },
+      {
+       "at": 21,
+       "pic": "dr8f",
+       "film": "Helene turns to Owen. Behind him, the truck pulls out of the gate. Cut on the bag in the window",
+       "say": "OWEN: My bag is in that truck."
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v38",
+      "v32",
+      "v33"
+     ],
+     "shots": [
+      "s38",
+      "s32",
+      "s33"
+     ]
+    },
+    "fits": {
+     "lines": [
+      "v38",
+      "v32",
+      "v33"
+     ],
+     "words": {
+      "v38": [
+       "w38"
+      ],
+      "v32": [
+       "w32"
+      ],
+      "v33": [
+       "w33"
+      ]
+     },
+     "shots": [
+      "s38",
+      "s32",
+      "s33"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Pilot",
+      "sum": "The first episode, ready to generate.",
+      "gen": "THE OWNER HAD MY TRUCK TOWED. THEN HER BEST HORSE WENT DOWN\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Helene points at a muddy truck and the tow driver hooks it up, while Owen runs over.\n\nCHARACTERS\nHELENE WARD, 45. Stable owner. Blond bun, dark green riding jacket.\nOWEN, 40. Vet. Short brown hair, tan work jacket, mud on his boots.\nJONAS, 22. Stable hand. Short dark hair, yellow shirt.\n\nSCENE 1. A STABLE YARD. DAY.\n\nA tow hook swings onto a muddy truck. A black medical bag sits on the seat. Guests look over from the fence.\n\nHELENE: Whose truck is this? Tow it now.\n\nOwen runs up with his hand out.\n\nOWEN: Ma'am, I need my bag.\nHELENE: Guests don't park in mud.\n\nHelene steps between him and the truck.\n\nOWEN: I'm not a guest.\nHELENE: Then you're trespassing.\n\nJonas runs out of the stable.\n\nJONAS: Mrs. Ward! The mare's down!\n\nHelene grabs his arm.\n\nHELENE: Where is that vet?\nJONAS: He said he was parking.\n\nHelene turns to Owen. Behind him, the truck pulls out of the gate. Cut on the bag in the window.\n\nOWEN: My bag is in that truck."
+     }
+    ]
+   },
+   {
+    "id": "dr2",
+    "title": "The Florist They Threw Out Owned the Ground Under Their Hotel",
+    "topic": "A worker thrown out of a place she owns",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v32",
+    "w": "w32",
+    "s": "s32",
+    "str": "t32",
+    "value": "You want to see the manager find out who he just threw out",
+    "cta": "Cut on Grant's face, before he can answer",
+    "fmt": "Cinematic live action",
+    "edit": "One continuous scene. Cut on every line, close on the tin twice, end on his face.",
+    "keep": false,
+    "tpl": "m-thrown-out-then-recognized",
+    "script": "HOOK\n[Grant kicks over a bucket of roses. Water and petals slide across the marble. Guests stop with their bags]\nGRANT: I told you to leave.\n\nHER SIDE\n[Mara kneels and gathers the roses]\nMARA: My stand's been here thirty years.\n\nTHE POWER MOVE\n[Grant pulls the small tin out of her apron pocket and holds it up]\nGRANT: And today it's my lobby.\nMARA: Please don't touch that tin.\n\nTHE ALLY\n[Mr. Okoro walks through the guests with his leather case]\nMR. OKORO: Put it down, sir.\nGRANT: Who are you?\n\nTHE TIE\n[Mr. Okoro takes the tin from him and hands it to Mara]\nMR. OKORO: Her family's lawyer.\nGRANT: She sells flowers.\n\nTHE PROOF\n[Mara opens the tin and unfolds an old deed]\nMR. OKORO: She owns the ground you're standing on.\n\nCUT\n[Mara looks up at Grant. Cut on his face]\nMARA: Your lease ended this morning.",
+    "draft": {
+     "secs": 27,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr2a",
+       "film": "Grant kicks over a bucket of roses",
+       "say": "GRANT: I told you to leave."
+      },
+      {
+       "at": 3,
+       "pic": "dr2b",
+       "film": "Mara kneels and gathers the roses",
+       "say": "MARA: My stand's been here thirty years."
+      },
+      {
+       "at": 7,
+       "pic": "dr2c",
+       "film": "Grant pulls the small tin out of her apron pocket and holds it up",
+       "say": "GRANT: And today it's my lobby. MARA: Please don't touch that tin."
+      },
+      {
+       "at": 12,
+       "pic": "dr2d",
+       "film": "Mr. Okoro walks through the guests with his leather case",
+       "say": "MR. OKORO: Put it down, sir. GRANT: Who are you?"
+      },
+      {
+       "at": 16,
+       "pic": "dr2e",
+       "film": "Mr. Okoro takes the tin from him and hands it to Mara",
+       "say": "MR. OKORO: Her family's lawyer. GRANT: She sells flowers."
+      },
+      {
+       "at": 20,
+       "pic": "dr2f",
+       "film": "Mara opens the tin and unfolds an old deed",
+       "say": "MR. OKORO: She owns the ground you're standing on."
+      },
+      {
+       "at": 24,
+       "pic": "dr2g",
+       "film": "Mara looks up at Grant. Cut on his face",
+       "say": "MARA: Your lease ended this morning."
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v32",
+      "v33",
+      "v38"
+     ],
+     "shots": [
+      "s32",
+      "s33",
+      "s31"
+     ],
+     "notes": {
+      "v38": "Grant says it about her flower van out front."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v32",
+      "v33",
+      "v38"
+     ],
+     "words": {
+      "v32": [
+       "w32"
+      ],
+      "v33": [
+       "w33"
+      ],
+      "v38": [
+       "w38"
+      ]
+     },
+     "shots": [
+      "s32",
+      "s33",
+      "s31"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Pilot",
+      "sum": "The first episode, ready to generate.",
+      "gen": "THE FLORIST THEY THREW OUT OWNED THE GROUND UNDER THEIR HOTEL\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Grant kicks over a bucket of roses at the flower stand, in front of the guests.\n\nCHARACTERS\nMARA, 34. Florist. Black ponytail, green apron, a small tin in the pocket.\nGRANT, 45. Hotel manager. Short dark hair, charcoal suit, silver tie.\nMR. OKORO, 60. Lawyer. Grey hair, brown three-piece suit, leather case.\n\nSCENE 1. A HOTEL LOBBY. DAY.\n\nGrant kicks over a bucket of roses. Water and petals slide across the marble. Guests stop with their bags.\n\nGRANT: I told you to leave.\n\nMara kneels and gathers the roses.\n\nMARA: My stand's been here thirty years.\n\nGrant pulls the small tin out of her apron pocket and holds it up.\n\nGRANT: And today it's my lobby.\nMARA: Please don't touch that tin.\n\nMr. Okoro walks through the guests with his leather case.\n\nMR. OKORO: Put it down, sir.\nGRANT: Who are you?\n\nMr. Okoro takes the tin from him and hands it to Mara.\n\nMR. OKORO: Her family's lawyer.\nGRANT: She sells flowers.\n\nMara opens the tin and unfolds an old deed.\n\nMR. OKORO: She owns the ground you're standing on.\n\nMara looks up at Grant. Cut on his face.\n\nMARA: Your lease ended this morning."
+     }
+    ]
+   },
+   {
+    "id": "dr4",
+    "title": "The Boss Fired His Mechanic. Then Every Pilot Refused to Fly",
+    "topic": "Fired in public, then asked for by name",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v34",
+    "w": "w34",
+    "s": "s34",
+    "str": "t34",
+    "value": "You want the boss to find out who he just fired",
+    "cta": "Cut on Vance's face, before he can answer",
+    "fmt": "Cinematic live action",
+    "edit": "Keep the crew behind every shot. Go close on the badge in his hand twice.",
+    "keep": false,
+    "tpl": "m-fired-then-asked-for-by-name",
+    "script": "HOOK\n[Iris walks into the full hangar carrying a dripping toolbox. The crew turns. Vance steps in front of her]\nVANCE: You're late again. This company isn't your playground.\n\nHER REASON\n[Iris sets the toolbox down]\nIRIS: Engine two was leaking, sir.\n\nFIRED\n[Vance holds out his hand]\nVANCE: I didn't ask. Badge.\nIRIS: You should call the tower first.\nVANCE: Badge, Iris. Now.\n\nTHE TURN\n[A pilot runs in from the runway]\nPILOT: Nobody flies until Iris signs.\nVANCE: Get me another mechanic.\n\nTHE POWER\n[Ms. Holt walks in behind the pilot, and the crew steps back]\nPILOT: There isn't another one.\nMS. HOLT: Which one of you is Iris?\n\nCUT\n[Vance is still holding her badge. Cut on his face]\nVANCE: I just let her go.\nMS. HOLT: You did what?",
+    "draft": {
+     "secs": 30,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr4a",
+       "film": "Iris walks into the full hangar carrying a dripping toolbox",
+       "say": "VANCE: You're late again. This company isn't your playground."
+      },
+      {
+       "at": 5,
+       "pic": "dr4b",
+       "film": "Iris sets the toolbox down",
+       "say": "IRIS: Engine two was leaking, sir."
+      },
+      {
+       "at": 8,
+       "pic": "dr4c",
+       "film": "Vance holds out his hand",
+       "say": "VANCE: I didn't ask. Badge. IRIS: You should call the tower first. VANCE: Badge, Iris. Now."
+      },
+      {
+       "at": 15,
+       "pic": "dr4d",
+       "film": "A pilot runs in from the runway",
+       "say": "PILOT: Nobody flies until Iris signs. VANCE: Get me another mechanic."
+      },
+      {
+       "at": 20,
+       "pic": "dr4e",
+       "film": "Ms. Holt walks in behind the pilot, and the crew steps back",
+       "say": "PILOT: There isn't another one. MS. HOLT: Which one of you is Iris?"
+      },
+      {
+       "at": 25,
+       "pic": "dr4f",
+       "film": "Vance is still holding her badge. Cut on his face",
+       "say": "VANCE: I just let her go. MS. HOLT: You did what?"
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v34",
+      "v33",
+      "v32"
+     ],
+     "shots": [
+      "s34",
+      "s33",
+      "s32"
+     ],
+     "notes": {
+      "v33": "Vance says it as she drops the toolbox.",
+      "v32": "Vance says it at the hangar door."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v34",
+      "v33",
+      "v32"
+     ],
+     "words": {
+      "v34": [
+       "w34"
+      ],
+      "v33": [
+       "w33"
+      ],
+      "v32": [
+       "w32"
+      ]
+     },
+     "shots": [
+      "s34",
+      "s33",
+      "s32"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Pilot",
+      "sum": "The first episode, ready to generate.",
+      "gen": "THE BOSS FIRED HIS MECHANIC. THEN EVERY PILOT REFUSED TO FLY\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Iris walks in late with a wet toolbox, and the whole crew turns to look.\n\nCHARACTERS\nIRIS, 36. Mechanic. Dark ponytail, orange overalls, grease on one cheek.\nVANCE, 50. Hangar boss. Short grey hair, dark shirt, lanyard.\nPILOT, 40. Short dark hair, navy uniform.\nMS. HOLT, 55. Owner of the airline. Silver bun, pale grey suit.\n\nSCENE 1. AN AIRCRAFT HANGAR. DAY.\n\nIris walks into the full hangar carrying a dripping toolbox. The crew turns. Vance steps in front of her.\n\nVANCE: You're late again. This company isn't your playground.\n\nIris sets the toolbox down.\n\nIRIS: Engine two was leaking, sir.\n\nVance holds out his hand.\n\nVANCE: I didn't ask. Badge.\nIRIS: You should call the tower first.\nVANCE: Badge, Iris. Now.\n\nA pilot runs in from the runway.\n\nPILOT: Nobody flies until Iris signs.\nVANCE: Get me another mechanic.\n\nMs. Holt walks in behind the pilot, and the crew steps back.\n\nPILOT: There isn't another one.\nMS. HOLT: Which one of you is Iris?\n\nVance is still holding her badge. Cut on his face.\n\nVANCE: I just let her go.\nMS. HOLT: You did what?"
+     }
+    ]
+   },
+   {
+    "id": "dr5",
+    "title": "My Daughter Recognized My New Business Partner",
+    "topic": "A child says the thing the adults are hiding",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v35",
+    "w": "w35",
+    "s": "s35",
+    "str": "t35",
+    "value": "You worked it out before the mother did, and you want to see her catch up",
+    "cta": "Cut on Mark, before he can answer",
+    "fmt": "Cinematic live action",
+    "edit": "Stay on the adults' faces while the child talks. The umbrella is in the first shot and the last.",
+    "keep": false,
+    "tpl": "m-out-of-a-child-s-mouth",
+    "script": "HOOK\n[June and Vivian shake hands across the counter. A blue umbrella stands by the door. Poppy points at Vivian]\nPOPPY: I've seen her in our house before with Daddy.\n\nTHE DENIAL\n[Vivian lets go of June's hand and laughs]\nVIVIAN: Children say the sweetest things.\n\nTHE DETAIL\n[June kneels next to Poppy]\nJUNE: Poppy, when was this?\nPOPPY: When you were at Grandma's.\n\nTHE SLIP\n[Vivian picks up her bag]\nVIVIAN: She must mean someone else.\n\nTHE OBJECT\n[Poppy looks at the door]\nPOPPY: She forgot her blue umbrella.\nJUNE: The blue one by our door?\n\nTHE HUSBAND\n[The door opens. Mark walks in, takes the umbrella and holds it out to Vivian]\nMARK: Viv, you left this again.\n\nCUT\n[June stands up slowly. Mark sees her. Cut]\nJUNE: Again?",
+    "draft": {
+     "secs": 28,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr5a",
+       "film": "June and Vivian shake hands across the counter",
+       "say": "POPPY: I've seen her in our house before with Daddy."
+      },
+      {
+       "at": 5,
+       "pic": "dr5b",
+       "film": "Vivian lets go of June's hand and laughs",
+       "say": "VIVIAN: Children say the sweetest things."
+      },
+      {
+       "at": 8,
+       "pic": "dr5c",
+       "film": "June kneels next to Poppy",
+       "say": "JUNE: Poppy, when was this? POPPY: When you were at Grandma's."
+      },
+      {
+       "at": 13,
+       "pic": "dr5b",
+       "film": "Vivian picks up her bag",
+       "say": "VIVIAN: She must mean someone else."
+      },
+      {
+       "at": 16,
+       "pic": "dr5e",
+       "film": "Poppy looks at the door",
+       "say": "POPPY: She forgot her blue umbrella. JUNE: The blue one by our door?"
+      },
+      {
+       "at": 22,
+       "pic": "dr5f",
+       "film": "The door opens. Mark walks in, takes the umbrella and holds it out to Vivian",
+       "say": "MARK: Viv, you left this again."
+      },
+      {
+       "at": 25,
+       "pic": "dr5g",
+       "film": "June stands up slowly. Mark sees her. Cut",
+       "say": "JUNE: Again?"
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v35",
+      "v37",
+      "v32"
+     ],
+     "shots": [
+      "s35",
+      "s37",
+      "s34"
+     ],
+     "notes": {
+      "v37": "Open on June asking Mark, then go back to the handshake.",
+      "v32": "Open on June saying it to Vivian, then go back to the handshake."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v35",
+      "v37",
+      "v32"
+     ],
+     "words": {
+      "v35": [
+       "w35"
+      ],
+      "v37": [
+       "w37"
+      ],
+      "v32": [
+       "w32"
+      ]
+     },
+     "shots": [
+      "s35",
+      "s37",
+      "s34"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Pilot",
+      "sum": "The first episode, ready to generate.",
+      "gen": "MY DAUGHTER RECOGNIZED MY NEW BUSINESS PARTNER\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: June and Vivian shake hands over the café keys, and Poppy points at Vivian.\n\nCHARACTERS\nJUNE, 33. Café owner. Dark ponytail, teal shirt, striped apron.\nVIVIAN, 35. Her new partner. Red-brown bun, pale blue coat, pearl earrings.\nPOPPY, 7. June's daughter. Two buns, pink sweater.\nMARK, 36. June's husband. Short dark hair, grey-purple shirt.\n\nSCENE 1. A SMALL CAFE. DAY.\n\nJune and Vivian shake hands across the counter. A blue umbrella stands by the door. Poppy points at Vivian.\n\nPOPPY: I've seen her in our house before with Daddy.\n\nVivian lets go of June's hand and laughs.\n\nVIVIAN: Children say the sweetest things.\n\nJune kneels next to Poppy.\n\nJUNE: Poppy, when was this?\nPOPPY: When you were at Grandma's.\n\nVivian picks up her bag.\n\nVIVIAN: She must mean someone else.\n\nPoppy looks at the door.\n\nPOPPY: She forgot her blue umbrella.\nJUNE: The blue one by our door?\n\nThe door opens. Mark walks in, takes the umbrella and holds it out to Vivian.\n\nMARK: Viv, you left this again.\n\nJune stands up slowly. Mark sees her. Cut.\n\nJUNE: Again?"
+     }
+    ]
+   },
+   {
+    "id": "dr6",
+    "title": "My Cousin Tore Down My Wedding Arch. By Morning It Was Twice as Tall",
+    "topic": "Sabotage the night before, fixed by the whole street",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v36",
+    "w": "w36",
+    "s": "s36",
+    "str": "t36",
+    "value": "You want to see the bully's face when the thing she wrecked comes back better",
+    "cta": "Cut on Tessa's face, before she can answer",
+    "fmt": "Cinematic live action",
+    "edit": "Hold the wreck for a full second. Then quick cuts of hands folding, and one slow reveal in the morning.",
+    "keep": false,
+    "tpl": "m-wrecked-then-rebuilt",
+    "script": "HOOK\n[Tessa rips the paper flowers off the wedding arch. Elena runs out in her robe]\nELENA: What are you doing? My wedding is tomorrow.\n\nTHE INSULT\n[Tessa drops a torn paper flower on the grass]\nTESSA: It's paper, Elena. It looks cheap.\nELENA: My grandmother folded those.\n\nTHE DIG\n[Tessa steps on the flower]\nTESSA: Then ask her to hurry.\n\nTHE ALLY\n[Nana stands at the garden gate with a box of paper under her arm]\nNANA: Open the gate, Elena.\n\nTHE ANSWER\n[Neighbors file in past her, each with paper in their hands. The string lights go on]\nELENA: Nana, who are they?\nNANA: Everyone I ever folded for.\n\nTHE TURN\n[Morning. The arch stands twice as tall, covered in flowers. Tessa stops at the gate]\nTESSA: Who paid for all this?\n\nCUT\n[Nana holds out one last paper flower to Tessa. Cut on Tessa's face]\nNANA: Nobody, dear. That's the point.",
+    "draft": {
+     "secs": 27,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr6a",
+       "film": "Tessa rips the paper flowers off the wedding arch. Elena runs out in her robe",
+       "say": "ELENA: What are you doing? My wedding is tomorrow."
+      },
+      {
+       "at": 5,
+       "pic": "dr6b",
+       "film": "Tessa drops a torn paper flower on the grass",
+       "say": "TESSA: It's paper, Elena. It looks cheap. ELENA: My grandmother folded those."
+      },
+      {
+       "at": 10,
+       "pic": "dr6c",
+       "film": "Tessa steps on the flower",
+       "say": "TESSA: Then ask her to hurry."
+      },
+      {
+       "at": 13,
+       "pic": "dr6d",
+       "film": "Nana stands at the garden gate with a box of paper under her arm",
+       "say": "NANA: Open the gate, Elena."
+      },
+      {
+       "at": 16,
+       "pic": "dr6e",
+       "film": "Neighbors file in past her, each with paper in their hands. The string lights go on",
+       "say": "ELENA: Nana, who are they? NANA: Everyone I ever folded for."
+      },
+      {
+       "at": 21,
+       "pic": "dr6f",
+       "film": "Morning. The arch stands twice as tall, covered in flowers. Tessa stops at the gate",
+       "say": "TESSA: Who paid for all this?"
+      },
+      {
+       "at": 24,
+       "pic": "dr6g",
+       "film": "Nana holds out one last paper flower to Tessa. Cut on Tessa's face",
+       "say": "NANA: Nobody, dear. That's the point."
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v36",
+      "v32",
+      "v33"
+     ],
+     "shots": [
+      "s36",
+      "s32",
+      "s37"
+     ],
+     "notes": {
+      "v32": "Tessa says it to Nana at the gate.",
+      "v33": "Tessa says it as she tears the arch."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v36",
+      "v32",
+      "v33"
+     ],
+     "words": {
+      "v36": [
+       "w36"
+      ],
+      "v32": [
+       "w32"
+      ],
+      "v33": [
+       "w33"
+      ]
+     },
+     "shots": [
+      "s36",
+      "s32",
+      "s37"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Pilot",
+      "sum": "The first episode, ready to generate.",
+      "gen": "MY COUSIN TORE DOWN MY WEDDING ARCH. BY MORNING IT WAS TWICE AS TALL\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Tessa rips the paper-flower arch off its frame while Elena watches.\n\nCHARACTERS\nELENA, 29. Bride. Dark hair in a bun, cream robe, paint on her fingers.\nTESSA, 31. Her cousin. Long brown ponytail, purple dress, gold bracelet.\nNANA, 81. Her grandmother. Grey bun, mustard cardigan, walks with a stick.\n\nSCENE 1. A BACK GARDEN. NIGHT.\n\nTessa rips the paper flowers off the wedding arch. Elena runs out in her robe.\n\nELENA: What are you doing? My wedding is tomorrow.\n\nTessa drops a torn paper flower on the grass.\n\nTESSA: It's paper, Elena. It looks cheap.\nELENA: My grandmother folded those.\n\nTessa steps on the flower.\n\nTESSA: Then ask her to hurry.\n\nNana stands at the garden gate with a box of paper under her arm.\n\nNANA: Open the gate, Elena.\n\nNeighbors file in past her, each with paper in their hands. The string lights go on.\n\nELENA: Nana, who are they?\nNANA: Everyone I ever folded for.\n\nMorning. The arch stands twice as tall, covered in flowers. Tessa stops at the gate.\n\nTESSA: Who paid for all this?\n\nNana holds out one last paper flower to Tessa. Cut on Tessa's face.\n\nNANA: Nobody, dear. That's the point."
+     }
+    ]
+   },
+   {
+    "id": "dr7",
+    "title": "My Husband Asked Where I Slept. He Should Have Checked His Phone",
+    "topic": "An accusation that turns on the person who made it",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v37",
+    "w": "w37",
+    "s": "s37",
+    "str": "t37",
+    "value": "You take her side in the first line, and wait for her to win the last one",
+    "cta": "Cut while the phone is still ringing",
+    "fmt": "Cinematic live action",
+    "edit": "No music. Let the pauses sit. The phone is in the first shot and the last.",
+    "keep": false,
+    "tpl": "m-the-accusation-turns-around",
+    "script": "HOOK\n[Dana steps in at dawn with her coat still on. Carl blocks the kitchen door]\nCARL: Where did you sleep last night?\n\nTHE DODGE\n[Dana puts her keys on the table]\nDANA: In a chair.\nCARL: Whose chair?\n\nTHE PUSH\n[Carl leans over the table]\nDANA: You really want to do this?\nCARL: I want a name, Dana.\n\nTHE NAME\n[Dana sits down]\nDANA: Ruth.\nCARL: Ruth is my mother.\n\nTHE TURN\n[Dana turns her sleeve so he sees the visitor sticker]\nDANA: She called you nine times.\nCARL: My phone was off.\nDANA: I know. So she called me.\n\nCUT\n[A phone rings on the table between them. Cut on Carl's hand, not moving]\nCARL: Who is that?\nDANA: Her surgeon. Pick it up.",
+    "draft": {
+     "secs": 28,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "dr7a",
+       "film": "Dana steps in at dawn with her coat still on. Carl blocks the kitchen door",
+       "say": "CARL: Where did you sleep last night?"
+      },
+      {
+       "at": 4,
+       "pic": "dr7b",
+       "film": "Dana puts her keys on the table",
+       "say": "DANA: In a chair. CARL: Whose chair?"
+      },
+      {
+       "at": 7,
+       "pic": "dr7c",
+       "film": "Carl leans over the table",
+       "say": "DANA: You really want to do this? CARL: I want a name, Dana."
+      },
+      {
+       "at": 13,
+       "pic": "dr7d",
+       "film": "Dana sits down",
+       "say": "DANA: Ruth. CARL: Ruth is my mother."
+      },
+      {
+       "at": 16,
+       "pic": "dr7b",
+       "film": "Dana turns her sleeve so he sees the visitor sticker",
+       "say": "DANA: She called you nine times. CARL: My phone was off. DANA: I know. So she called me."
+      },
+      {
+       "at": 23,
+       "pic": "dr7f",
+       "film": "A phone rings on the table between them. Cut on Carl's hand, not moving",
+       "say": "CARL: Who is that? DANA: Her surgeon. Pick it up."
+      }
+     ]
+    },
+    "test": {
+     "lines": [
+      "v37",
+      "v32",
+      "v33"
+     ],
+     "shots": [
+      "s37",
+      "s31",
+      "s34"
+     ],
+     "notes": {
+      "v32": "Carl says it at the door.",
+      "v33": "Carl says it as she puts down her keys."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v37",
+      "v32",
+      "v33"
+     ],
+     "words": {
+      "v37": [
+       "w37"
+      ],
+      "v32": [
+       "w32"
+      ],
+      "v33": [
+       "w33"
+      ]
+     },
+     "shots": [
+      "s37",
+      "s31",
+      "s34"
+     ]
+    },
+    "eps": [
+     {
+      "t": "Pilot",
+      "sum": "The first episode, ready to generate.",
+      "gen": "MY HUSBAND ASKED WHERE I SLEPT. HE SHOULD HAVE CHECKED HIS PHONE\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Carl stands in the doorway with his arm across it as Dana comes home at dawn.\n\nCHARACTERS\nDANA, 38. Dark ponytail, orange coat, a visitor sticker on her sleeve.\nCARL, 41. Her husband. Short dark hair, charcoal T-shirt.\n\nSCENE 1. A KITCHEN. DAWN.\n\nDana steps in at dawn with her coat still on. Carl blocks the kitchen door.\n\nCARL: Where did you sleep last night?\n\nDana puts her keys on the table.\n\nDANA: In a chair.\nCARL: Whose chair?\n\nCarl leans over the table.\n\nDANA: You really want to do this?\nCARL: I want a name, Dana.\n\nDana sits down.\n\nDANA: Ruth.\nCARL: Ruth is my mother.\n\nDana turns her sleeve so he sees the visitor sticker.\n\nDANA: She called you nine times.\nCARL: My phone was off.\nDANA: I know. So she called me.\n\nA phone rings on the table between them. Cut on Carl's hand, not moving.\n\nCARL: Who is that?\nDANA: Her surgeon. Pick it up."
+     }
+    ]
+   }
+  ],
+  "pos": {},
+  "pool": [
+   {
+    "id": "e15",
+    "who": "HerDreamDrama",
+    "plat": "Shorts",
+    "title": "A bride is stood up as a bet, and calls someone else",
+    "cap": "Stood up for a bet",
+    "views": 1200000,
+    "foll": 44400,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/Cd7xF1PFFr8",
+    "open": {
+     "v": "A man mocks her for wanting to marry his friend",
+     "w": "The same line, as a caption while it is said",
+     "s": "A man laughs in her face, a hand on his shoulder",
+     "look": {
+      "two": 1,
+      "crowd": 0,
+      "text": 1
+     }
+    },
+    "vid": "Cd7xF1PFFr8",
+    "secs": 49,
+    "norm": {
+     "on": "2026-10-08",
+     "avg": 52095,
+     "of": 20,
+     "mid": 118.2,
+     "fb": 16550,
+     "fa": 49000
+    },
+    "all": 18085097
+   },
+   {
+    "id": "e12",
+    "who": "HeartOfGoldStories",
+    "plat": "Shorts",
+    "title": "A homeless girl plays a hotel piano, and someone knows her necklace",
+    "cap": "The necklace",
+    "views": 460000,
+    "foll": 5950,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/LufWPFuISwQ",
+    "open": {
+     "v": "She asks to play the piano for a few minutes",
+     "w": "No words on screen",
+     "s": "A young woman in a worn jacket stands alone in a hotel lobby",
+     "look": {
+      "two": 0,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "LufWPFuISwQ",
+    "secs": 30,
+    "norm": {
+     "on": "2026-08-09",
+     "avg": 25460,
+     "of": 20,
+     "mid": 36.8,
+     "fb": 29000,
+     "fa": 104000
+    },
+    "all": 4220526
+   },
+   {
+    "id": "e13",
+    "who": "StatesideTwists",
+    "plat": "Shorts",
+    "title": "A waiter is pushed into the pool at a party",
+    "cap": "Into the pool",
+    "views": 444000,
+    "foll": 5300,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/0_m8O0ob8As",
+    "open": {
+     "v": "The host tells her to remember who she works for",
+     "w": "No words on screen",
+     "s": "A server walks past the host with a tray, by a pool full of guests",
+     "look": {
+      "two": 1,
+      "crowd": 1,
+      "text": 0
+     }
+    },
+    "vid": "0_m8O0ob8As",
+    "secs": 30,
+    "norm": {
+     "on": "2026-12-17",
+     "avg": 14992,
+     "of": 20,
+     "mid": 80.7,
+     "fb": 4500
+    },
+    "all": 5837902
+   },
+   {
+    "id": "e14",
+    "who": "TalesTruthss",
+    "plat": "Shorts",
+    "title": "A little girl sets up a camera to catch her dad",
+    "cap": "Catching Dad",
+    "views": 363000,
+    "foll": 6510,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/umdb8E2QdXM",
+    "open": {
+     "v": "She asks her mother to put up the camera",
+     "w": "No words on screen",
+     "s": "A girl and her mother in the living room",
+     "look": {
+      "two": 1,
+      "crowd": 0,
+      "text": 0
+     }
+    },
+    "vid": "umdb8E2QdXM",
+    "secs": 138,
+    "norm": {
+     "on": "2026-08-25",
+     "avg": 15365,
+     "of": 20,
+     "mid": 71.2,
+     "fb": 5350
+    },
+    "all": 1243181
+   },
+   {
+    "id": "e16",
+    "who": "Nuel Dramas",
+    "plat": "Shorts",
+    "title": "A family dinner goes wrong when a guest answers back",
+    "cap": "Family dinner",
+    "views": 123000,
+    "foll": 919,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/gPaUCCZpi9o",
+    "open": {
+     "v": "The father questions a guest at dinner",
+     "w": "No words on screen",
+     "s": "A whole family at a long dinner table",
+     "look": {
+      "two": 1,
+      "crowd": 1,
+      "text": 0
+     }
+    },
+    "vid": "gPaUCCZpi9o",
+    "secs": 82,
+    "norm": {
+     "on": "2026-11-13",
+     "avg": 1639,
+     "of": 20,
+     "mid": 464.2,
+     "fb": 387.5,
+     "fa": 472.5
+    },
+    "all": 230881
+   }
+  ],
+  "note": "Every story here is original. Only the opening lines are quoted, word for word, from the videos on the board.",
+  "rev": 1
  }
 ]

@@ -24,12 +24,12 @@ export const sofa = (win = true) => fill("#e9d9c4") + (win ? rect(16, 26, 72, 92
 export const fridge = () => fill("#cfd8db") + rect(12, 10, 156, 320, "#f4f8f8", 8) + rect(20, 18, 140, 310, "#dfeaec", 5) + many(3, (i) => rect(20, 100 + i * 78, 140, 5, "#b9cbcf"));
 
 // People. top is the shirt, face is smile, flat, sigh, tired or oh.
-export const person = ({ top = C.teal, trim = C.tealD, face = "smile", badge = true, hair = "bun", skin = C.skin, skinD = C.skinD, neck = "v" } = {}) => {
-  const brow = { smile: "M74 124q5-4 10 0M96 124q5-4 10 0", flat: "M74 123h10M96 123h10", sigh: "M73 125l11-4M107 125l-11-4", tired: "M73 126l11-3M107 126l-11-3", oh: "M73 119q6-5 11 0M96 119q6-5 11 0" }[face];
-  const eyes = face === "sigh" || face === "tired" ? line("M74 134q5 4 10 0M96 134q5 4 10 0", C.hair, 2.5) : dot(79, 133, 3, C.hair) + dot(101, 133, 3, C.hair);
-  const mouth = { smile: line("M81 149q9 8 18 0", "#6d2f22", 2.5), flat: line("M82 151h16", "#6d2f22", 2.5), sigh: oval(90, 151, 5, 3.5, "#6d2f22"), tired: line("M82 153q8-6 16 0", "#6d2f22", 2.5), oh: oval(90, 151, 5, 6, "#6d2f22") }[face];
-  const back = hair === "bun" ? dot(90, 84, 17, C.hair) + oval(90, 128, 36, 40, C.hair) : hair === "tail" ? path("M112 98C146 96 142 150 128 172C124 150 122 130 108 116z", C.hair) + oval(90, 128, 35, 39, C.hair) : "";
-  const front = hair === "short" ? path("M60 132C52 92 72 84 92 85C116 86 128 100 120 132C117 118 112 110 104 109C90 113 74 110 68 112C63 118 62 124 60 132Z", C.hair) : path("M61 134C56 98 74 88 92 89C114 90 124 104 119 134C116 114 104 106 88 107C74 108 65 116 61 134Z", C.hair);
+export const person = ({ top = C.teal, trim = C.tealD, face = "smile", badge = true, hair = "bun", skin = C.skin, skinD = C.skinD, neck = "v", hairC = C.hair } = {}) => {
+  const brow = { smile: "M74 124q5-4 10 0M96 124q5-4 10 0", flat: "M74 123h10M96 123h10", sigh: "M73 125l11-4M107 125l-11-4", tired: "M73 126l11-3M107 126l-11-3", oh: "M73 119q6-5 11 0M96 119q6-5 11 0", angry: "M72 120l13 6M108 120l-13 6", shock: "M72 116q7-6 12 0M96 116q7-6 12 0" }[face];
+  const eyes = face === "sigh" || face === "tired" ? line("M74 134q5 4 10 0M96 134q5 4 10 0", C.hair, 2.5) : face === "shock" ? dot(79, 133, 6, "#fff") + dot(101, 133, 6, "#fff") + dot(79, 133, 3, C.hair) + dot(101, 133, 3, C.hair) : dot(79, 133, 3, C.hair) + dot(101, 133, 3, C.hair);
+  const mouth = { smile: line("M81 149q9 8 18 0", "#6d2f22", 2.5), flat: line("M82 151h16", "#6d2f22", 2.5), sigh: oval(90, 151, 5, 3.5, "#6d2f22"), tired: line("M82 153q8-6 16 0", "#6d2f22", 2.5), oh: oval(90, 151, 5, 6, "#6d2f22"), angry: line("M81 154q9-7 18 0", "#6d2f22", 3), shock: oval(90, 153, 6, 8, "#6d2f22") }[face];
+  const back = hair === "bun" ? dot(90, 84, 17, hairC) + oval(90, 128, 36, 40, hairC) : hair === "tail" ? path("M112 98C146 96 142 150 128 172C124 150 122 130 108 116z", hairC) + oval(90, 128, 35, 39, hairC) : "";
+  const front = hair === "short" ? path("M60 132C52 92 72 84 92 85C116 86 128 100 120 132C117 118 112 110 104 109C90 113 74 110 68 112C63 118 62 124 60 132Z", hairC) : path("M61 134C56 98 74 88 92 89C114 90 124 104 119 134C116 114 104 106 88 107C74 108 65 116 61 134Z", hairC);
   return back + rect(78, 150, 24, 40, skinD) + path("M14 320C14 236 34 200 74 188L90 208L106 188C146 200 166 236 166 320Z", top) + (neck === "v" ? line("M74 188L90 212L106 188", trim, 5) : path("M72 186q18 16 36 0l4 8q-22 20-44 0z", trim)) + oval(90, 132, 28, 34, skin) + front + line(brow, C.hair, 2.5) + eyes + mouth + (badge ? rect(42, 236, 22, 30, "#fff", 3) + rect(42, 236, 22, 8, C.o, 3) + line("M47 252h12M47 258h8", "#9db0b2", 2) : "");
 };
 // An arm from the shoulder or the frame's edge (x1 y1) to the hand (x2 y2). `cut` is how far up the sleeve goes, 0 to 1.

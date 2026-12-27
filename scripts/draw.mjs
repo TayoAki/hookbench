@@ -16,6 +16,42 @@ const wide = (inner) => box(16, 92, 148, 112, inner);
 const inCar = () => fill("#16242e") + path("M14 0h152l14 120H0z", "#22343d") + path("M24 10h132l10 92H14z", "#101e29") + dot(42, 40, 3, "#ffe2a0") + dot(130, 30, 3, "#ffe2a0") + dot(146, 62, 4, "#ffcb45") + dot(28, 72, 4, "#ffcb45") + rect(38, 92, 104, 150, "#5a2a2a", 20) + rect(62, 72, 56, 36, "#6d3434", 12);
 const fridgeFood = rect(26, 60, 54, 40, "#fff", 4) + rect(26, 74, 54, 26, "#cf4a32", 3) + rect(24, 56, 58, 8, C.teal, 3) + rect(92, 60, 54, 40, "#fff", 4) + rect(92, 74, 54, 26, C.g, 3) + rect(90, 56, 58, 8, C.o, 3);
 
+// Short dramas: the cast, the places, and one or two people in a place
+const W = { grey: "#b9b4b0", blond: "#cfa35f", red: "#7a3b22" }, pale = { skin: C.skin2, skinD: C.skin2D }, dark = { skin: "#7a4a33", skinD: "#6a3f2b" };
+const who = (top, trim, hair, x = {}) => (face) => ({ top, trim, hair, badge: false, ...x, face });
+const brett = who("#2b3a67", "#1f2b4f", "short", pale), lorna = who("#8d5a7a", "#744763", "bun", { ...pale, hairC: W.grey, neck: "round" }), nadia = who("#e0a63a", "#c08a26", "tail"), dale = who("#7d8a90", "#66737a", "short", { ...pale, hairC: C.skin2 });
+const mara = who(C.g, C.gD, "tail"), grant = who("#2f3b42", "#1f292e", "short", pale), okoro = who("#6f4b30", "#573a25", "short", { ...dark, hairC: W.grey });
+const celeste = who(C.r, "#9d3423", "bun", { ...pale, hairC: W.blond }), rosa = who("#eef0ee", "#cfd5d2", "bun", { hairC: W.grey }), dante = who("#fbfbf8", "#d5dad8", "short");
+const vance = who("#3a474d", "#2a353a", "short", { ...pale, hairC: W.grey }), iris = who(C.oD, "#c04e2f", "tail"), pilot = who("#22344d", "#182639", "short", dark), holt = who("#aab3b8", "#8f999f", "bun", { ...pale, hairC: "#d9d6d2" });
+const june = who(C.teal, C.tealD, "tail"), vivian = who("#7fb2d0", "#6597b5", "bun", { ...pale, hairC: W.red }), mark = who("#7d7391", "#675d7b", "short"), poppy = who("#f29db0", "#dd8299", "bun", { neck: "round" });
+const elena = who("#f3e3b8", "#dcc88f", "bun", pale), tessa = who(C.p, C.pD, "tail", { ...pale, hairC: "#5a3a24" }), nana = who("#d59f35", "#b98526", "bun", { ...pale, hairC: W.grey, neck: "round" });
+const carl = who("#4a565b", "#38444a", "short", pale), dana = who(C.o, C.oD, "tail"), helene = who("#3a5a45", "#2b4635", "bun", { ...pale, hairC: W.blond }), owen = who("#b08a57", "#957244", "short", pale), jonas = who(C.y, "#e0ab25", "short", dark);
+const one = (bg, a, x = "") => bg + person(a) + x, duo = (bg, a, b, x = "") => bg + at(-34, 74, 0.76, person(a)) + at(78, 66, 0.78, person(b)) + x;
+const crowd = (y = 128, c = "#8fa9a8", d = "#7d9897") => [8, 38, 66, 96, 126, 156, 182].map((x, i) => dot(x, y + (i % 2) * 7, 11, i % 2 ? c : d) + path(`M${x - 17} ${y + 52}q0-38 17-38t17 38z`, i % 2 ? c : d)).join("");
+const washers = (y) => [0, 1, 2, 3].map((i) => rect(3 + i * 45, y, 40, 56, "#f4f8f8", 4) + rect(3 + i * 45, y, 40, 10, "#c4d3d6", 4) + dot(23 + i * 45, y + 33, 15, "#9fb7bd") + dot(23 + i * 45, y + 33, 11, ["#5a7f8a", "#8d73d8", "#e0a63a", "#c4452f"][i])).join("");
+const laundry = () => fill("#dce9ea") + washers(20) + washers(82) + rect(0, 236, 180, 84, "#c6d6d8");
+const lobby = () => fill("#ead9bd") + [14, 142].map((x) => rect(x, 0, 24, 232, "#f6ecd9") + rect(x - 4, 224, 32, 10, "#d4bd95")).join("") + path("M70 0h40l-8 26H78z", "#d9a441") + [76, 90, 104].map((x) => dot(x, 32, 5, "#fff3cf")).join("") + rect(0, 234, 180, 86, "#cdb28a");
+const line2 = () => fill("#39474b") + rect(0, 34, 180, 6, "#55666b") + [20, 52, 84, 116, 148].map((x, i) => line(`M${x} 40v14`, "#55666b", 3) + dot(x, 66, 12, i % 2 ? "#8b9a9e" : "#aab7bb")).join("") + rect(0, 232, 180, 88, "#aab7bb") + rect(0, 232, 180, 6, "#d5dcde");
+const hangar = () => fill("#c9d6da") + path("M0 0h180v36Q90 76 0 36z", "#9fb0b6") + rect(20, 96, 140, 30, "#f4f8f8", 15) + path("M132 98l26-44h14l-8 46z", C.teal) + path("M66 112h52l22 30H40z", "#dfe7ea") + [40, 56, 72, 88, 104].map((x) => dot(x, 108, 3.5, "#5a7f8a")).join("") + rect(0, 222, 180, 98, "#aebcc0");
+const cafe = () => fill("#f1e2cd") + rect(12, 34, 156, 6, C.woodD) + rect(12, 78, 156, 6, C.woodD) + [24, 50, 76, 102, 128, 150].map((x, i) => rect(x, 18, 14, 16, [C.teal, "#fff", C.o][i % 3], 3) + rect(x, 62, 14, 16, ["#fff", C.y, C.teal][i % 3], 3)).join("") + rect(0, 238, 180, 82, C.wood) + rect(0, 238, 180, 7, C.woodD);
+const lights = line("M0 26Q45 58 90 30T180 26", "#e8d9a8", 2) + [14, 36, 60, 84, 108, 134, 158].map((x, i) => dot(x, 40 + (i % 3) * 5, 5, C.y)).join("");
+const garden = (on = true) => (on ? fill("#22384a") + path("M0 190Q50 160 100 186T180 176V320H0z", "#2f5a47") : fill("#cfe6ea") + dot(148, 44, 20, "#ffe2a0") + path("M0 190Q50 160 100 186T180 176V320H0z", "#7fb26c")) + (on ? lights : "");
+const flower = (x, y, s = 1, c = "#f7b9c4") => at(x, y, s, [0, 72, 144, 216, 288].map((r) => `<ellipse cx="0" cy="-8" rx="6" ry="9" fill="${c}" transform="rotate(${r})"/>`).join("") + dot(0, 0, 5, C.y));
+const arch = (full = 1) => line("M34 236V120Q34 60 90 60T146 120V236", "#fff", 7) + (full ? [[34, 224], [34, 196], [34, 168], [34, 140], [38, 112], [50, 84], [70, 66], [92, 60], [114, 66], [132, 84], [142, 112], [146, 140], [146, 168], [146, 196], [146, 224]].map(([x, y], i) => flower(x, y, 1.25, ["#f7b9c4", "#fff", "#ffcb45", "#c9b4e6"][i % 4])).join("") : "");
+const dawnRoom = () => fill("#f3dcc0") + rect(18, 24, 66, 82, "#f9c98d") + line("M18 24h66v82H18zM51 24v82M18 64h66", "#fff", 5) + rect(112, 0, 68, 236, "#d9b98f") + rect(120, 14, 52, 96, "#cda979", 3) + rect(0, 244, 180, 76, C.wood) + rect(0, 244, 180, 6, C.woodD);
+const yard = () => fill("#cfe3ea") + path("M0 96L46 56l46 40v110H0z", C.r) + path("M-4 100L46 54l50 46-6 6-44-40-44 40z", "#fff") + rect(26, 130, 40, 76, "#7d2c1d") + line("M26 130l40 76M66 130l-40 76", "#fff", 3) + rect(0, 204, 180, 116, "#c9ab7c") + line("M96 170h84M96 188h84M110 160v44M146 160v44", "#fff", 5);
+const truck = (x, y, s = 1) => at(x, y, s, rect(0, 26, 118, 38, "#8a6b45", 5) + path("M62 26l10-26h32l14 26z", "#8a6b45") + path("M70 24l7-18h24l9 18z", "#bfe0e6") + rect(84, 13, 13, 10, C.ink, 2) + dot(26, 66, 13, C.ink) + dot(26, 66, 6, "#aab7bb") + dot(94, 66, 13, C.ink) + dot(94, 66, 6, "#aab7bb") + [[12, 50], [40, 56], [58, 44], [108, 52]].map(([a, b]) => dot(a, b, 4, "#5f4526")).join(""));
+const papers = (x, y, r = 0, s = 1) => at(x, y, s, rect(3, 4, 54, 68, "#dfe5e4", 2) + rect(0, 0, 54, 68, "#fff", 2) + line("M8 14h38M8 24h38M8 34h30M8 44h38M8 58h16", "#9db0b2", 2.5), r);
+const key = (x, y, s = 1, r = 0) => at(x, y, s, dot(0, 0, 13, C.y) + dot(0, 0, 6, "#c08a26") + rect(-3, 11, 6, 34, C.y) + rect(3, 32, 9, 5, C.y) + rect(3, 40, 7, 5, C.y), r);
+const tin = (x, y, s = 1, c = C.r) => at(x, y, s, rect(-26, -14, 52, 34, c, 5) + rect(-28, -20, 56, 10, C.y, 4) + rect(-8, -26, 16, 6, "#c08a26", 2));
+const umbrella = (x, y, s = 1, r = 0) => at(x, y, s, path("M-10 0Q0-66 10 0z", "#2f6fb0") + path("M-3 0Q0-62 3 0z", "#245a92") + line("M0 0v26q0 10 9 10t8-8", C.woodD, 4) + line("M0-60v-8", C.woodD, 3), r);
+const rose = (x, y, r = 0, s = 1) => at(x, y, s, line("M0 0v34", C.gD, 3) + path("M0 20q12-10 14 0q-8 8-14 4z", C.g) + dot(0, -4, 9, C.r) + dot(-2, -6, 5, "#e2685a"), r);
+const book = (x, y, s = 1, r = 0) => at(x, y, s, rect(-28, -20, 56, 40, "#8a5a3a", 3) + rect(-24, -17, 48, 34, "#fdf3dc", 2) + line("M0-17v34", "#d9c49a", 2) + line("M-19-8h14M-19 0h14M-19 8h10M6-8h13M6 0h13M6 8h9", "#b79d6b", 1.8), r);
+const toolbox = (x, y, s = 1) => at(x, y, s, line("M-14-14v-10h28v10", C.ink, 5) + rect(-32, -14, 64, 36, C.r, 4) + rect(-32, -14, 64, 9, "#8f2f1f", 4) + rect(-6, -8, 12, 8, C.y, 2) + [-22, 0, 20].map((a) => path(`M${a} 26q-5 9 0 12q5-3 0-12z`, "#5a9fc4")).join(""));
+const spoon = (x, y, s = 1, r = 0) => at(x, y, s, oval(0, 0, 9, 13, "#eef3f4") + oval(0, 0, 6, 9, "#cfd8db") + rect(-2.5, 12, 5, 44, "#eef3f4", 2), r);
+const child = (face, x, y, s = 0.52) => at(x, y, s, dot(62, 100, 14, C.hair) + dot(118, 100, 14, C.hair) + person(poppy(face)));
+const pen = (x, y, r = 30) => at(x, y, 1, rect(-3, -26, 6, 44, C.ink, 2) + path("M-3 18h6l-3 9z", C.y), r);
+
 const shots = {
   // Meal prep for nurses. A night shift, hour by hour
   "coffee-up": lockers() + person() + line("M154 268L147 204", C.skin, 20) + path("M118 196C150 200 172 226 174 262C176 292 170 306 152 306C134 306 126 290 124 262Z", C.tealD) + line("M137 247L171 243", "#1d555d", 5) + cup + [[129, 166], [130, 175], [131, 184]].map(([x, y]) => rect(x, y, 17, 8, C.skin, 4)).join(""),
@@ -154,6 +190,57 @@ const shots = {
   "counter-closed": kitchen("#f5ead6") + person({ face: "flat", badge: false }) + rect(0, 262, 180, 58, C.pale) + rect(44, 196, 92, 78, C.ink, 9) + line("M70 196c0-22 40-22 40 0", C.ink, 7) + rect(54, 226, 72, 34, "#2a3e44", 5) + arm(12, 300, 48, 232, { cut: 0.5 }) + arm(168, 300, 132, 232, { cut: 0.5 }),
   "counter-snack": kitchen("#f5ead6") + person({ face: "oh", badge: false }) + rect(0, 262, 180, 58, C.pale) + rect(24, 214, 90, 60, C.ink, 8) + nuts(136, 168, 0.9) + arm(172, 304, 138, 196, { cut: 0.5 }) + fingers(118, 182, 0, { w: 32 }) + arm(10, 300, 40, 232, { cut: 0.5 }),
   "water-fill": fill("#cfd8db") + rect(20, -10, 160, 340, "#dfe7ea", 6) + line("M98 0V320", "#b4c2c7", 3) + rect(108, 70, 9, 120, C.steelD, 4) + rect(34, 96, 52, 92, "#39474b", 6) + rect(48, 100, 24, 12, "#8b9a9e", 3) + line("M60 112v26", "#9fd0dc", 5) + path("M44 138h32l-4 44H48z", C.p) + arm(-10, 296, 40, 176, { cut: 0.45 }) + fingers(32, 152, 0, { w: 30 }),
+  // Short dramas
+  "dr1a": duo(laundry() + crowd(150), brett("angry"), lorna("flat"), rect(0, 246, 180, 74, "#f4f8f8") + rect(0, 246, 180, 8, "#c4d3d6") + papers(66, 228, -8, 0.9)),
+  "dr1b": one(laundry(), lorna("flat"), tin(90, 262, 1.5) + arm(24, 316, 56, 268, { cut: 0.6, sleeve: "#744763", skin: C.skin2 }) + arm(156, 316, 124, 268, { cut: 0.6, sleeve: "#744763", skin: C.skin2 })),
+  "dr1c": one(laundry() + crowd(140), brett("smile"), arm(150, 280, 166, 176, { cut: 0.6, sleeve: "#1f2b4f", skin: C.skin2 })),
+  "dr1d": duo(laundry(), brett("flat"), lorna("smile"), rect(0, 246, 180, 74, "#f4f8f8") + rect(0, 246, 180, 8, "#c4d3d6") + papers(34, 226, 8, 0.9)),
+  "dr1e": one(laundry(), dale("oh"), arm(150, 312, 136, 236, { cut: 0.5, sleeve: "#66737a", skin: C.skin2 }) + pen(140, 226)),
+  "dr1f": one(laundry(), nadia("smile"), arm(150, 300, 148, 190, { cut: 0.5, sleeve: "#c08a26" }) + key(148, 158, 1.3)),
+  "dr1g": duo(laundry(), lorna("smile"), brett("shock"), arm(30, 306, 76, 236, { cut: 0.55, sleeve: "#744763", skin: C.skin2 }) + pen(82, 222, 20)),
+  "dr2a": duo(lobby() + crowd(146, "#c9b28c", "#bba37c"), grant("angry"), mara("oh"), rose(74, 226, 70) + rose(98, 250, 120) + rose(60, 268, 40) + rose(120, 282, 80) + rose(88, 200, -30) + at(26, 270, 1, path("M0 0l44-10 8 34-44 10z", "#8fa4aa"), 12)),
+  "dr2b": one(lobby(), mara("flat"), rose(62, 246, -14, 1.2) + rose(90, 236, 2, 1.2) + rose(118, 246, 16, 1.2) + arm(24, 318, 70, 286, { cut: 0.4, sleeve: C.gD }) + arm(156, 318, 110, 286, { cut: 0.4, sleeve: C.gD })),
+  "dr2c": one(lobby() + crowd(140, "#c9b28c", "#bba37c"), grant("angry"), arm(150, 296, 148, 180, { cut: 0.55, sleeve: "#1f292e", skin: C.skin2 }) + tin(146, 160, 0.95)),
+  "dr2d": one(lobby() + crowd(140, "#c9b28c", "#bba37c"), okoro("flat"), at(116, 252, 1, line("M14 0v-10h20v10", C.ink, 4) + rect(0, 0, 50, 40, "#4a2f1d", 4))),
+  "dr2e": duo(lobby(), okoro("flat"), grant("flat"), tin(88, 246, 0.95)),
+  "dr2f": duo(lobby(), mara("smile"), okoro("smile"), papers(64, 218, -4, 1.1) + tin(118, 284, 0.8)),
+  "dr2g": one(lobby(), grant("shock")),
+  "dr3a": duo(line2() + crowd(138, "#5d6d72", "#52625f"), celeste("angry"), rosa("oh"), spoon(92, 256, 1.1, 64)),
+  "dr3b": one(line2(), rosa("flat"), book(56, 268, 0.8, -10) + arm(156, 318, 126, 236, { cut: 0.45, sleeve: "#cfd5d2" }) + spoon(128, 206, 1.1, 14)),
+  "dr3c": one(line2(), dante("angry")),
+  "dr3d": duo(line2() + crowd(138, "#5d6d72", "#52625f"), celeste("smile"), dante("angry")),
+  "dr3e": duo(line2(), rosa("smile"), dante("smile"), book(90, 266, 1.15, -4)),
+  "dr3f": one(line2() + crowd(138, "#5d6d72", "#52625f"), celeste("shock")),
+  "dr4a": duo(hangar() + crowd(160, "#8fa3ab", "#80949c"), vance("angry"), iris("flat"), toolbox(134, 280, 0.95)),
+  "dr4b": one(hangar(), iris("flat"), toolbox(90, 276, 1.3)),
+  "dr4c": one(hangar() + crowd(160, "#8fa3ab", "#80949c"), vance("angry"), arm(154, 316, 128, 246, { cut: 0.55, sleeve: "#2a353a", skin: C.skin2, w: 24 })),
+  "dr4d": duo(hangar(), vance("flat"), pilot("oh")),
+  "dr4e": one(hangar() + crowd(160, "#8fa3ab", "#80949c"), holt("flat")),
+  "dr4f": duo(hangar(), holt("angry"), vance("shock"), at(82, 236, 1, rect(0, 0, 28, 38, "#fff", 3) + rect(0, 0, 28, 10, C.o, 3) + line("M6 20h16M6 28h10", "#9db0b2", 2))),
+  "dr5a": duo(cafe(), june("smile"), vivian("smile"), umbrella(166, 208, 0.9) + line("M62 250L112 246", C.skin, 15) + child("oh", 42, 168, 0.5) + line("M112 266L134 214", C.skin, 9)),
+  "dr5b": one(cafe(), vivian("smile")),
+  "dr5c": duo(cafe(), june("flat"), poppy("flat")),
+  "dr5e": one(cafe(), poppy("oh"), umbrella(152, 196, 1.5)),
+  "dr5f": one(cafe(), mark("smile"), arm(152, 312, 140, 216, { cut: 0.5, sleeve: "#675d7b" }) + umbrella(142, 190, 1.4, 8)),
+  "dr5g": duo(cafe(), june("flat"), mark("shock"), umbrella(150, 268, 1.1, 60)),
+  "dr6a": duo(garden() + arch(0), tessa("angry"), elena("oh"), [[70, 196], [96, 224], [62, 252], [112, 262], [88, 288], [40, 280]].map(([x, y], i) => flower(x, y, 1.1, ["#f7b9c4", "#fff", "#c9b4e6"][i % 3])).join("")),
+  "dr6b": one(garden(), tessa("smile"), arm(150, 300, 150, 206, { cut: 0.5, sleeve: C.pD, skin: C.skin2 }) + flower(150, 184, 1.5)),
+  "dr6c": garden() + path("M58 0h46l8 206q2 26-22 28H38q-14-2-8-18l26-14z", C.p) + rect(26, 216, 88, 18, C.ink, 8) + flower(66, 246, 2) + flower(140, 268, 1.3, "#fff"),
+  "dr6d": one(garden(), nana("smile"), at(44, 238, 1, rect(0, 0, 92, 60, C.kraft, 4) + rect(0, 0, 92, 14, C.kraftD, 4)) + flower(66, 234, 1.2) + flower(92, 230, 1.2, "#fff") + flower(118, 236, 1.2, C.y)),
+  "dr6e": garden() + crowd(150, "#5f8a86", "#527a77") + at(0, 74, 1, crowd(150, "#e0a63a", "#c4693f")) + [[22, 238], [66, 232], [112, 240], [156, 232]].map(([x, y], i) => flower(x, y, 1.2, ["#f7b9c4", "#fff", "#c9b4e6", C.y][i])).join(""),
+  "dr6f": garden(false) + at(-18, -44, 1.2, arch(1)) + at(48, 122, 0.46, person(tessa("shock"))),
+  "dr6g": duo(garden(false), nana("smile"), tessa("shock"), arm(24, 306, 78, 238, { cut: 0.55, sleeve: "#b98526", skin: C.skin2 }) + flower(86, 222, 1.5)),
+  "dr7a": duo(dawnRoom(), dana("flat"), carl("angry"), line("M112 226L186 200", "#38444a", 24)),
+  "dr7b": one(dawnRoom(), dana("flat"), rect(36, 244, 40, 24, "#fff", 4) + rect(36, 244, 40, 8, C.teal, 4) + line("M42 260h26", "#9db0b2", 2)),
+  "dr7c": one(dawnRoom(), carl("angry"), rect(0, 268, 180, 52, C.woodD) + arm(20, 300, 44, 264, { cut: 0.6, sleeve: "#38444a", skin: C.skin2 }) + arm(160, 300, 136, 264, { cut: 0.6, sleeve: "#38444a", skin: C.skin2 })),
+  "dr7d": duo(dawnRoom(), dana("flat"), carl("oh")),
+  "dr7f": wood() + phone(46, 66, 88, 158, rect(54, 76, 72, 138, "#22343d", 6) + dot(90, 122, 20, "#5b6b70") + dot(72, 188, 11, C.r) + dot(108, 188, 11, C.g)) + line("M34 96q-10 20 0 40M20 86q-16 30 0 60M146 96q10 20 0 40M160 86q16 30 0 60", C.o, 4) + arm(190, 316, 158, 262, { cut: 0.4, sleeve: "#38444a", skin: C.skin2, w: 26 }),
+  "dr8a": duo(yard() + truck(52, 126, 1) + line("M176 60v70q0 14-14 14", C.ink, 6), helene("angry"), owen("oh")),
+  "dr8b": one(yard(), owen("flat"), arm(152, 306, 146, 204, { cut: 0.5, sleeve: "#957244", skin: C.skin2, w: 24 })),
+  "dr8c": one(yard() + truck(52, 118, 1), helene("angry")),
+  "dr8d": one(yard(), jonas("shock")),
+  "dr8e": duo(yard(), helene("oh"), jonas("shock"), line("M56 246L104 240", C.skin2, 15)),
+  "dr8f": yard() + path("M0 320L70 206h40L180 320z", "#b79663") + truck(20, 116, 1.25) + line("M168 150v-60h-20", C.o, 7) + line("M148 90v50", C.ink, 4),
 };
 function many2(list, f) { return list.map((a) => f(...a)).join(""); }
 

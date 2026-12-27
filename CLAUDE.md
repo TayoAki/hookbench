@@ -113,6 +113,19 @@ The person's own results are in their browser (`hookbench:me`, `hookbench:log`),
 - No clear difference: talking or not, how fast it cuts, bright or dark, food held up to the camera.
 - Not measured: value and calls to action. That needs transcripts from both hits and misses. YouTube started refusing requests after about 1,000 lookups in an hour, so collect slowly, over days, and stop when it says no.
 
+## Short drama boards
+
+A drama board has `kind: 'drama'`. It works like the others, with these differences:
+
+- **The stories are original.** Take the pattern from a winner: how it opens, where it turns, where it cuts. Never take its title, characters, setting, object or plot. The one thing quoted is its first spoken line, word for word, and only when that line could open many stories. If the line only fits that one scene, keep the video as a reference and write no idea from it.
+- **Titles carry the hook.** The forecast reads the idea's title (`reads: 'title'`), because it learned from titles. Topics and title styles are in `scripts/topics/drama.json` and `drama-hooks.json`.
+- **First frame.** Each first shot has its own `look`: `two` (two or more people), `crowd` (others watching) and `text` (words on it), going by the shot you plan. In 108 pairs, labeled without knowing which was the hit, `two` was in 51% of hits and 34% of misses (luck 0.01), `crowd` in 12% and 5% (0.077), and `text` in 22% and 31% (0.049). Together they picked the hit 61 times in 100 on creators left out. Fourteen things were checked.
+- **No clear difference:** story type, length (150 pairs, 52 seconds against 56), a close-up face, a wedding, a visible fight, a child, a uniform. The one-minute rule from the nurses board didn't show up here. Pilots still stay near 30 seconds, since that's cheaper to make.
+- **Titles with a family member** looked strong at first (16 against 11). Without the videos found by searching, it was 14 against 12 (luck 0.127), so don't claim it.
+- Each idea has `eps`: full episode scripts in the format the video generator takes, with the characters repeated word for word. The idea with the best odds goes first and gets a whole season (`season`).
+- For a new account, `start` is the views to assume, and `fresh` is what new accounts did. They were found by searching, so say that it flatters them.
+- Label AI videos as altered or synthetic when posting.
+
 ## The top 10
 
 The site scores every mix of a spoken line, words on screen, first shot and video, and lists the best 10. Put `fits` on each idea: `{lines, words, shots}`, the ids of the openings that make sense with it. `words` lists the words on screen for each spoken line, and they have to say the same thing as the line. Leave out any opening that promises something the video doesn't show. Only use real lines and shots from the reference videos.

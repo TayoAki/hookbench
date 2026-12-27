@@ -49,6 +49,7 @@ for (const b of boards) {
     const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
     need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);
     need(p.title && p.value && p.angle && p.cta && p.fmt && p.edit && p.script && ["edu", "story", "auth"].includes(p.type), `${at}: "${p.title}" is missing one of its seven parts or its script`);
+    if (p.eps) need(p.eps.length && p.eps.every((e) => e.t && e.sum && /^CHARACTERS$/m.test(e.gen) && /No establishing shot/.test(e.gen)), `${at}: "${p.title}" has an episode without its characters or opening`);
     if (!p.draft) continue;
     const d = `${at}: the draft of "${p.title}"`, S = p.draft.shots;
     need(S.length >= 4 && S[0].at === 0 && S.every((s, i) => !i || s.at > S[i - 1].at) && p.draft.secs > S.at(-1).at, `${d}: its shots are out of order or run past the end`);
@@ -70,9 +71,9 @@ for (const [id, o] of Object.entries(odds)) {
   need(o.at.every((t, i) => !i || t > o.at[i - 1]), `${at}: the marks in "at" should go up`);
   for (const r of o.hooks) try { new RegExp(r, "i"); } catch { need(false, `${at}: a hook pattern doesn't work: ${r}`); }
   for (const k of o.pick) need(k.id && k.name && o.hooks[k.at] && k.hit >= 0 && k.rest >= 0, `${at}: hook style ${k.id} is missing something`);
-  need(o.unseen > 0 && o.tested > 0 && o.top?.length === 2 && o.settle?.at.length > 3 && o.parts?.right > 0 && [o.batch?.all, o.batch?.near].every((x) => x?.at.every(([n, p], i, l) => !i || (n > l[i - 1][0] && p >= l[i - 1][1]))) && Object.values(o.parts.add).length === 6 && Object.values(o.parts.add).every(Number.isFinite) && ["afterHit", "twoOfThree", "remakeHit", "remakeMiss"].every((k) => o.heat?.[k]?.hit >= 0 && o.heat[k].rest >= 0) && o.test.length >= 3 && o.test.every((t) => t.every((n) => n >= 0 && n <= 100)), `${at}: it needs a test on creators it didn't learn from`);
+  need(o.unseen > 0 && o.tested > 0 && o.top?.length === 2 && (!o.settle || o.settle.at.length > 3) && o.parts?.right > 0 && [o.batch?.all, o.batch?.near ?? o.batch?.all].every((x) => x?.at.every(([n, p], i, l) => !i || (n > l[i - 1][0] && p >= l[i - 1][1]))) && (o.parts.look ? o.parts.look.every((x) => x.k && x.name && Number.isFinite(x.yes) && Number.isFinite(x.no)) : Object.values(o.parts.add).length === 6 && Object.values(o.parts.add).every(Number.isFinite)) && ["afterHit", "twoOfThree", "remakeHit", "remakeMiss"].every((k) => o.heat?.[k]?.hit >= 0 && o.heat[k].rest >= 0) && o.test.length >= 3 && o.test.every((t) => t.every((n) => n >= 0 && n <= 100)), `${at}: it needs a test on creators it didn't learn from`);
   need(Number.isFinite(o.typical.skew) && Number.isFinite(o.typical.form) && Number.isFinite(o.typical.sd) && o.typical.heat?.length === 8, `${at}: typical numbers are missing`);
-  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && o.topics.includes(i.kind ?? k) && i.like && i.n > 0 && i.hit >= 0 && i.rest >= 0 && i.luck > 0 && i.luck <= 1 && o.bench.ideas[k]?.saves >= 0, `${at}: idea ${k} doesn't add up`);
+  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && o.topics.includes(i.kind ?? k) && i.like && i.n > 0 && i.hit >= 0 && i.rest >= 0 && i.luck > 0 && i.luck <= 1 && (!o.bench || o.bench.ideas[k]?.saves >= 0), `${at}: idea ${k} doesn't add up`);
 }
 for (const t of templates) {
   need(LINK.test(t.from?.url) && t.from.vid && t.name && t.hear && t.read && t.see && t.cta && t.fmt && t.edit && t.topic && t.value && t.angle && t.when, `template ${t.id}: something is missing`);

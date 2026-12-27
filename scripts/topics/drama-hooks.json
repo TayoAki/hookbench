@@ -1,0 +1,20 @@
+{
+ "she / he": "^\\W*(she|he|they|her|his)\\b",
+ "the": "^\\W*the\\b",
+ "my / i": "^\\W*(my|i)\\b",
+ "question": "\\?",
+ "episode number": "\\bep(isode)?\\.? ?\\d|\\bpart ?\\d|\\bpt\\.? ?\\d",
+ "a turn": "\\.\\.\\.|…|\\bthen\\b|\\buntil\\b",
+ "but": "\\bbut\\b",
+ "pov": "\\bpov\\b",
+ "when": "^\\W*(when|the moment|the day|what happens)\\b",
+ "did not know": "(didn'?t|don'?t|doesn'?t|never|no idea|had no).{0,14}(know|knew|idea|realiz)",
+ "just a": "\\bjust an?\\b|\\bthought\\b",
+ "quote": "[“\"][^“”\"]{5,}[”\"]",
+ "in front of": "in front of|everyone|whole",
+ "secret": "secret|hidden|truth",
+ "wrong": "\\bwrong\\b",
+ "number": "\\d+ ?(years?|days?|minutes?|hours?|months?)",
+ "short title": "^.{1,30}$",
+ "long title": "^.{60,}$"
+}

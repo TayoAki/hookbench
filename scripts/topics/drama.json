@@ -1,0 +1,48 @@
+{
+ "about": {
+  "people": "\\b(she|he|her|his|him|they|my|girl|boy|man|woman|wife|husband|mom|dad|mother|father|daughter|son|sister|brother|ceo|boss|maid|waitress|bride|groom|billionaire|family)\\b",
+  "turn": "secret|then|until|but|never|wrong|truth|reveal|betray|cheat|revenge|karma|regret|humiliat|fired|stole|married|divorc|episode|\\bep\\b|part|drama|love|kicked|lied|framed|hidden|exposed|caught|shock"
+ },
+ "ideas": {
+  "k1": {
+   "all": [
+    "\\b(bride|groom|wedding|married|marry|marriage|engage(d|ment)|fianc)"
+   ]
+  },
+  "k2": {
+   "all": [
+    "\\b(ceo|boss|billionaire|fired|company|owner|intern|chairman|millionaire|office|job)\\b"
+   ]
+  },
+  "k3": {
+   "all": [
+    "\\b(daughter|son|mom|mommy|dad|daddy|mother|father|kid|child|baby|little (girl|boy)|year.old|parents?)\\b"
+   ]
+  },
+  "k4": {
+   "all": [
+    "cheat|affair|mistress|divorc|betray|other woman|side chick"
+   ]
+  },
+  "k5": {
+   "all": [
+    "\\b(maid|waitress|waiter|janitor|cleaner|driver|cook|housekeeper|servant|nanny|barista)\\b"
+   ]
+  },
+  "k6": {
+   "all": [
+    "long.?lost|missing|orphan|necklace|homeless|adopt|\\btwins?\\b|biological|(real|true|own|birth) (father|mother|dad|mom|daughter|son|parents|identity|sister|brother)"
+   ]
+  },
+  "k7": {
+   "all": [
+    "accus|\\bframed?\\b|\\bstole|steal|thief|blamed|caught|proof|evidence|exposed|\\blied\\b"
+   ]
+  },
+  "k8": {
+   "all": [
+    "revenge|karma|regret|payback|fought back|fights? back|never mess|wrong (person|man|guy|woman|girl|one)|instant"
+   ]
+  }
+ }
+}

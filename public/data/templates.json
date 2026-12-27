@@ -1484,5 +1484,639 @@
    },
    "all": 155811
   }
+ },
+ {
+  "id": "m-wrecked-then-rebuilt",
+  "at": 1798381000000,
+  "name": "Wrecked, then rebuilt",
+  "kind": "Story",
+  "when": "When a bully destroys something, and you can show it come back better",
+  "topic": "Sabotage the night before, fixed by the whole street",
+  "value": "You want to see the bully's face when the thing she wrecked comes back better",
+  "angle": "Short drama",
+  "hear": "What are you doing? [Your big day] is tomorrow.",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "[Bully] ruins [the thing that took weeks].",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "Hold the wreck for a full second. Then quick cuts of hands folding, and one slow reveal in the morning.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "The wreck",
+    "does": "Destroys the thing before anyone speaks",
+    "fill": "[Bully] ruins [the thing that took weeks]."
+   },
+   {
+    "at": 2,
+    "label": "The question",
+    "does": "The owner walks in on it",
+    "fill": "What are you doing? [Your big day] is tomorrow."
+   },
+   {
+    "at": 5,
+    "label": "The taunt",
+    "does": "Says what she wants to happen",
+    "fill": "Everyone will [laugh at you]."
+   },
+   {
+    "at": 9,
+    "label": "The dig",
+    "does": "A second person makes it smaller than it is",
+    "fill": "Stop [reacting]. It's just [the thing]."
+   },
+   {
+    "at": 13,
+    "label": "The promise",
+    "does": "One calm line, with no plan given away",
+    "fill": "Just [wait]."
+   },
+   {
+    "at": 18,
+    "label": "The rebuild",
+    "does": "Quick close shots of hands at work",
+    "fill": "[Hands fixing it, no talking]"
+   },
+   {
+    "at": 27,
+    "label": "The reveal",
+    "does": "It comes back better, and the bully sees it",
+    "fill": "[Bully's face]. How did [she] fix it?"
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "hB5f53ErNgE",
+   "url": "https://www.youtube.com/shorts/hB5f53ErNgE",
+   "who": "Hearthline America",
+   "title": "A rival wrecks a wedding dress the night before",
+   "views": 3300000,
+   "foll": 15700,
+   "secs": 30,
+   "norm": {
+    "on": "2026-10-28",
+    "avg": 114845,
+    "of": 20,
+    "mid": 41,
+    "fb": 87500,
+    "fa": 116500
+   },
+   "all": 12923115
+  }
+ },
+ {
+  "id": "m-thrown-out-then-recognized",
+  "at": 1798381000000,
+  "name": "Thrown out, then recognized",
+  "kind": "Story",
+  "when": "When the person being thrown out is the one who matters",
+  "topic": "A worker thrown out of a place she owns",
+  "value": "You want to see the manager find out who he just threw out",
+  "angle": "Short drama",
+  "hear": "I told you to leave. You [broke a rule].",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "[Bully] knocks [her thing] flying in front of [guests].",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "One continuous scene. Cut on every line, close on the tin twice, end on his face.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "The blow",
+    "does": "Something gets hit or thrown in the first second",
+    "fill": "[Bully] knocks [her thing] flying in front of [guests]."
+   },
+   {
+    "at": 8,
+    "label": "Ordered out",
+    "does": "Gives the reason he wants her gone",
+    "fill": "I told you to leave. You [broke a rule]."
+   },
+   {
+    "at": 12,
+    "label": "The ally",
+    "does": "Someone with power walks in and says her name",
+    "fill": "[Her name]?"
+   },
+   {
+    "at": 16,
+    "label": "The accusation",
+    "does": "The bully gets in first",
+    "fill": "[Name], she [did something she did not do]."
+   },
+   {
+    "at": 19,
+    "label": "The tie",
+    "does": "One short line that changes who she is",
+    "fill": "That's my [sister]."
+   },
+   {
+    "at": 21,
+    "label": "The proof",
+    "does": "The object from the first shot matters now",
+    "fill": "Then nobody touches her [phone]."
+   },
+   {
+    "at": 27,
+    "label": "The cost",
+    "does": "The bully loses the thing they were protecting",
+    "fill": "The [wedding] is over."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "zyMOvO0WlkU",
+   "url": "https://www.youtube.com/shorts/zyMOvO0WlkU",
+   "who": "StoryLand",
+   "title": "A waitress is slapped at a wedding, then the groom walks in",
+   "views": 1500000,
+   "foll": 28300,
+   "secs": 30,
+   "norm": {
+    "on": "2026-10-08",
+    "avg": 24185,
+    "of": 20,
+    "mid": 161,
+    "fb": 17500,
+    "fa": 75000
+   },
+   "all": 16971300
+  }
+ },
+ {
+  "id": "m-out-of-a-child-s-mouth",
+  "at": 1798381000000,
+  "name": "Out of a child's mouth",
+  "kind": "Story",
+  "when": "When the only honest person in the scene is a child",
+  "topic": "A child says the thing the adults are hiding",
+  "value": "You worked it out before the mother did, and you want to see her catch up",
+  "angle": "Short drama",
+  "hear": "[Mommy], [Mommy].",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "A little girl tugs at her mother in a supermarket aisle, a woman in yellow behind them",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "Stay on the adults' faces while the child talks. The umbrella is in the first shot and the last.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "The child calls",
+    "does": "Tugs at a parent who is busy",
+    "fill": "[Mommy], [Mommy]."
+   },
+   {
+    "at": 5,
+    "label": "She points",
+    "does": "Picks out one person in the room",
+    "fill": "That [person in the bright color]."
+   },
+   {
+    "at": 9,
+    "label": "The line",
+    "does": "Says it plainly",
+    "fill": "I've seen [her] in our house before with [Daddy]."
+   },
+   {
+    "at": 13,
+    "label": "The denial",
+    "does": "The parent does not believe it",
+    "fill": "What are you saying?"
+   },
+   {
+    "at": 16,
+    "label": "The tie",
+    "does": "The two adults already know each other",
+    "fill": "[Name]? How many years has it been?"
+   },
+   {
+    "at": 28,
+    "label": "Again",
+    "does": "The child repeats it, in front of her",
+    "fill": "This is the one I told you about."
+   },
+   {
+    "at": 47,
+    "label": "Home",
+    "does": "The child tells the other parent",
+    "fill": "We saw [her] today."
+   },
+   {
+    "at": 58,
+    "label": "The brush-off",
+    "does": "He waves it away too fast",
+    "fill": "Don't mind her. She's just a kid."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "B736Q8F0kv4",
+   "url": "https://www.youtube.com/shorts/B736Q8F0kv4",
+   "who": "TalesTruthss",
+   "title": "A five-year-old recognizes a stranger in the supermarket",
+   "views": 342000,
+   "foll": 6510,
+   "secs": 71,
+   "norm": {
+    "on": "2026-07-28",
+    "avg": 4293,
+    "of": 20,
+    "mid": 136.8,
+    "fb": 3050,
+    "fa": 5100
+   },
+   "all": 1243181
+  }
+ },
+ {
+  "id": "m-insult-the-help",
+  "at": 1798381000000,
+  "name": "Insult the help",
+  "kind": "Story",
+  "when": "When the one being insulted is related to the one in charge",
+  "topic": "The staff member turns out to be family",
+  "value": "You want the investor to learn whose food she paid for",
+  "angle": "Short drama",
+  "hear": "[Server] holds [tray] in front of [guests].",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "[Server] holds [tray] in front of [guests].",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "Guests stay visible behind every shot. Cut faster after \"She's my mother.\"",
+  "beats": [
+   {
+    "at": 0,
+    "label": "The tray",
+    "does": "The server is calm, and the guests are watching",
+    "fill": "[Server] holds [tray] in front of [guests]."
+   },
+   {
+    "at": 3,
+    "label": "The drop",
+    "does": "One small accident",
+    "fill": "[Something] hits the floor."
+   },
+   {
+    "at": 5,
+    "label": "The insult",
+    "does": "Makes it about who she is, not what she did",
+    "fill": "People like you don't get to [make mistakes]."
+   },
+   {
+    "at": 11,
+    "label": "The tie",
+    "does": "Someone important claims her",
+    "fill": "[Name], that's my [family member]."
+   },
+   {
+    "at": 16,
+    "label": "A second insult",
+    "does": "The bully keeps going anyway",
+    "fill": "How dare you [touch me]."
+   },
+   {
+    "at": 20,
+    "label": "The consequence",
+    "does": "It costs the bully something physical",
+    "fill": "[Bully's friend] ends up on the floor."
+   },
+   {
+    "at": 27,
+    "label": "Called off",
+    "does": "The big event ends in one line",
+    "fill": "The [wedding]'s off."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "qk54-dRa-Jo",
+   "url": "https://www.youtube.com/shorts/qk54-dRa-Jo",
+   "who": "StatesideTwists",
+   "title": "A bride insults the server, who turns out to be family",
+   "views": 560000,
+   "foll": 5300,
+   "secs": 30,
+   "norm": {
+    "on": "2026-11-21",
+    "avg": 10054,
+    "of": 20,
+    "mid": 224,
+    "fb": 2150,
+    "fa": 136500
+   },
+   "all": 5837902
+  }
+ },
+ {
+  "id": "m-fired-then-asked-for-by-name",
+  "at": 1798381000000,
+  "name": "Fired, then asked for by name",
+  "kind": "Story",
+  "when": "When the person being fired is the one everybody needs",
+  "topic": "Fired in public, then asked for by name",
+  "value": "You want the boss to find out who he just fired",
+  "angle": "Short drama",
+  "hear": "[Name] walks in with [the reason].",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "[Name] walks in with [the reason].",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "Keep the crew behind every shot. Go close on the badge in his hand twice.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Walks in late",
+    "does": "Arrives with the reason right beside him",
+    "fill": "[Name] walks in with [the reason]."
+   },
+   {
+    "at": 3,
+    "label": "Told off",
+    "does": "The boss makes sure everybody hears",
+    "fill": "You're late again. This [place] isn't your [playground]."
+   },
+   {
+    "at": 5,
+    "label": "The reason",
+    "does": "One line that makes you take his side",
+    "fill": "[Someone] needed me."
+   },
+   {
+    "at": 7,
+    "label": "Fired",
+    "does": "No discussion",
+    "fill": "Then [pack your things]."
+   },
+   {
+    "at": 9,
+    "label": "Whispers",
+    "does": "People watching say it for you",
+    "fill": "He's definitely [getting fired]."
+   },
+   {
+    "at": 14,
+    "label": "A big name arrives",
+    "does": "Somebody above the boss walks in",
+    "fill": "[The owner] is here."
+   },
+   {
+    "at": 18,
+    "label": "Asks for him",
+    "does": "And wants the person who was just fired",
+    "fill": "And he's asking for [name]."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "a6knMDR8th8",
+   "url": "https://www.youtube.com/shorts/a6knMDR8th8",
+   "who": "HeartOfGoldStories",
+   "title": "A single dad is fired in front of the whole office",
+   "views": 263000,
+   "foll": 5950,
+   "secs": 20,
+   "norm": {
+    "on": "2026-08-03",
+    "avg": 8460,
+    "of": 20,
+    "mid": 75.1,
+    "fb": 3400,
+    "fa": 71000
+   },
+   "all": 4220526
+  }
+ },
+ {
+  "id": "m-throws-out-the-one-she-needs",
+  "at": 1798381000000,
+  "name": "Throws out the one she needs",
+  "kind": "Story",
+  "when": "When someone powerful wrongs the one person who could save them",
+  "topic": "The rich owner throws out the person she needs",
+  "value": "You know who he is before she does, and the clock is running",
+  "angle": "Short drama",
+  "hear": "Whose [truck] is this? [Tow it] now.",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "[Boss] hits [his truck].",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "Start inside the truck, looking out. The bag is in the first shot and the last.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "The smash",
+    "does": "Damage first, from inside the truck",
+    "fill": "[Boss] hits [his truck]."
+   },
+   {
+    "at": 2,
+    "label": "The order",
+    "does": "Doesn't ask who it belongs to",
+    "fill": "Whose [truck] is this? [Tow it] now."
+   },
+   {
+    "at": 12,
+    "label": "Everyone hears",
+    "does": "Said loud enough for the whole yard",
+    "fill": "[Worker] repeats the order."
+   },
+   {
+    "at": 20,
+    "label": "She walks off",
+    "does": "Goes back in as if it's nothing",
+    "fill": "[Boss] walks through [the front doors]."
+   },
+   {
+    "at": 30,
+    "label": "The owner shows up",
+    "does": "He finds out calmly",
+    "fill": "[Name] walks back to [an empty space]."
+   },
+   {
+    "at": 120,
+    "label": "They need him",
+    "does": "The people above her want him to stay",
+    "fill": "[Her own board] asks him to [stay]."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "6EEraqWvr3Q",
+   "url": "https://www.youtube.com/shorts/6EEraqWvr3Q",
+   "who": "Soul Stories",
+   "title": "A CEO has the wrong man's truck towed",
+   "views": 224000,
+   "foll": 40800,
+   "secs": 132,
+   "norm": {
+    "on": "2026-07-17",
+    "avg": 11005,
+    "of": 20,
+    "mid": 43.5,
+    "fb": 2550,
+    "fa": 38000
+   },
+   "all": 24871893
+  }
+ },
+ {
+  "id": "m-the-accusation-turns-around",
+  "at": 1798381000000,
+  "name": "The accusation turns around",
+  "kind": "Story",
+  "when": "When the person asking the question is the one with something to hide",
+  "topic": "An accusation that turns on the person who made it",
+  "value": "You take her side in the first line, and wait for her to win the last one",
+  "angle": "Short drama",
+  "hear": "Where did you [sleep] last night?",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "A husband and wife face each other in the living room, his hand out",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "No music. Let the pauses sit. The phone is in the first shot and the last.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "The question",
+    "does": "No hello, just the accusation",
+    "fill": "Where did you [sleep] last night?"
+   },
+   {
+    "at": 3,
+    "label": "The same back",
+    "does": "Answers with his own excuse",
+    "fill": "At [the place you always say]."
+   },
+   {
+    "at": 10,
+    "label": "The double standard",
+    "does": "Names what he does every week",
+    "fill": "[You do it every weekend]."
+   },
+   {
+    "at": 29,
+    "label": "Thrown out",
+    "does": "He tries to end it with power",
+    "fill": "Pack your things and get out of my [house]."
+   },
+   {
+    "at": 47,
+    "label": "Over",
+    "does": "She agrees faster than he expected",
+    "fill": "This [marriage] was over [long ago]."
+   },
+   {
+    "at": 63,
+    "label": "The invitation",
+    "does": "Brings up the secret herself",
+    "fill": "Then call [the other person]."
+   },
+   {
+    "at": 69,
+    "label": "The twist",
+    "does": "One line that explains the whole night",
+    "fill": "Because she's [who I was with]."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "-fXAeUYI7EE",
+   "url": "https://www.youtube.com/shorts/-fXAeUYI7EE",
+   "who": "AfriTales",
+   "title": "A husband asks where his wife slept",
+   "views": 78000,
+   "foll": 1130,
+   "secs": 72,
+   "norm": {
+    "on": "2026-11-03",
+    "avg": 2069,
+    "of": 20,
+    "mid": 52,
+    "fb": 1550,
+    "fa": 780.5
+   },
+   "all": 279451
+  }
+ },
+ {
+  "id": "m-sign-it-mom",
+  "at": 1798381000000,
+  "name": "Sign it, Mom",
+  "kind": "Story",
+  "when": "When someone thinks an older person is an easy target",
+  "topic": "A parent who is two steps ahead",
+  "value": "You want the son to find out she already won",
+  "angle": "Short drama",
+  "hear": "Just sign it, [Mom]. It's for your own good.",
+  "read": "No words on the first frame. Captions follow each line",
+  "see": "A woman leans over the table, slides the papers across and holds out a pen",
+  "cta": "Cut on the bully's face, before the reply",
+  "fmt": "Cinematic live action",
+  "edit": "Washers running under every line, and they stop on \"Monday\". No music until the cut.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "The papers",
+    "does": "Asks for a signature before hello",
+    "fill": "Just sign it, [Mom]. It's for your own good."
+   },
+   {
+    "at": 5,
+    "label": "She names it",
+    "does": "Says out loud what the papers are",
+    "fill": "A [transfer deed] for my [house]?"
+   },
+   {
+    "at": 18,
+    "label": "The insult",
+    "does": "The plan was already made without her",
+    "fill": "We already [toured the place]. Your room is ready [Friday]."
+   },
+   {
+    "at": 26,
+    "label": "Who really helped",
+    "does": "Reminds the child who showed up",
+    "fill": "When I [was hurt], you never came."
+   },
+   {
+    "at": 41,
+    "label": "The deadline",
+    "does": "A threat with a date on it",
+    "fill": "Sign it today, or [my lawyer files Monday]."
+   },
+   {
+    "at": 56,
+    "label": "The comeback",
+    "does": "She prepared for this, and has the skills",
+    "fill": "My old [will] did. I [did this for thirty years]."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "ZzyxT04ebys",
+   "url": "https://www.youtube.com/shorts/ZzyxT04ebys",
+   "who": "nexttubervlog",
+   "title": "A daughter pushes her mother to sign over the house",
+   "views": 79000,
+   "foll": 311,
+   "secs": 72,
+   "norm": {
+    "on": "2026-12-06",
+    "avg": 491,
+    "of": 20,
+    "mid": 607.7,
+    "fb": 70.5,
+    "fa": 391
+   },
+   "all": 107537
+  }
  }
 ]
