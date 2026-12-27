@@ -58,7 +58,15 @@
      "s": "A bag of potatoes tipped into a baking pan"
     },
     "vid": "YA2OZxDzqhU",
-    "secs": 62
+    "secs": 62,
+    "norm": {
+     "on": "2025-04-15",
+     "avg": 6370,
+     "of": 20,
+     "mid": 619,
+     "fb": 7350,
+     "fa": 15000
+    }
    },
    {
     "id": "c2",
@@ -77,7 +85,14 @@
      "s": "Arms thrown up behind a finished stack of food"
     },
     "vid": "uwWIQ3htNbA",
-    "secs": 120
+    "secs": 120,
+    "norm": {
+     "on": "2026-11-10",
+     "avg": 2008,
+     "of": 20,
+     "mid": 143,
+     "fb": 1700
+    }
    },
    {
     "id": "c3",
@@ -96,7 +111,15 @@
      "s": "In scrubs, grinning, holding up a coffee"
     },
     "vid": "njiJKDqmFMM",
-    "secs": 69
+    "secs": 69,
+    "norm": {
+     "on": "2026-10-13",
+     "avg": 49640,
+     "of": 20,
+     "mid": 9.8,
+     "fb": 37500,
+     "fa": 111500
+    }
    },
    {
     "id": "c4",
@@ -114,7 +137,14 @@
      "s": "Selfie in scrubs, fixing her hair"
     },
     "vid": "uI7IYTmJMiE",
-    "quiet": true
+    "quiet": true,
+    "norm": {
+     "on": "2023-09-16",
+     "avg": 345900,
+     "of": 5,
+     "mid": 9.6,
+     "fa": 5300
+    }
    },
    {
     "id": "c5",
@@ -133,7 +163,15 @@
      "s": "Tying her hair up at the stove"
     },
     "vid": "a3UO2zuVcWc",
-    "secs": 89
+    "secs": 89,
+    "norm": {
+     "on": "2026-12-13",
+     "avg": 3310,
+     "of": 20,
+     "mid": 34.5,
+     "fb": 1800,
+     "fa": 1850
+    }
    },
    {
     "id": "c6",
@@ -152,7 +190,15 @@
      "s": "Hands closing a lid on sliced apples"
     },
     "vid": "cCPA7Y7Nt1o",
-    "secs": 60
+    "secs": 60,
+    "norm": {
+     "on": "2024-06-10",
+     "avg": 92989,
+     "of": 18,
+     "mid": 47.6,
+     "fb": 84500,
+     "fa": 35000
+    }
    },
    {
     "id": "c7",
@@ -171,7 +217,15 @@
      "s": "Two jars set down on the counter"
     },
     "vid": "7R02ouQBPF0",
-    "secs": 42
+    "secs": 42,
+    "norm": {
+     "on": "2024-10-18",
+     "avg": 56945,
+     "of": 20,
+     "mid": 13.7,
+     "fb": 11500,
+     "fa": 9450
+    }
    },
    {
     "id": "c8",
@@ -190,7 +244,15 @@
      "s": "A full lunch bag lifted at the camera"
     },
     "vid": "lnYldDH-dWE",
-    "secs": 24
+    "secs": 24,
+    "norm": {
+     "on": "2025-08-19",
+     "avg": 252650,
+     "of": 20,
+     "mid": 8.6,
+     "fb": 79500,
+     "fa": 855000
+    }
    }
   ],
   "hooks": [
@@ -1467,7 +1529,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/yzzTwSWDd00",
     "vid": "yzzTwSWDd00",
-    "quiet": true
+    "quiet": true,
+    "norm": {
+     "on": "2026-06-09",
+     "avg": 1545,
+     "of": 20,
+     "mid": 12.3,
+     "fb": 1350,
+     "fa": 2100
+    }
    },
    {
     "id": "c10",
@@ -1481,7 +1551,10 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/0aBjnTnYEA8",
     "vid": "0aBjnTnYEA8",
-    "secs": 63
+    "secs": 63,
+    "norm": {
+     "on": "2026-12-25"
+    }
    },
    {
     "id": "c11",
@@ -1495,7 +1568,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/tu7jG3QRBYA",
     "vid": "tu7jG3QRBYA",
-    "secs": 55
+    "secs": 55,
+    "norm": {
+     "on": "2024-11-02",
+     "avg": 3454,
+     "of": 17,
+     "mid": 26,
+     "fb": 6900,
+     "fa": 717
+    }
    },
    {
     "id": "c12",
@@ -1509,7 +1590,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/D9NApgkg_Rg",
     "vid": "D9NApgkg_Rg",
-    "secs": 53
+    "secs": 53,
+    "norm": {
+     "on": "2025-10-19",
+     "avg": 173450,
+     "of": 20,
+     "mid": 16.8,
+     "fb": 47000,
+     "fa": 71000
+    }
    },
    {
     "id": "c13",
@@ -1523,7 +1612,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/7clLRnZvZJo",
     "vid": "7clLRnZvZJo",
-    "secs": 60
+    "secs": 60,
+    "norm": {
+     "on": "2024-06-02",
+     "avg": 79987,
+     "of": 15,
+     "mid": 22.7,
+     "fb": 71000,
+     "fa": 30000
+    }
    },
    {
     "id": "c14",
@@ -1537,7 +1634,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/BAePGEy9X5g",
     "vid": "BAePGEy9X5g",
-    "secs": 24
+    "secs": 24,
+    "norm": {
+     "on": "2025-05-09",
+     "avg": 2571,
+     "of": 20,
+     "mid": 16.7,
+     "fb": 1600,
+     "fa": 1300
+    }
    },
    {
     "id": "c15",
@@ -1551,7 +1656,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/GafmoX0L5ko",
     "vid": "GafmoX0L5ko",
-    "secs": 57
+    "secs": 57,
+    "norm": {
+     "on": "2025-03-03",
+     "avg": 2022,
+     "of": 20,
+     "mid": 22.4,
+     "fb": 942.5,
+     "fa": 2200
+    }
    },
    {
     "id": "c16",
@@ -1565,7 +1678,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/ah3A3bHb49s",
     "vid": "ah3A3bHb49s",
-    "secs": 29
+    "secs": 29,
+    "norm": {
+     "on": "2025-05-21",
+     "avg": 4497,
+     "of": 20,
+     "mid": 15.2,
+     "fb": 1750,
+     "fa": 2000
+    }
    },
    {
     "id": "c17",
@@ -1579,7 +1700,15 @@
     "ok": true,
     "url": "https://www.youtube.com/shorts/IbhgV_Mn-ls",
     "vid": "IbhgV_Mn-ls",
-    "secs": 60
+    "secs": 60,
+    "norm": {
+     "on": "2024-09-09",
+     "avg": 15780,
+     "of": 20,
+     "mid": 71.4,
+     "fb": 13500,
+     "fa": 16500
+    }
    },
    {
     "id": "c18",
@@ -1592,7 +1721,15 @@
     "k": 3,
     "ok": true,
     "url": "https://www.youtube.com/shorts/aWR09XlMAPw",
-    "vid": "aWR09XlMAPw"
+    "vid": "aWR09XlMAPw",
+    "norm": {
+     "on": "2025-09-17",
+     "avg": 8935000,
+     "of": 20,
+     "mid": 1,
+     "fb": 3800000,
+     "fa": 4950000
+    }
    },
    {
     "id": "c19",
@@ -1605,7 +1742,15 @@
     "k": 4,
     "ok": true,
     "url": "https://www.youtube.com/shorts/IfiMZtDxv0o",
-    "vid": "IfiMZtDxv0o"
+    "vid": "IfiMZtDxv0o",
+    "norm": {
+     "on": "2025-07-03",
+     "avg": 44350,
+     "of": 20,
+     "mid": 15.2,
+     "fb": 31000,
+     "fa": 52000
+    }
    },
    {
     "id": "c20",
@@ -1618,7 +1763,15 @@
     "k": 5,
     "ok": true,
     "url": "https://www.youtube.com/shorts/j_BObPFafzk",
-    "vid": "j_BObPFafzk"
+    "vid": "j_BObPFafzk",
+    "norm": {
+     "on": "2024-09-30",
+     "avg": 59080,
+     "of": 20,
+     "mid": 3.3,
+     "fb": 13000,
+     "fa": 10450
+    }
    },
    {
     "id": "c21",
@@ -1631,7 +1784,15 @@
     "k": 0,
     "ok": true,
     "url": "https://www.youtube.com/shorts/FSp36ZXNG90",
-    "vid": "FSp36ZXNG90"
+    "vid": "FSp36ZXNG90",
+    "norm": {
+     "on": "2025-10-11",
+     "avg": 437250,
+     "of": 20,
+     "mid": 1.8,
+     "fb": 268000,
+     "fa": 76500
+    }
    },
    {
     "id": "c22",
@@ -1644,7 +1805,15 @@
     "k": 1,
     "ok": true,
     "url": "https://www.youtube.com/shorts/udwPB8gLG0Y",
-    "vid": "udwPB8gLG0Y"
+    "vid": "udwPB8gLG0Y",
+    "norm": {
+     "on": "2025-05-25",
+     "avg": 15860,
+     "of": 20,
+     "mid": 1.7,
+     "fb": 10500,
+     "fa": 15000
+    }
    },
    {
     "id": "c23",
@@ -1657,7 +1826,15 @@
     "k": 2,
     "ok": true,
     "url": "https://www.youtube.com/shorts/zDH_TSyi3SM",
-    "vid": "zDH_TSyi3SM"
+    "vid": "zDH_TSyi3SM",
+    "norm": {
+     "on": "2026-10-12",
+     "avg": 1140980,
+     "of": 20,
+     "mid": 0.7,
+     "fb": 54000,
+     "fa": 42000
+    }
    },
    {
     "id": "c24",
@@ -1670,7 +1847,15 @@
     "k": 3,
     "ok": true,
     "url": "https://www.youtube.com/shorts/kOc6_U5UaHc",
-    "vid": "kOc6_U5UaHc"
+    "vid": "kOc6_U5UaHc",
+    "norm": {
+     "on": "2026-11-20",
+     "avg": 36960,
+     "of": 20,
+     "mid": 2.2,
+     "fb": 31500,
+     "fa": 23500
+    }
    },
    {
     "id": "c25",
@@ -1683,7 +1868,15 @@
     "k": 4,
     "ok": true,
     "url": "https://www.youtube.com/shorts/bBzpTvbCQ60",
-    "vid": "bBzpTvbCQ60"
+    "vid": "bBzpTvbCQ60",
+    "norm": {
+     "on": "2026-11-28",
+     "avg": 83850,
+     "of": 20,
+     "mid": 0.9,
+     "fb": 46500,
+     "fa": 31500
+    }
    },
    {
     "id": "c26",
@@ -1696,7 +1889,15 @@
     "k": 5,
     "ok": true,
     "url": "https://www.youtube.com/shorts/CeH4u-5gc8s",
-    "vid": "CeH4u-5gc8s"
+    "vid": "CeH4u-5gc8s",
+    "norm": {
+     "on": "2026-11-25",
+     "avg": 39110,
+     "of": 20,
+     "mid": 1.5,
+     "fb": 35500,
+     "fa": 23000
+    }
    },
    {
     "id": "c27",
@@ -1709,7 +1910,15 @@
     "k": 0,
     "ok": true,
     "url": "https://www.youtube.com/shorts/kJuGpLNyxGw",
-    "vid": "kJuGpLNyxGw"
+    "vid": "kJuGpLNyxGw",
+    "norm": {
+     "on": "2026-11-22",
+     "avg": 38610,
+     "of": 20,
+     "mid": 1.5,
+     "fb": 32500,
+     "fa": 23500
+    }
    },
    {
     "id": "c28",
@@ -1722,7 +1931,15 @@
     "k": 1,
     "ok": true,
     "url": "https://www.youtube.com/shorts/295qFu6IOWQ",
-    "vid": "295qFu6IOWQ"
+    "vid": "295qFu6IOWQ",
+    "norm": {
+     "on": "2024-12-08",
+     "avg": 32945,
+     "of": 20,
+     "mid": 3.4,
+     "fb": 12500,
+     "fa": 15500
+    }
    },
    {
     "id": "c29",
@@ -1735,7 +1952,15 @@
     "k": 2,
     "ok": true,
     "url": "https://www.youtube.com/shorts/iLhzSEjLr3w",
-    "vid": "iLhzSEjLr3w"
+    "vid": "iLhzSEjLr3w",
+    "norm": {
+     "on": "2025-04-11",
+     "avg": 17715,
+     "of": 20,
+     "mid": 1.5,
+     "fb": 19000,
+     "fa": 14000
+    }
    },
    {
     "id": "c30",
@@ -1748,7 +1973,15 @@
     "k": 3,
     "ok": true,
     "url": "https://www.youtube.com/shorts/wPqiNjhAg0s",
-    "vid": "wPqiNjhAg0s"
+    "vid": "wPqiNjhAg0s",
+    "norm": {
+     "on": "2023-04-18",
+     "avg": 119950,
+     "of": 20,
+     "mid": 1.5,
+     "fb": 66000,
+     "fa": 107500
+    }
    },
    {
     "id": "c31",
@@ -1761,7 +1994,15 @@
     "k": 4,
     "ok": true,
     "url": "https://www.youtube.com/shorts/AH6omlw0jJE",
-    "vid": "AH6omlw0jJE"
+    "vid": "AH6omlw0jJE",
+    "norm": {
+     "on": "2025-10-15",
+     "avg": 17600,
+     "of": 20,
+     "mid": 2,
+     "fb": 7700,
+     "fa": 9250
+    }
    },
    {
     "id": "c32",
@@ -1774,10 +2015,17 @@
     "k": 5,
     "ok": true,
     "url": "https://www.youtube.com/shorts/lP-WBs0tSKM",
-    "vid": "lP-WBs0tSKM"
+    "vid": "lP-WBs0tSKM",
+    "norm": {
+     "on": "2026-12-18",
+     "avg": 26170,
+     "of": 20,
+     "mid": 1.5,
+     "fb": 3500
+    }
    }
   ],
-  "note": "All 32 are scored, and 15 of the best have timed parts. SafiyaMarz and Brooke Loza never speak in theirs, so those two have none.",
-  "rev": 2
+  "note": "31 of the 32 are scored against their creator's usual views. One is too new to score. SafiyaMarz and Brooke Loza never speak in theirs, so those two have no timed parts.",
+  "rev": 3
  }
 ]

@@ -18,6 +18,7 @@ for (const b of boards) {
   need(b.topic && b.live === true && Number.isInteger(b.rev) && b.at > 1.7e12 && b.pos, `${at}: needs topic, live, rev, at and pos`);
   need(!twice([...vids, ...b.hooks, ...b.strs, ...b.plan].map((x) => x.id)).length, `${at}: repeated ids ${twice([...vids, ...b.hooks, ...b.strs, ...b.plan].map((x) => x.id))}`);
   for (const v of vids) need(LINK.test(v.url) && v.vid && v.who && v.title && v.views > 0 && v.foll > 0, `${at}: video ${v.id} needs a link, creator, title, views and followers`);
+  for (const v of vids) if (v.norm) need(/^\d{4}-\d\d-\d\d$/.test(v.norm.on) && (v.norm.avg == null || (v.norm.avg > 0 && v.norm.of >= 5 && v.norm.of <= 20)), `${at}: video ${v.id} has a usual that doesn't add up`);
   for (const h of [...b.hooks, ...b.strs]) { need(!h.from || ids.has(h.from), `${at}: ${h.id} points at a missing video`); need(!h.tpl || templates.some((t) => t.id === h.tpl), `${at}: ${h.id} points at a missing template`); }
   for (const p of b.plan) {
     const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
@@ -33,6 +34,15 @@ for (const b of boards) {
     }
     need(flat(S.map((s) => s.say).join(" ")) === spoken(p.script), `${d} doesn't say the same words as its script`);
   }
+}
+// Forecasts: the counts have to match the rows, and no idea can point at a video plan that isn't there.
+const odds = await read("odds");
+const count = (s) => s.split(";").reduce((n, g) => n + g.split(":")[1].split("/").reduce((m, q) => m + q.split("=")[1].split(",").length, 0), 0);
+for (const [id, o] of Object.entries(odds)) {
+  const b = boards.find((x) => x.id === id);
+  need(b, `odds: no board called ${id}`);
+  need(o.made && o.videos > 0 && o.creators > 0 && o.near && o.test?.length && count(o.mid) >= 100 && count(o.all) >= 300, `odds ${id}: something is missing`);
+  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && i.like && i.creators > 0 && i.lo < i.hi && count(i.rows) === i.n, `odds ${id}: idea ${k} doesn't add up`);
 }
 for (const t of templates) {
   need(LINK.test(t.from?.url) && t.from.vid && t.name && t.hear && t.read && t.see && t.cta && t.fmt && t.edit && t.topic && t.value && t.angle && t.when, `template ${t.id}: something is missing`);

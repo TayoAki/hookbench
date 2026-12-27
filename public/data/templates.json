@@ -73,7 +73,15 @@
    "title": "A nurse couple preps breakfast for the week",
    "views": 2600000,
    "foll": 10800,
-   "secs": 62
+   "secs": 62,
+   "norm": {
+    "on": "2025-04-15",
+    "avg": 6370,
+    "of": 20,
+    "mid": 619,
+    "fb": 7350,
+    "fa": 15000
+   }
   }
  },
  {
@@ -156,7 +164,14 @@
    "title": "Night shift nurse cooks for three shifts",
    "views": 142000,
    "foll": 645,
-   "secs": 120
+   "secs": 120,
+   "norm": {
+    "on": "2026-11-10",
+    "avg": 2008,
+    "of": 20,
+    "mid": 143,
+    "fb": 1700
+   }
   }
  },
  {
@@ -233,7 +248,15 @@
    "title": "Everything he eats on a 12-hour ER shift",
    "views": 387000,
    "foll": 3000,
-   "secs": 69
+   "secs": 69,
+   "norm": {
+    "on": "2026-10-13",
+    "avg": 49640,
+    "of": 20,
+    "mid": 9.8,
+    "fb": 37500,
+    "fa": 111500
+   }
   }
  },
  {
@@ -328,7 +351,15 @@
    "title": "Oncology nurse keeps her prep simple",
    "views": 57000,
    "foll": 1470,
-   "secs": 89
+   "secs": 89,
+   "norm": {
+    "on": "2026-12-13",
+    "avg": 3310,
+    "of": 20,
+    "mid": 34.5,
+    "fb": 1800,
+    "fa": 1850
+   }
   }
  },
  {
@@ -405,7 +436,15 @@
    "title": "Wife preps two shifts of meals for her nurse",
    "views": 1000000,
    "foll": 33000,
-   "secs": 60
+   "secs": 60,
+   "norm": {
+    "on": "2024-06-10",
+    "avg": 92989,
+    "of": 18,
+    "mid": 47.6,
+    "fb": 84500,
+    "fa": 35000
+   }
   }
  },
  {
@@ -476,7 +515,15 @@
    "title": "Nurse preps lunches from pantry staples",
    "views": 328000,
    "foll": 23900,
-   "secs": 42
+   "secs": 42,
+   "norm": {
+    "on": "2024-10-18",
+    "avg": 56945,
+    "of": 20,
+    "mid": 13.7,
+    "fb": 11500,
+    "fa": 9450
+   }
   }
  },
  {
@@ -541,7 +588,15 @@
    "title": "Timestamped night shift meals",
    "views": 445000,
    "foll": 141000,
-   "secs": 24
+   "secs": 24,
+   "norm": {
+    "on": "2025-08-19",
+    "avg": 252650,
+    "of": 20,
+    "mid": 8.6,
+    "fb": 79500,
+    "fa": 855000
+   }
   }
  },
  {
@@ -606,7 +661,10 @@
    "title": "Food diary from a night shift",
    "views": 143000,
    "foll": 1800,
-   "secs": 63
+   "secs": 63,
+   "norm": {
+    "on": "2026-12-25"
+   }
   }
  },
  {
@@ -683,7 +741,15 @@
    "title": "Meal prep for a 12-hour shift",
    "views": 26000,
    "foll": 486,
-   "secs": 55
+   "secs": 55,
+   "norm": {
+    "on": "2024-11-02",
+    "avg": 3454,
+    "of": 17,
+    "mid": 26,
+    "fb": 6900,
+    "fa": 717
+   }
   }
  },
  {
@@ -772,7 +838,15 @@
    "title": "High-protein prep for staying on track",
    "views": 1600000,
    "foll": 48400,
-   "secs": 53
+   "secs": 53,
+   "norm": {
+    "on": "2025-10-19",
+    "avg": 173450,
+    "of": 20,
+    "mid": 16.8,
+    "fb": 47000,
+    "fa": 71000
+   }
   }
  },
  {
@@ -855,7 +929,15 @@
    "title": "Another meal prep for a nurse",
    "views": 409000,
    "foll": 33000,
-   "secs": 60
+   "secs": 60,
+   "norm": {
+    "on": "2024-06-02",
+    "avg": 79987,
+    "of": 15,
+    "mid": 22.7,
+    "fb": 71000,
+    "fa": 30000
+   }
   }
  },
  {
@@ -926,7 +1008,15 @@
    "title": "A night shift nurse’s food, start to end",
    "views": 20000,
    "foll": 1780,
-   "secs": 24
+   "secs": 24,
+   "norm": {
+    "on": "2025-05-09",
+    "avg": 2571,
+    "of": 20,
+    "mid": 16.7,
+    "fb": 1600,
+    "fa": 1300
+   }
   }
  },
  {
@@ -1009,7 +1099,15 @@
    "title": "Eating through 12-hour shifts",
    "views": 16000,
    "foll": 1570,
-   "secs": 57
+   "secs": 57,
+   "norm": {
+    "on": "2025-03-03",
+    "avg": 2022,
+    "of": 20,
+    "mid": 22.4,
+    "fb": 942.5,
+    "fa": 2200
+   }
   }
  },
  {
@@ -1074,7 +1172,15 @@
    "title": "Nurse preps for the work week",
    "views": 22000,
    "foll": 3120,
-   "secs": 29
+   "secs": 29,
+   "norm": {
+    "on": "2025-05-21",
+    "avg": 4497,
+    "of": 20,
+    "mid": 15.2,
+    "fb": 1750,
+    "fa": 2000
+   }
   }
  },
  {
@@ -1157,7 +1263,15 @@
    "title": "A full night shift of food",
    "views": 1000000,
    "foll": 141000,
-   "secs": 60
+   "secs": 60,
+   "norm": {
+    "on": "2024-09-09",
+    "avg": 15780,
+    "of": 20,
+    "mid": 71.4,
+    "fb": 13500,
+    "fa": 16500
+   }
   }
  }
 ]
