@@ -36,6 +36,12 @@ for (const b of boards) {
     const all = new Set([...from, b.strs.find((s) => s.id === p.str)?.from]);
     if (p.mix) { const put = ["topic", "value", "cta", "fmt", "edit"]; need(put.every((x) => b.vids.some((v) => v.id === p.mix[x])), `${at}: "${p.title}" is a mix, so every piece needs the video it comes from (${put})`); need(new Set([...all, ...Object.values(p.mix)]).size >= 2, `${at}: "${p.title}" is called a mix but uses one video`); }
     else need(all.size === 1, `${at}: "${p.title}" should take its hooks and structure from one video, or be marked as a mix`);
+    if (!p.mix) {
+      const t = p.test, at2 = `${at}: the test for "${p.title}"`;
+      need(t?.lines.length === 3 && t.shots.length === 3 && new Set([...t.lines, ...t.shots]).size === 6, `${at2} needs 3 first lines and 3 first shots`);
+      need(t?.lines.every((x) => b.hooks.some((h) => h.id === x && h.t === "v" && h.q)) && t?.shots.every((x) => b.hooks.some((h) => h.id === x && h.t === "s" && h.pic)), `${at2} should only use real opening lines, word for word, and first shots with a picture`);
+      need(t && b.hooks.find((h) => h.id === t.lines[0])?.from === from[0] && t.shots[0] === p.s, `${at2} should start with the winning video's own opening`);
+    }
     need(p.draft?.secs <= 60, `${at}: "${p.title}" runs over a minute, and longer videos hit half as often`);
     const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
     need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);

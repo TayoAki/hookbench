@@ -7,6 +7,16 @@ Hookbench shows research on short videos: which ones beat their creator's usual 
 
 Pushing to `main` puts the change live.
 
+## The strategy
+
+This is what the person wants, in their words: take content that's already winning on another account, templatize it for our account, and vary things like the hook to see how well it performs.
+
+So each idea is one winning video as a template (its structure, its parts and its opening), and each has a `test`: three real opening lines and three real first shots, on the same body. That's nine versions, posted three a day as trial reels. Every line and first shot gets three posts, one a day, in each spot of the day once. The person types in the views, and the page says which line and which first shot won.
+
+- Change only the opening in round one. In round two, keep the winners and change one other thing the same way: the ending, the length, or talking against voiceover.
+- With three posts each, call it a clear win only at about 3x the others. Smaller gaps can be luck.
+- When the person shares results, use them to choose the next winners to templatize. Don't argue the odds with them, and don't add theory they didn't ask for.
+
 ## When asked to research a topic
 
 1. Break the topic into 6 subtopics. Find 5 questions people really ask, with links.
