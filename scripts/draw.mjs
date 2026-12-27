@@ -58,7 +58,22 @@ const crown = (s = 1) => at(90, 94, s, [-26, -13, 0, 13, 26].map((x, i) => flowe
 const basket = (x, y, s = 1, r = 0) => at(x, y, s, line("M-22 0Q0-40 22 0", C.woodD, 4) + path("M-26 0H26L18 30H-18z", "#d9a86c") + line("M-24 10H24M-21 20H21", C.woodD, 2), r);
 const petals = [[30, 262], [52, 286], [84, 272], [112, 292], [140, 268], [160, 292], [70, 304], [126, 308]].map(([x, y], i) => oval(x, y, 6, 4, ["#f7b9c4", "#fff", "#f29db0"][i % 3], `rotate(${i * 40} ${x} ${y})`)).join("");
 const girl = (face, x, y, s) => at(x, y, s, person(wren(face)) + crown());
+// When It Reigns It Pours: a barrel house set for a wedding, and a groom's navy shirt
+const cask = (x, y, s = 1) => at(x, y, s, path("M-17-22H17Q25 0 17 22H-17Q-25 0-17-22z", "#a9713f") + line("M-6-22Q-9 0-6 22M6-22Q9 0 6 22", "#8a5a30", 1.5) + line("M-20-11H20M-20 11H20", "#5b4a3e", 3.5));
+const rickhouse = () => fill("#4f3524") + [34, 82, 130].map((y) => [18, 60, 120, 162].map((x) => cask(x, y, 0.92)).join("") + rect(0, y + 20, 180, 5, "#2f1f15")).join("") + rect(74, 12, 32, 150, "#f3d9a4") + line("M74 60h32M90 12v150", "#c99b5a", 3) + lights + rect(0, 236, 180, 84, "#7a5437");
+const guests = crowd.bind(null, 160, "#8b6a4e", "#7b5b41");
+const mallet = (x, y, s = 1, r = 0) => at(x, y, s, rect(-3.5, -4, 7, 56, "#8a5a30", 3) + rect(-19, -20, 38, 19, C.y, 4) + rect(-19, -20, 9, 19, "#c08a26", 4), r);
+const deep = { skin: "#8a5a3c", skinD: "#74482e" }, navy = "#2b3f73", navyD = "#1d2c54";
+const curls = [[62, 112], [66, 99], [75, 90], [87, 85], [99, 87], [110, 93], [117, 104], [119, 116]].map(([x, y]) => dot(x, y, 9, C.hair)).join("");
+const glam = [[58, 124], [57, 137], [60, 149], [122, 128], [123, 140], [120, 151]].map(([x, y]) => dot(x, y, 7.5, C.hair)).join("") + [63, 117].map((x) => dot(x, 152, 3.6, C.y)).join("") + line("M72 129l-4-3M108 129l4-3", C.hair, 2.5);
+const dessaP = (face, gown = 0) => person({ top: gown ? "#fffdf8" : navy, trim: gown ? "#e6dfd0" : navyD, hair: "short", badge: false, ...deep, face }) + curls + glam + (face === "flat" ? line("M83 151q7 3 14 0", "#b04a4a", 4.5) : "") + (gown ? path("M14 320C14 236 34 200 72 189L58 320z", navy) + path("M166 320C166 236 146 200 108 189L122 320z", navy) : [[90, 226], [95, 248], [88, 270], [94, 292]].map(([x, y]) => dot(x, y, 3, "#d8e0f0")).join("") + line("M92 212L90 320", navyD, 2.5));
+const beard = (c, mouth) => path("M61 136Q62 169 90 169T119 136Q115 146 104 143Q90 138 76 143Q65 146 61 136Z", c) + line(mouth, "#f0d2c0", 3);
+const harlanP = (face) => person({ top: "#22282b", trim: "#0f1416", hair: "short", hairC: "#77736e", badge: false, ...deep, face }) + path("M74 188L90 212L106 188L98 184H82z", "#fff") + path("M90 200l-12-7v14zM90 200l12-7v14z", "#0f1416") + beard("#8d8984", face === "angry" ? "M82 155q8-6 16 0" : "M82 153h16");
+const augustP = (face) => person({ top: "#fffaf0", trim: "#ddd3bf", hair: "short", badge: false, skin: "#6f4430", skinD: "#5c3725", face }) + path("M44 206L74 192L88 250V320H36z", navy) + path("M136 206L106 192L92 250V320H144z", navy) + beard("#241a18", "M82 151q9 7 17-1");
+const gown = (x, y, s = 1, r = 0) => at(x, y, s, path("M-16-34L-8-30Q0-22 8-30L16-34L14-4Q40 34 38 62Q0 74-38 62Q-40 34-14-4z", "#fffdf8") + path("M-14-4H14l1 6H-15z", "#e6dfd0") + line("M-12 14Q-22 38-22 62M4 14Q6 40 4 66M14 12Q26 36 24 62", "#e6dfd0", 2), r);
 const pen = (x, y, r = 30) => at(x, y, 1, rect(-3, -26, 6, 44, C.ink, 2) + path("M-3 18h6l-3 9z", C.y), r);
+
+const one2 = (bg, a, x = "") => bg + a + x;
 
 const shots = {
   // Meal prep for nurses. A night shift, hour by hour
@@ -255,6 +270,12 @@ const shots = {
   "fg1e": duo(chapel(), gideon("angry"), sloane("oh")),
   "fg1f": one(chapel() + seats(), sloane("flat"), arm(24, 318, 66, 258, { cut: 0.45, sleeve: "#e6dfd0", skin: C.skin2 }) + arm(156, 318, 114, 258, { cut: 0.45, sleeve: "#e6dfd0", skin: C.skin2 }) + boat(90, 244, 1.5)),
   "fg1g": one(chapel() + seats(), theo("shock"), arm(152, 316, 134, 246, { cut: 0.5, sleeve: "#7e8b92", skin: C.skin2 }) + dot(134, 226, 9, C.y) + dot(134, 226, 5, "#c08a26") + boat(134, 256, 0.95)),
+  "rg1a": rickhouse() + guests() + at(-40, 68, 0.78, harlanP("angry")) + at(62, 60, 0.84, path("M2 320C4 236 28 200 70 186L52 320zM178 320C176 236 152 200 110 186L128 320z", "#b99a6b") + dessaP("oh") + path("M0 320C2 232 26 198 68 187L46 250L50 320zM180 320C178 232 154 198 112 187L134 250L130 320z", "#c9ab7c")) + arm(48, 292, 104, 246, { cut: 0.62, sleeve: "#22282b", skin: deep.skin, w: 17 }),
+  "rg1b": one2(rickhouse() + guests(), dessaP("flat")),
+  "rg1c": rickhouse() + guests() + at(-40, 68, 0.78, harlanP("angry")) + at(68, 62, 0.82, dessaP("shock")) + gown(98, 242, 0.95, 8) + arm(40, 296, 82, 238, { cut: 0.6, sleeve: "#22282b", skin: deep.skin, w: 16 }),
+  "rg1d": rickhouse() + guests() + at(-36, 62, 0.8, dessaP("angry")) + at(74, 66, 0.8, harlanP("flat")) + gown(92, 250, 0.85, -12) + arm(20, 300, 70, 248, { cut: 0.6, sleeve: navy, skin: deep.skin, w: 16 }),
+  "rg1e": one2(rickhouse(), dessaP("flat"), arm(156, 312, 142, 214, { cut: 0.5, sleeve: navy, skin: deep.skin }) + mallet(142, 176, 1.25, 12) + dot(145, 212, 12, deep.skin)),
+  "rg1f": rickhouse() + guests() + at(-38, 78, 0.76, dessaP("shock", 1)) + at(66, 50, 0.88, augustP("smile")),
   "dr8f": yard() + path("M0 320L70 206h40L180 320z", "#b79663") + truck(20, 116, 1.25) + line("M168 150v-60h-20", C.o, 7) + line("M148 90v50", C.ink, 4),
 };
 function many2(list, f) { return list.map((a) => f(...a)).join(""); }

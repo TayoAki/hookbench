@@ -1334,6 +1334,20 @@
      "k1",
      "k3"
     ]
+   },
+   "rg1": {
+    "like": "weddings",
+    "kind": "k1",
+    "n": 937,
+    "creators": 91,
+    "hit": 13,
+    "rest": 12,
+    "luck": 0.352,
+    "kinds": [
+     "k1",
+     "k3",
+     "k7"
+    ]
    }
   },
   "picks": 64,

@@ -3910,6 +3910,18 @@
      "crowd": 1,
      "text": 0
     }
+   },
+   {
+    "id": "s3r",
+    "t": "s",
+    "x": "Someone is shown up in front of a room full of wedding guests, before she can say a word",
+    "from": "e3",
+    "pic": "rg1a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
    }
   ],
   "strs": [
@@ -4045,9 +4057,219 @@
      "A bigger question"
     ],
     "from": "e3"
+   },
+   {
+    "id": "t3r",
+    "name": "Two people everyone thinks are strangers",
+    "beats": [
+     "The question",
+     "The shirt",
+     "The dress",
+     "The threat",
+     "The price",
+     "The groom"
+    ],
+    "from": "e3"
    }
   ],
   "plan": [
+   {
+    "id": "rg1",
+    "title": "My Father Caught Me in Another Man's Shirt. Then He Handed Me a Wedding Dress",
+    "topic": "A bride in a stranger's shirt, and the stranger is the groom",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v37",
+    "w": "w37",
+    "s": "s3r",
+    "str": "t3r",
+    "value": "You know whose shirt it is one second before everybody else in the room",
+    "cta": "Cut on her face, before she can answer him",
+    "fmt": "Cinematic live action",
+    "edit": "Hold the first frame clean for one second, then caption every line. Go slow on the turn: his eyes drop to the shirt and come back up. No music under the last line.",
+    "keep": false,
+    "script": "THE QUESTION\n[Harlan pulls Dessa's wet coat open in front of rows of wedding guests. Under it is a man's navy shirt, belted like a dress. Every head turns. Beside them, a small brass hammer holds the big door open]\nHARLAN: Where did you sleep last night?\nDESSA: The bridge flooded, Dad. I got stuck.\n\nTHE SHIRT\n[Harlan looks at the shirt. It's buttoned wrong]\nHARLAN: And whose shirt is that?\nDESSA: I didn't ask his name.\n\nTHE DRESS\n[The guests gasp. Harlan shoves a white wedding dress into her arms and nods up the aisle, where the groom stands with his back to them]\nHARLAN: Your sister ran. You're marrying him.\n\nTHE THREAT\n[Dessa pushes the dress back at him]\nDESSA: I came to do your books.\nHARLAN: No wedding, and we lose the shop.\n\nTHE PRICE\n[Dessa pulls the brass hammer out from under the door. The door slams shut behind her]\nDESSA: Then I want the shop. And this.\nHARLAN: Fine. Now walk.\n\nTHE GROOM\n[Dessa walks up the aisle in the wedding dress. The stranger's navy shirt hangs open over it, and the hammer swings from her hand. The guests whisper. The groom turns around. It's August. He looks at the shirt, then at her, and almost smiles]\nAUGUST: That's my shirt.",
+    "draft": {
+     "secs": 34,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "rg1a",
+       "film": "Harlan pulls Dessa's wet coat open in front of rows of wedding guests",
+       "say": "HARLAN: Where did you sleep last night? DESSA: The bridge flooded, Dad. I got stuck."
+      },
+      {
+       "at": 7,
+       "pic": "rg1b",
+       "film": "She buttoned his shirt wrong",
+       "say": "HARLAN: And whose shirt is that? DESSA: I didn't ask his name."
+      },
+      {
+       "at": 12,
+       "pic": "rg1c",
+       "film": "Harlan shoves a wedding dress into her arms",
+       "say": "HARLAN: Your sister ran. You're marrying him."
+      },
+      {
+       "at": 16,
+       "pic": "rg1d",
+       "film": "Dessa pushes the dress back at him",
+       "say": "DESSA: I came to do your books. HARLAN: No wedding, and we lose the shop."
+      },
+      {
+       "at": 23,
+       "pic": "rg1e",
+       "film": "Dessa pulls the brass hammer out from under the door",
+       "say": "DESSA: Then I want the shop. And this. HARLAN: Fine. Now walk."
+      },
+      {
+       "at": 28,
+       "pic": "rg1f",
+       "film": "The groom turns around. It's August",
+       "say": "AUGUST: That's my shirt."
+      }
+     ]
+    },
+    "mix": {
+     "topic": "e9",
+     "value": "e3",
+     "cta": "e2",
+     "fmt": "e2",
+     "edit": "e2"
+    },
+    "test": {
+     "lines": [
+      "v37",
+      "v32",
+      "v33"
+     ],
+     "shots": [
+      "s3r",
+      "s34",
+      "s32"
+     ],
+     "notes": {
+      "v37": "Harlan says it as he pulls her coat open. This is the main version.",
+      "v32": "Harlan says it when she walks in soaked. Then he sees the shirt.",
+      "v33": "Harlan says it as she drips on the aisle. Then he sees the shirt.",
+      "s34": "Dessa walks in late, soaked, and every guest turns.",
+      "s32": "The wedding dress flies across the aisle at her."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v37",
+      "v32",
+      "v33"
+     ],
+     "words": {
+      "v37": [
+       "w37"
+      ],
+      "v32": [
+       "w32"
+      ],
+      "v33": [
+       "w33"
+      ]
+     },
+     "shots": [
+      "s3r",
+      "s34",
+      "s32"
+     ]
+    },
+    "eps": [
+     {
+      "t": "That's My Shirt",
+      "up": "My Father Caught Me in Another Man's Shirt. Then He Handed Me a Wedding Dress",
+      "sum": "Dessa walks into her sister's wedding wearing a stranger's shirt. Her sister has run, so her father makes Dessa the bride. Then the groom turns around.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Harlan pulls Dessa's wet coat open in front of rows of wedding guests, and she's wearing a man's shirt.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, a man's navy shirt belted like a dress, black work boots. From the walk up the aisle, a white wedding dress with the same navy shirt open over it.\nHARLAN PRUITT, 63. Dessa's father, who owns a barrel workshop. Brown skin, gray beard, tight black tuxedo.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\n\nSCENE 1. THE OLD RICKHOUSE, SET FOR A WEDDING. DAY.\n\nHarlan pulls Dessa's wet coat open in front of rows of wedding guests. Under it is a man's navy shirt, belted like a dress. Every head turns. Beside them, a small brass hammer holds the big door open.\n\nHARLAN: Where did you sleep last night?\n\nDESSA: The bridge flooded, Dad. I got stuck.\n\nHarlan looks at the shirt. It's buttoned wrong.\n\nHARLAN: And whose shirt is that?\n\nDESSA: I didn't ask his name.\n\nThe guests gasp. Harlan shoves a white wedding dress into her arms and nods up the aisle, where the groom stands with his back to them.\n\nHARLAN: Your sister ran. You're marrying him.\n\nDessa pushes the dress back at him.\n\nDESSA: I came to do your books.\n\nHARLAN: No wedding, and we lose the shop.\n\nDessa pulls the brass hammer out from under the door. The door slams shut behind her.\n\nDESSA: Then I want the shop. And this.\n\nHARLAN: Fine. Now walk.\n\nDessa walks up the aisle in the wedding dress. The stranger's navy shirt hangs open over it, and the hammer swings from her hand. The guests whisper. The groom turns around. It's August. He looks at the shirt, then at her, and almost smiles.\n\nAUGUST: That's my shirt.\n\nCut on Dessa's face."
+     },
+     {
+      "t": "Make Me Believe It",
+      "up": "I Kissed the Groom in Front of the Whole Wedding and Nobody Knew Our Secret",
+      "sum": "The judge wants ten days of real marriage, starting with the kiss. It goes on far too long for two strangers.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 2\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: August takes hold of the open shirt and pulls Dessa close, in front of the whole wedding.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, white wedding dress with a man's navy shirt open over it, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nDESMOND FISK, 48. Liquor broker. Olive skin, slicked-back hair, thin mustache, camel coat.\nTHADDEUS REIGN, 74. Corinne's father, a retired judge who runs the family trust. Brown skin, bald, white mustache, brown three-piece suit, black cane.\n\nSCENE 1. THE OLD RICKHOUSE, SET FOR A WEDDING. DAY.\n\nAugust takes hold of the open navy shirt and pulls Dessa close, in front of the whole wedding. He keeps his voice low.\n\nAUGUST: You left before breakfast.\n\nDESSA: You said you were nobody.\n\nFisk stands up in the front row and pours his bourbon on the floor in front of her boots.\n\nFISK: That's the Drought. She closed my bar!\n\nDESSA: Eleven months' unpaid rent closed your bar.\n\nThe guests laugh. Thaddeus, who is marrying them, strikes the floor with his cane.\n\nTHADDEUS: Ten days married, or you lose this house.\n\nAugust signs on top of a barrel without taking his eyes off Dessa. She takes the pen out of his hand and signs under him.\n\nTHADDEUS: Now kiss her. Make me believe it.\n\nDessa pulls August down by the waistcoat and kisses him. It goes on too long. A guest drops a glass. She lets go, and he's out of breath.\n\nDESSA: Ten days. Separate beds.\n\nAUGUST: There's only one bed made up.\n\nCut on Dessa's face."
+     },
+     {
+      "t": "One Bed",
+      "up": "I Slept Beside My Groom With a Hammer Between Us",
+      "sum": "One room, one bed, and a hammer down the middle of it. Then Dessa sees an old woman standing barefoot in the rain.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 3\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Corinne drops a single pillow on the only bed, and Dessa and August both grab it.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, white wedding dress with a man's navy shirt open over it, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nCORINNE REIGN, 52. August's cousin, who runs the house. Light brown skin, silver-streaked bob, emerald silk blouse, ring of brass keys at her waist.\n\nSCENE 1. THE BEDROOM, REIGN HOUSE. NIGHT.\n\nCorinne drops a single pillow on the only bed. Dessa and August both grab it. Rain runs down the window.\n\nCORINNE: No room is ready for you. Share.\n\nCorinne leaves, her keys swinging. Dessa lays the brass hammer down the middle of the bed.\n\nDESSA: Cross that, and I'll use it.\n\nAUGUST: You didn't need it last night.\n\nDESSA: Last night you were nobody.\n\nDessa hangs the navy shirt on the bedpost and turns her back to him. The wedding dress has a long row of buttons down the back, and she can't reach them.\n\nDESSA: Three buttons. Don't enjoy it.\n\nAugust undoes the top button, then the second. He's slow about it. His hand stops on the third.\n\nAUGUST: Too late.\n\nDessa turns around. Their faces are an inch apart. Then she looks past him, out of the window. An old woman in a gray cardigan stands barefoot in the rain, at the door of a wooden shed.\n\nDESSA: There's an old woman in your yard.\n\nAUGUST: Grandma's upstairs. She has two nurses.\n\nDESSA: Then why is she barefoot?\n\nAugust turns to the window. Cut on his face."
+     },
+     {
+      "t": "The Wash House",
+      "up": "My Groom Paid for Two Nurses. I Found His Grandmother in a Shed",
+      "sum": "August's grandmother has been sleeping in a shed behind her own house. Dessa picks up the hammer.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 4\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: August throws the wash house door open, and Micah jumps in front of Opal's cot with his fists up.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, white wedding dress with a man's navy shirt open over it, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nOPAL REIGN, 79. August's grandmother, who created the family bourbon. Dark brown skin, long white braid, plum wool dress, gray cardigan missing a button.\nMICAH REIGN, 19. August's half brother. Medium brown skin, short twists, canvas work jacket, torn leather gloves.\nCORINNE REIGN, 52. August's cousin, who runs the house. Light brown skin, silver-streaked bob, emerald silk blouse, ring of brass keys at her waist.\n\nSCENE 1. THE WASH HOUSE, BEHIND REIGN HOUSE. NIGHT.\n\nAugust throws the door open. Micah jumps in front of Opal's cot with his fists up. A bucket tips over, and rainwater runs across Opal's bare feet. Four more buckets catch water from the roof. Dessa stands behind August with a lantern.\n\nAUGUST: Grandma?\n\nOPAL: They told me you'd stopped coming.\n\nMicah lowers his fists.\n\nAUGUST: I pay for two nurses.\n\nMICAH: What nurses? It's only me.\n\nAugust kneels in the water. He takes off his waistcoat and dries her feet with it.\n\nAUGUST: How long?\n\nOPAL: Three winters, baby. Who's the bride?\n\nDessa wraps the navy shirt around Opal's shoulders.\n\nDESSA: The one taking you upstairs.\n\nCorinne steps into the doorway under a black umbrella. She closes her hand around her ring of keys and shakes her head.\n\nDESSA: She sleeps in our bed tonight.\n\nAUGUST: The house is locked.\n\nDessa pulls the hammer from her belt and walks straight at Corinne.\n\nDESSA: Not for long.\n\nCorinne steps back. Cut."
+     },
+     {
+      "t": "No Chair",
+      "up": "My Wedding Guests Watched Them Take Grandma's Plate. So I Took a Chair",
+      "sum": "Corinne says there's no chair for Grandma. Dessa and August find one. Then Opal tastes the bourbon.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 5\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Corinne pulls a plate out of Opal's hands in front of twelve seated wedding guests.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, a man's navy shirt with the sleeves rolled, black trousers, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nOPAL REIGN, 79. August's grandmother, who created the family bourbon. Dark brown skin, long white braid, plum wool dress, gray cardigan missing a button.\nCORINNE REIGN, 52. August's cousin, who runs the house. Light brown skin, silver-streaked bob, emerald silk blouse, ring of brass keys at her waist.\nPRESTON REIGN, 27. Corinne's son. Light brown skin, neat waves, cream cashmere sweater, gold signet ring.\n\nSCENE 1. THE DINING ROOM, REIGN HOUSE. THE NEXT NIGHT.\n\nCorinne pulls a plate out of Opal's hands in front of twelve seated wedding guests. Opal leans on a cracked wooden cane. Preston smirks near the head of the table.\n\nCORINNE: She eats in the wash house.\n\nDESSA: Nobody sits until she sits.\n\nCORINNE: There isn't a chair for her.\n\nCorinne turns her back, stands at the head of the table and raises her glass. Behind her, August lifts her chair away without a sound. Dessa seats Opal in it at the corner.\n\nCORINNE: To family, and knowing your place.\n\nCorinne sits. There is no chair. She drops to the floor. The guests gasp.\n\nDESSA: I found one.\n\nAugust leans in close to Dessa's ear.\n\nAUGUST: Marry me.\n\nDESSA: I already did.\n\nOpal sips from Corinne's glass. She frowns and sets it down.\n\nOPAL: This is my ten-year reserve.\n\nOPAL: Somebody put water in it.\n\nPreston looks at his mother. Corinne, still on the floor, doesn't look back."
+     },
+     {
+      "t": "Listen",
+      "up": "My Groom and I Hid in the Dark and Heard the Truth About His Family",
+      "sum": "Hiding between the barrels, August teaches Dessa's hammer to talk. Then they see who does the lifting.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 6\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: August and Dessa squeeze between two rows of barrels as a lantern goes past, chest to chest.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, a man's navy shirt with the sleeves rolled, black trousers, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nMICAH REIGN, 19. August's half brother. Medium brown skin, short twists, canvas work jacket, torn leather gloves.\nPRESTON REIGN, 27. Corinne's son. Light brown skin, neat waves, cream cashmere sweater, gold signet ring.\n\nSCENE 1. THE RICKHOUSE. NIGHT.\n\nAugust and Dessa squeeze between two rows of barrels as a lantern goes past. They're chest to chest. Neither one moves.\n\nDESSA: You're standing on my foot.\n\nAUGUST: I'm not moving.\n\nThe light fades. Dessa takes the hammer from her belt and taps a barrel beside his head. It rings.\n\nDESSA: That one is bourbon.\n\nShe taps the next one. The sound is dull.\n\nDESSA: That one is water.\n\nAUGUST: Who taught you that?\n\nDessa runs her thumb over the small swallow stamped in the brass.\n\nDESSA: My mother. They buried an empty box.\n\nAugust closes his hand around hers on the hammer. Neither one lets go.\n\nDESSA: You can let go now.\n\nAUGUST: You first.\n\nThey're about to kiss. The barrels shake. On the other side of the row, Preston shoves Micah against the stack.\n\nPRESTON: Forty barrels before sunrise, half-Reign!\n\nAugust steps out of the dark, right behind Preston.\n\nAUGUST: What did you call my brother?\n\nPreston freezes. Cut on his face."
+     },
+     {
+      "t": "You Said Pour",
+      "up": "My Groom's Family Told Me to Pour. I Poured It All in the Fire",
+      "sum": "The judge says a Reign wife pours and never sits. So she pours. Then she takes the books.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 7\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Thaddeus slams a crystal decanter down in front of Dessa while the whole family watches.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, a man's navy shirt with the sleeves rolled, black trousers, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nTHADDEUS REIGN, 74. Corinne's father, a retired judge who runs the family trust. Brown skin, bald, white mustache, brown three-piece suit, black cane.\nCORINNE REIGN, 52. August's cousin, who runs the house. Light brown skin, silver-streaked bob, emerald silk blouse, ring of brass keys at her waist.\n\nSCENE 1. THE LIBRARY, REIGN HOUSE. NIGHT.\n\nThaddeus slams a crystal decanter and six glasses down in front of Dessa. The whole family watches from the sofas. A fire burns behind him, and a black ledger lies on his desk.\n\nTHADDEUS: A Reign wife pours. She doesn't sit.\n\nDESSA: And if I say no?\n\nTHADDEUS: Then this marriage isn't real.\n\nDessa picks up the decanter. She walks past the glasses and pours all of it into the fireplace. The flames jump. Corinne gets to her feet.\n\nDESSA: You said pour.\n\nCORINNE: That was forty years old!\n\nAugust leans in the doorway, arms folded. He can't hide his smile.\n\nAUGUST: Real enough for you, Judge?\n\nDessa puts the empty decanter in Thaddeus's hands, sits down in his chair and puts her boots up on his desk.\n\nTHADDEUS: That ledger does not leave this room.\n\nDESSA: Then neither do I.\n\nShe opens the ledger and runs a finger down the page.\n\nDESSA: Who pays Fisk every second Friday?\n\nCorinne's hand closes around her keys. Cut."
+     },
+     {
+      "t": "Nobody's Watching",
+      "up": "My Sister Ran From Her Wedding. Then She Caught Me Kissing the Groom",
+      "sum": "The power is out, and there is nobody left to fool. They kiss anyway. Then somebody knocks.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 8\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: a jar smashes on the kitchen floor, and August lifts Dessa up before her bare feet touch the glass.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, a man's navy shirt with the sleeves rolled, black trousers, bare feet.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nTAMSIN PRUITT, 30. Dessa's younger sister. Dark brown skin, long braids, yellow raincoat, silver hoop earrings.\n\nSCENE 1. THE KITCHEN, REIGN HOUSE. THE NINTH NIGHT.\n\nThe storm throws the window open. A jar smashes on the floor. August lifts Dessa up before her bare feet touch the glass, and sets her on the table beside the black ledger. One candle is still lit.\n\nAUGUST: Don't move. You're barefoot.\n\nDESSA: You like giving orders.\n\nAUGUST: You like ignoring them.\n\nAugust doesn't step back. He looks at the navy shirt.\n\nAUGUST: You've buttoned it wrong again.\n\nDESSA: Then fix it.\n\nHe undoes one button and does it up in the right place. His hand stays there.\n\nDESSA: One more night, and I'm gone.\n\nAUGUST: Then stay for this one.\n\nDESSA: Nobody's watching. We don't have to.\n\nAUGUST: I know.\n\nDessa pulls him in by the collar and kisses him. This one isn't for anybody else. The candle goes out.\n\nThe back door opens. Lightning shows a woman in a yellow raincoat, soaked to the skin. It's Tamsin.\n\nTAMSIN: That was supposed to be my husband.\n\nDessa and August turn around. Cut on Dessa."
+     },
+     {
+      "t": "By Name",
+      "up": "My Father Paid My Sister to Disappear Before Her Wedding",
+      "sum": "Tamsin never ran. She was paid to go, and the contract had Dessa's name on it from the start.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 9\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Tamsin drops a thick envelope of cash on the table between Dessa and August.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, a man's navy shirt with the sleeves rolled, black trousers, bare feet.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nTAMSIN PRUITT, 30. Dessa's younger sister. Dark brown skin, long braids, yellow raincoat, silver hoop earrings.\n\nSCENE 1. THE KITCHEN, REIGN HOUSE. NIGHT.\n\nTamsin drops a thick envelope of cash on the table between Dessa and August. His collar is still pulled open.\n\nTAMSIN: Daddy paid me to disappear. Nice shirt.\n\nDESSA: He told everyone you ran.\n\nTamsin pushes back her wet hood.\n\nTAMSIN: I was never the bride, Dess.\n\nDESSA: Your name was on the contract.\n\nTAMSIN: No. Yours was. From the start.\n\nAugust goes still. Dessa slides off the table.\n\nDESSA: Who put it there?\n\nTAMSIN: The Reigns asked for you by name.\n\nDessa picks up the hammer. She holds it between herself and August.\n\nDESSA: So you knew who I was.\n\nAugust opens his mouth. Nothing comes out. Cut on him."
+     },
+     {
+      "t": "Take It Back",
+      "up": "I Gave the Groom His Shirt Back in Front of His Whole Family",
+      "sum": "Dessa gives the shirt back in the rain. If she goes now, Corinne keeps the house.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 10\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Dessa throws the navy shirt at August's chest in the rain, in front of his whole family.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, white tank top, black trousers, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nCORINNE REIGN, 52. August's cousin, who runs the house. Light brown skin, silver-streaked bob, emerald silk blouse, ring of brass keys at her waist.\nMICAH REIGN, 19. August's half brother. Medium brown skin, short twists, canvas work jacket, torn leather gloves.\nOPAL REIGN, 79. August's grandmother, who created the family bourbon. Dark brown skin, long white braid, plum wool dress, gray cardigan missing a button.\n\nSCENE 1. THE FRONT STEPS, REIGN HOUSE. NIGHT.\n\nDessa throws the navy shirt at August's chest. The whole family watches from the doorway. The rain soaks them both.\n\nDESSA: Here. We're even.\n\nAUGUST: Grandma chose your name. I didn't.\n\nDessa keeps walking. She stops on the last step.\n\nDESSA: You smiled at the altar.\n\nAUGUST: Because it was you.\n\nShe turns around. They look at each other. Corinne steps out under her umbrella and sets Dessa's briefcase down in a puddle.\n\nCORINNE: If she leaves, the house is ours.\n\nDessa looks up. Opal is watching from the bedroom window. Dessa picks up the briefcase and climbs back up the steps.\n\nDESSA: I'll stay for Opal. Not you.\n\nAUGUST: And after Founders' Night?\n\nDESSA: You'll never see me again.\n\nA truck engine starts behind the house. Micah runs around the corner, out of breath.\n\nMICAH: They're loading the water barrels!\n\nAugust and Dessa run. Cut."
+     },
+     {
+      "t": "Nobody Kneels",
+      "up": "My Groom's Little Brother Was Told to Kneel. Then the Groom Walked Out",
+      "sum": "Micah stops the truck on his own. August finally sees his brother's hands.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 11\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Micah slams both hands on the hood of a moving truck, and Fisk jumps down in front of him.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, white tank top, black trousers, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nMICAH REIGN, 19. August's half brother. Medium brown skin, short twists, canvas work jacket, torn leather gloves.\nDESMOND FISK, 48. Liquor broker. Olive skin, slicked-back hair, thin mustache, camel coat.\n\nSCENE 1. THE LOADING YARD. NIGHT.\n\nMicah slams both hands on the hood of a moving truck. It stops in the rain with its headlights off. Fisk jumps down in front of him. A tarp covers the load.\n\nMICAH: Put it back. All of it.\n\nFISK: Move, kid, before you get hurt.\n\nFisk shoves him. Micah shoves back. Fisk sits down hard in the mud.\n\nFISK: Kneel down and apologize to me!\n\nAugust walks out of the rain and stands beside Micah.\n\nAUGUST: My brother kneels for nobody.\n\nDessa pulls the tarp off and taps a barrel with the hammer. The sound is dull.\n\nDESSA: Who's paying you to hide water?\n\nFISK: Ask who holds the keys.\n\nFisk backs away on foot. August takes Micah's hand and pulls off the torn glove. Old scars cross the palm.\n\nAUGUST: Why didn't you call me?\n\nMICAH: I did. Corinne held the phone.\n\nAugust tears a sleeve off the navy shirt and wraps it around Micah's hand. Dessa watches him do it.\n\nDESSA: That was my shirt.\n\nAugust looks up at her. Cut."
+     },
+     {
+      "t": "Founders' Night",
+      "up": "I Opened the Barrel in Front of Everyone and Only Water Came Out",
+      "sum": "A hundred guests, one barrel and one question for Grandma: where did you sleep?",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 12\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Corinne slaps a glass out of Dessa's hand in front of a hundred guests.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, deep green silk dress, black work boots.\nCORINNE REIGN, 52. August's cousin, who runs the house. Light brown skin, silver-streaked bob, emerald silk blouse, ring of brass keys at her waist.\nOPAL REIGN, 79. August's grandmother, who created the family bourbon. Dark brown skin, long white braid, plum wool dress, gray cardigan missing a button.\nMICAH REIGN, 19. August's half brother. Medium brown skin, short twists, canvas work jacket, torn leather gloves.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nTHADDEUS REIGN, 74. Corinne's father, a retired judge who runs the family trust. Brown skin, bald, white mustache, brown three-piece suit, black cane.\n\nSCENE 1. THE OLD RICKHOUSE, SET FOR FOUNDERS' NIGHT. NIGHT.\n\nCorinne slaps a glass out of Dessa's hand. It breaks on the floor. A hundred guests go silent. August stands beside Dessa, and Thaddeus beside Corinne. A barrel lies on a stand between them.\n\nCORINNE: She burned our reserve and stole our books!\n\nDESSA: Miss Opal, where did you sleep?\n\nOpal walks out of the crowd on her cane.\n\nOPAL: Three winters in the wash house.\n\nCORINNE: She's old. She gets confused.\n\nDessa pulls the hammer from her belt and hits the barrel's wooden stopper once. It flies out. Clear water pours over Corinne's shoes and across the floor.\n\nDESSA: Is the barrel confused, too?\n\nCORINNE: Micah had the night shift! Ask him!\n\nMicah steps up beside his brother. The navy sleeve is still wrapped around his hand.\n\nMICAH: Three hundred barrels. Always Fisk's truck.\n\nMICAH: I counted every one.\n\nEvery guest turns to Corinne. She grabs Thaddeus's sleeve.\n\nCORINNE: Daddy, do something.\n\nThaddeus lifts his cane. Cut."
+     },
+     {
+      "t": "The Keys",
+      "up": "My Groom's Grandmother Took the Keys Back in Front of Everyone and Gave Them to Me",
+      "sum": "The judge says the marriage was never real. Dessa has an answer, and so does Opal.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 13\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Thaddeus brings his cane down on a table in front of Dessa and August, and a hundred guests jump.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, deep green silk dress, black work boots.\nTHADDEUS REIGN, 74. Corinne's father, a retired judge who runs the family trust. Brown skin, bald, white mustache, brown three-piece suit, black cane.\nOPAL REIGN, 79. August's grandmother, who created the family bourbon. Dark brown skin, long white braid, plum wool dress, gray cardigan missing a button.\nCORINNE REIGN, 52. August's cousin, who runs the house. Light brown skin, silver-streaked bob, emerald silk blouse, ring of brass keys at her waist.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nPRESTON REIGN, 27. Corinne's son. Light brown skin, neat waves, cream cashmere sweater, gold signet ring.\n\nSCENE 1. THE OLD RICKHOUSE, SET FOR FOUNDERS' NIGHT. NIGHT.\n\nThaddeus brings his cane down on a table in front of Dessa and August. The glasses jump, and so do a hundred guests.\n\nTHADDEUS: My daughter stays. I run this trust.\n\nDESSA: Ten days married, you said.\n\nTHADDEUS: That marriage was never real.\n\nDessa looks at August. The whole room waits.\n\nDESSA: It wasn't supposed to be.\n\nAugust takes her hand. Opal walks between them and the judge, and holds out her palm.\n\nOPAL: I own it, Thaddeus. You only hold it.\n\nThaddeus lowers his cane. Corinne unhooks the ring of brass keys and drops it in Opal's palm. Opal puts it in Dessa's hand.\n\nOPAL: When it Reigns, baby, it pours.\n\nDessa opens the tall doors onto heavy rain. Corinne walks out into it with Preston behind her, and turns around.\n\nCORINNE: Where are we supposed to sleep?\n\nDESSA: The wash house is free.\n\nDessa shuts the doors and turns the key. Cut."
+     },
+     {
+      "t": "Where Are You Sleeping Tonight?",
+      "up": "My Mother's Secret Mark Was on a Barrel Made Last Year",
+      "sum": "The ten days are over, and Dessa can go. She asks for the shirt back instead. Then she sees the mark.",
+      "gen": "WHEN IT REIGNS IT POURS\nEPISODE 14\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: August tears the marriage contract in half in front of Dessa as a clock strikes midnight.\n\nCHARACTERS\nDESSA PRUITT, 34. Accountant who closes failing businesses, known as \"the Drought\". Dark brown skin, short natural curls, deep green silk dress, black work boots.\nAUGUST REIGN, 38. Heir to Reign House Bourbon. Deep brown skin, close-cropped beard with early gray, white shirt open at the collar, navy waistcoat.\nOPAL REIGN, 79. August's grandmother, who created the family bourbon. Dark brown skin, long white braid, plum wool dress, gray cardigan missing a button.\n\nSCENE 1. THE OLD RICKHOUSE, AFTER FOUNDERS' NIGHT. MIDNIGHT.\n\nA clock strikes midnight. August tears the marriage contract in half in front of Dessa. The room is empty. Rain falls past the open doors.\n\nAUGUST: Ten days. You're free.\n\nDESSA: I'll need my shirt back.\n\nAugust holds out the navy shirt. One sleeve is gone. Dessa puts it on over the silk dress and buttons it wrong, looking right at him.\n\nAUGUST: It's buttoned wrong.\n\nDESSA: Then fix it.\n\nHe takes hold of the shirt and pulls her close, the way he did at the altar.\n\nAUGUST: Where are you sleeping tonight?\n\nDessa kisses him. She leans back on the empty barrel, and her hand stops on the wood. A small swallow is stamped in it. She holds the hammer beside it. The two swallows match.\n\nDESSA: That's my mother's mark.\n\nDESSA: She's been dead twenty years.\n\nOpal stands in the doorway with her cane.\n\nOPAL: That barrel is one year old.\n\nOPAL: She told me to send for you.\n\nCut on Dessa's face."
+     }
+    ],
+    "season": {
+     "title": "When It Reigns It Pours",
+     "who": "Dessa has to stay married for ten days to a man she met last night, or both families lose everything. The only thing she takes from him is a shirt."
+    }
+   },
    {
     "id": "fg1",
     "title": "My 6-Year-Old Stopped a Wedding and Told Everyone the Truth",
@@ -5240,6 +5462,6 @@
    }
   ],
   "note": "Every story here is original. Only the opening lines are quoted, word for word, from the videos on the board.",
-  "rev": 2
+  "rev": 3
  }
 ]

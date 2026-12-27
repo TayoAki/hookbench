@@ -124,6 +124,9 @@ A drama board has `kind: 'drama'`. It works like the others, with these differen
 - **Titles with a family member** looked strong at first (16 against 11). Without the videos found by searching, it was 14 against 12 (luck 0.127), so don't claim it.
 - Each idea has `eps`: full episode scripts in the format the video generator takes, with the characters repeated word for word. The idea with the best odds goes first and gets a whole season (`season`).
 - **The strongest drama is a `mix`**: the opening line, setting, reveal, object and ending each come from the winner that did it best, and `mix` names them. Score 10 or more titles with the forecast first. First person with a family member scores best, and episode numbers score worst, so each episode has its own title in `up`. These are gaps of a few points.
+- **Sexy titles didn't help.** Kiss, bed and obsession words hit 10 times in 100, against 12 for the same creators' other videos (291 videos, 88 creators, luck 0.21). So put the heat in the scenes, not the title. "Wedding dress" hit 31 against 11 (32 videos, 20 creators, luck under 0.001), and "husband" 10 against 14 (424 videos, luck 0.02). About 25 words were checked, so only "wedding dress" would survive that many tries, and it's a small group. The forecast doesn't use any of these.
+- **Long series fade.** In 73 series, episodes 9 to 14 got about half of episode 1's views. So the strongest idea goes in the pilot, and every episode has to make sense on its own.
+- **Keep heat within the rules.** Clothed, adults only, nothing past a kiss. YouTube age-restricts lingerie, which hides a video from anyone signed out or under 18.
 - For a new account, `start` is the views to assume, and `fresh` is what new accounts did. They were found by searching, so say that it flatters them.
 - Label AI videos as altered or synthetic when posting.
 
