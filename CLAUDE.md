@@ -11,10 +11,10 @@ Pushing to `main` puts the change live.
 
 1. Break the topic into 6 subtopics. Find 5 questions people really ask, with links.
 2. Find 25 to 40 short videos on YouTube Shorts, TikTok or Reels. For each, read the views and the creator's followers from the page. Never guess a number. Leave a video out if either number is missing. Then score it against its creator's usual (see "Scores" below).
-3. **Watch how every hit opens**, meaning every video at 2x or more. Play it, and look at the frames at 0, 1, 2, 3, 4 and 6 seconds. Write what it really does in `open`: `v` is what they say, in your own words. `w` is the words on screen, quoted. `s` is the first shot. A title or a transcript isn't enough. If nobody talks, say so.
+3. **Watch how every hit opens**, meaning every video at 2x or more. Play it, and look at the frames at 0, 1, 2, 3, 4 and 6 seconds. Write what it really does in `open`: `v` is what they say, `w` is the words on screen and `s` is the first shot. Quote one line, and describe the rest. A title or a transcript isn't enough. If nobody talks, say so.
 4. Put the biggest hits in `vids`, one for each idea, at most 2 per creator. The rest go in `pool`.
 5. For every hit, write a template with 5 to 12 timed parts. Use its transcript, or the text on screen if nobody talks.
-6. Write one idea for each of the biggest hits. **Nothing is made up.** Its three hooks, its structure and its first shot all come from that one video, moved to the person's own life. Every idea needs all seven parts (topic, hooks, value, angle and structure, CTA, format, editing style) and a script that follows the video's parts in order.
+6. Write one idea for each of the biggest hits. **Nothing is made up.** Its three hooks, its structure and its first shot all come from that one video. Every idea needs all seven parts (topic, hooks, value, angle and structure, CTA, format, editing style) and a script that follows the video's parts in order.
 7. Draw a draft for every video (see "Drafts" below).
 8. Add a forecast for every video (see "Forecasts" below).
 9. Add the board to `public/data/boards.json` and the templates to `public/data/templates.json`. Run `npm run check`, then commit and push.
@@ -26,7 +26,8 @@ Pushing to `main` puts the change live.
 - Keep ids stable. Changing an id loses the person's ticks and edits for it.
 - Set `quiet: true` on a video where nobody talks.
 - Every hook and structure has a `from` that points at a hit on the board, and the page shows what that video really does beside it. `npm run check` stops the deploy if one is missing. If the person asks for an idea that no hit supports, find a hit first, or tell them there isn't one.
-- Hooks are rewritten for the person, not copied. Titles, parts and templates are in your own words. Never put a transcript in this repo. The one quote allowed for each video is the short line of text on screen in its opening.
+- **The hook is the video's real opening line, word for word** (`q: true`). The person asked for this, so don't rewrite it. Take one line from each video, under 15 words, spoken or on screen. Use it for both Hear and Read, and describe the other one in `open`. If the line states something that may not be true for the person, like "my wife", say what to change in `fit`.
+- Everything else is in your own words: titles, parts, templates and scripts. Never put a transcript in this repo.
 - Never invent the person's results. Write `[your ...]` where they need to add their own number or story.
 - The repo is public. No keys, no private information.
 
@@ -61,12 +62,14 @@ To make one for a new board:
 
 A change to the method stays only if it lowers `miss` on creators it hasn't seen. What's been tried so far:
 
-- Kept: account size, how spiky the last 20 views are, recent form, and the creator's own record on the topic as a whole. Changing which videos count as on topic moved `picks` from 0.62 to 0.55, so don't lean on small differences.
-- Dropped: a separate record for each idea and hook. It was no more accurate, and within one creator it was a coin flip (0.50), so it can't rank a person's own ideas.
+- Kept, and the strongest signal: **momentum**. Within the same creator, the video right after a hit hits 19 times in 100, against 12. After two hits in three it's 23 against 11. A remake of the creator's own hit gets 17 against 13, and a remake of a flop 9 against 11. Adding these raised `picks` on the same videos from 0.58 to 0.62, in 99% of resamples.
+- Kept: account size, how spiky the last 20 views are, and recent form. Changing which videos count as on topic moved `picks` from 0.62 to 0.55, so don't lean on small differences.
+- Dropped: the creator's average record on the topic, on each idea, or with each hook. Within one creator it was a coin flip (0.50). What counts is how recent the hits are, and whether this is a remake of one.
 - Topic and hook words alone are a coin flip on unseen creators (0.51). So don't rank ideas by the forecast. Use `hit` against `rest`.
 - Dropped: matching past videos by idea and copying their results (the first two versions). It looked fine on the creators it came from, and on new ones it was close to a coin flip.
 - Dropped: guessing saves from the caption. It predicts saves a little, but those guesses don't predict views.
 - Looked at only the top fifth of forecasts: those hit 16 to 22 times in 100, against 10 to 13 for the rest. The gap wasn't reliable with the current idea kinds, and inside that group the order was no better.
+- Views settle fast. In a snapshot of 1,864 Shorts, typical views were 0.18x the creator's usual under 12 hours old, 0.53x at 12 to 24 hours, and flat after that. That compares different videos by age. Following the same videos over a week would confirm it.
 - After posting, a real save rate does help. In 452 TikToks, videos under 0.7x their creator's usual save rate hit 13 times in 100, and the rest 22.
 
 The person's own results are in their browser (`hookbench:me`, `hookbench:log`), and the page feeds them into the models. They aren't in this repo. If they share them in chat, use them, but don't commit them.
