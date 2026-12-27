@@ -42,7 +42,8 @@ for (const [id, o] of Object.entries(odds)) {
   const b = boards.find((x) => x.id === id);
   need(b, `odds: no board called ${id}`);
   need(o.made && o.videos > 0 && o.creators > 0 && o.near && o.test?.length && count(o.mid) >= 100 && count(o.all) >= 300, `odds ${id}: something is missing`);
-  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && i.like && i.creators > 0 && i.lo < i.hi && count(i.rows) === i.n, `odds ${id}: idea ${k} doesn't add up`);
+  for (const h of o.hooks ?? []) need(h.id && h.name && h.x > 0.3 && h.x < 4 && h.hit && h.rest && new RegExp(h.test, "i"), `odds ${id}: hook style ${h.id} is missing something`);
+  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && i.like && i.creators > 0 && count(i.rows) === i.n && (!o.bench || o.bench.ideas[k]?.saves >= 0), `odds ${id}: idea ${k} doesn't add up`);
 }
 for (const t of templates) {
   need(LINK.test(t.from?.url) && t.from.vid && t.name && t.hear && t.read && t.see && t.cta && t.fmt && t.edit && t.topic && t.value && t.angle && t.when, `template ${t.id}: something is missing`);

@@ -48,7 +48,9 @@ Put the same `norm` on `from` in any template made from the video. Never estimat
 1. Get every Short from every creator on the board, flops included. Leave out the board's own videos, which were picked for doing well, and anything under 7 days old.
 2. For each idea, match past videos by what they're about, using words in the title. Give each creator at most 10 videos' worth of weight.
 3. Test it before you trust it: forecast each creator from the others, then compare what it said with what happened. Put the result in `test`. If it does no better than guessing, say so on the page.
-4. Store scores, sizes and weights only. No titles, names or links.
+4. Group the same videos by hook style, and compare each style with the *same creators'* other videos, holding the topic constant. Shuffle the scores to see how good the best style looks by luck alone. Only list styles in `hooks` that beat that. `x` is how much the style multiplies views, pulled toward 1 when there's little data. Take each video's own hook effect out of its row, so the page can put any hook back in.
+5. For `bench`, use TikTok, the only place where saves and shares are public. Store the middle, top quarter and top tenth, per 1,000 views. Skip rate and retention are private to each creator, so they can only come from the person's own videos.
+6. Store scores, sizes and weights only. No titles, names, links or transcripts.
 
 Say plainly what it can't do. In the first test it couldn't tell which idea would be a 5x breakout.
 
