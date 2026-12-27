@@ -8,7 +8,7 @@ async function forecast(G, topic, hooks, skip, tell = () => {}) {
   const HK = Object.values(hooks).map(rx), IDS = Object.keys(topic.ideas);
   const ideas = IDS.map((k) => { const i = topic.ideas[k], all = i.all.map((s) => s[0] === "@" ? about[names.indexOf(s.slice(1))] : rx(s)), not = i.not && rx(i.not); return (t) => all.every((r) => r.test(t)) && !(not && not.test(t)); });
   const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length, lg = (x) => Math.log10(Math.max(x, 1)), rest = () => new Promise((r) => setTimeout(r, 0));
-  // One row per video: what it's about, its hook, the account around it, and how the creator's earlier videos like it did
+  // One row per video: what it's about, its hook, the account around it, and how the creator's earlier videos on the topic did
   const R = [];
   for (const ch in G) {
     const past = []; // this creator's scored videos so far, oldest first
@@ -19,12 +19,10 @@ async function forecast(G, topic, hooks, skip, tell = () => {}) {
       const avg = Math.max(mean(prev), 1), g = prev.map(lg), mg = mean(g), sorted = [...prev].sort((x, y) => x - y), n = sorted.length;
       const med = n % 2 ? sorted[n >> 1] : (sorted[n / 2 - 1] + sorted[n / 2]) / 2, head = title.split(" #")[0].trim();
       const f = HK.map((r) => +r.test(head)), q = ideas.map((t) => +t(title)), ab = about.map((r) => +r.test(title)), s = views / avg, l = Math.log10(Math.max(s, 0.003));
-      const like = (p) => q.some(Boolean) ? q.some((v, j) => v && p.q[j]) : ab.every((v, j) => v === p.ab[j]);
       const base = past.length >= 5 ? mean(past.map((p) => p.l)) : 0;
-      const own = (test) => { if (past.length < 5) return [0, 0]; const m = past.filter(test); return m.length ? [(mean(m.map((p) => p.l)) - base) * m.length / (m.length + 3), m.length] : [0, 0]; };
-      const [ot, nt] = own(like), [oh] = own((p) => f.some((v, j) => v && p.f[j])), sz = Math.log10(Math.max(avg, 30)) - 3.7, skew = lg(med) - lg(avg), sd = Math.sqrt(mean(g.map((x) => (x - mg) ** 2)));
-      const r = { ch, s, l, f, q, ab, ot, nt, on: q.some(Boolean) || ab.every(Boolean), skew, form: lg(mean(prev.slice(0, 5))) - lg(avg), sd };
-      r.x = [1, ...f, ...q, ...ab, +ab.every(Boolean), sz, sz * sz, skew, r.form, sd, sd * skew, PULL * ot, PULL * oh];
+      const on = q.some(Boolean) || ab.every(Boolean), mine = past.filter((p) => p.on), nt = mine.length, ot = on && past.length >= 5 && nt ? (mean(mine.map((p) => p.l)) - base) * nt / (nt + 3) : 0, sz = Math.log10(Math.max(avg, 30)) - 3.7, skew = lg(med) - lg(avg), sd = Math.sqrt(mean(g.map((x) => (x - mg) ** 2)));
+      const r = { ch, s, l, f, q, ab, ot, nt, on, skew, form: lg(mean(prev.slice(0, 5))) - lg(avg), sd };
+      r.x = [1, ...f, ...q, ...ab, +ab.every(Boolean), sz, sz * sz, skew, r.form, sd, sd * skew, PULL * ot];
       past.push(r);
       if (!skip.has(id) && avg >= 30) R.push(r); // under 30 views, one view swings the score
     });
@@ -62,22 +60,22 @@ async function forecast(G, topic, hooks, skip, tell = () => {}) {
     const by = [...P].sort((a, b) => a.p2 - b.p2), rec = P.filter((x) => x.nt >= 3).sort((a, b) => a.ot - b.ot), pc = (a, f) => Math.round(100 * sum(a, f) / sum(a, () => 1));
     return { videos: P.length, creators: Object.keys(n).length, miss: +miss("p2", 2).toFixed(4), missIfAverage: +miss("flat", 2).toFixed(4), picks: +auc("p2", 2).toFixed(3), picks5x: +auc("p5", 5).toFixed(3), said: groups(by, 5).map((g) => [pc(g, (x) => x.p2), pc(g, (x) => x.s >= 2)]), record: groups(rec, 3).map((g) => pc(g, (x) => x.s >= 2)), recordVideos: rec.length };
   };
-  // Each hook style against the same creators' other videos. `luck` is how often shuffled hooks look at least this different.
-  const pool = {}; for (const r of R) (pool[r.ch] ||= []).push(r);
+  // Each hook style against the same creators' other videos, then each idea against their other videos on the topic. `luck` is how often shuffled hooks look at least this different.
+  const by = (rows) => { const o = {}; for (const r of rows) (o[r.ch] ||= []).push(r); return Object.values(o); };
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const style = (j, tries = 1000) => {
-    const U = Object.values(pool).map((a) => ({ hit: a.map((r) => +(r.s >= 2)), has: a.map((r) => r.f[j]), k: a.filter((r) => r.f[j]).length })).filter((u) => u.k && u.hit.length - u.k >= 5);
+  const against = (pool, key, j, others, tries = 1000) => {
+    const U = pool.map((a) => ({ hit: a.map((r) => +(r.s >= 2)), has: a.map((r) => r[key][j]), k: a.filter((r) => r[key][j]).length })).filter((u) => u.k && u.hit.length - u.k >= others);
     if (!U.length) return null;
     const gap = (mix) => { let a = 0, e = 0, W = 0; for (const u of U) { const n = u.hit.length, w = Math.min(u.k, 10) / u.k; let m = u.has; if (mix) { m = new Array(n).fill(0); for (let c = 0; c < u.k;) { const q = Math.floor(rnd() * n); if (!m[q]) { m[q] = 1; c++; } } } let y = 0, z = 0; for (let i = 0; i < n; i++) m[i] ? y += u.hit[i] : z += u.hit[i]; a += w * y; e += w * u.k * z / (n - u.k); W += w * u.k; } return [a / W, e / W]; };
     const [a, e] = gap(false); let same = 0; for (let i = 0; i < tries; i++) { const [x, y] = gap(true); if (Math.abs(x - y) >= Math.abs(a - e)) same++; }
     return { at: j, videos: U.reduce((s, u) => s + u.k, 0), creators: U.length, hit: Math.round(100 * a), rest: Math.round(100 * e), luck: +((same + 1) / (tries + 1)).toFixed(3) };
   };
-  const styles = HK.map((_, j) => style(j)).filter(Boolean);
+  const everyone = by(R), onTopic = by(R.filter((r) => r.on)), styles = HK.map((_, j) => against(everyone, "f", j, 5)).filter(Boolean), bets = IDS.map((_, j) => against(onTopic, "q", j, 3));
   const test = grade(pts), b = [];
   for (const t of TH) { b.push(fit(R, t).map((v) => +v.toFixed(3))); await rest(); }
   const near = R.filter((r) => r.on), mid = (k) => +[...near].sort((x, y) => x[k] - y[k])[near.length >> 1][k].toFixed(3);
   return { videos: R.length, creators: creators.length, at: TH, topics: IDS, b, typical: { skew: mid("skew"), form: mid("form"), sd: mid("sd") }, test, styles,
-    ideas: Object.fromEntries(IDS.map((k, j) => { const a = R.filter((r) => r.q[j]); return [k, { n: a.length, creators: new Set(a.map((r) => r.ch)).size }]; })) };
+    ideas: Object.fromEntries(IDS.map((k, j) => { const a = R.filter((r) => r.q[j]); return [k, { n: a.length, creators: new Set(a.map((r) => r.ch)).size, hit: bets[j]?.hit, rest: bets[j]?.rest, luck: bets[j]?.luck }]; })) };
 }
 if (typeof process !== "undefined" && process.argv?.[1]?.endsWith("forecast.js")) import("node:fs").then(({ readFileSync }) => {
   const [g, t, h, s] = process.argv.slice(2).map((f) => JSON.parse(readFileSync(f, "utf8")));

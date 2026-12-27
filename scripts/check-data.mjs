@@ -20,7 +20,16 @@ for (const b of boards) {
   for (const v of vids) need(LINK.test(v.url) && v.vid && v.who && v.title && v.views > 0 && v.foll > 0, `${at}: video ${v.id} needs a link, creator, title, views and followers`);
   for (const v of vids) if (v.norm) need(/^\d{4}-\d\d-\d\d$/.test(v.norm.on) && (v.norm.avg == null || (v.norm.avg > 0 && v.norm.of >= 5 && v.norm.of <= 20)), `${at}: video ${v.id} has a usual that doesn't add up`);
   for (const h of [...b.hooks, ...b.strs]) { need(!h.from || ids.has(h.from), `${at}: ${h.id} points at a missing video`); need(!h.tpl || templates.some((t) => t.id === h.tpl), `${at}: ${h.id} points at a missing template`); }
+  // Nothing on the board is made up: every hook and structure comes from a real hit, and the page shows what that video does.
+  for (const h of [...b.hooks, ...b.strs]) {
+    const v = b.vids.find((x) => x.id === h.from);
+    need(v, `${at}: ${h.id} has no source. Every hook and structure needs a video on the board`);
+    need(!v || (v.norm?.avg > 0 && v.views / v.norm.avg >= 2), `${at}: ${h.id} comes from a video that didn't reach 2x its creator's usual`);
+    need(!v || !h.t || v.open?.[h.t], `${at}: ${h.id} needs video ${h.from} to say how it really opens (open.${h.t})`);
+  }
   for (const p of b.plan) {
+    const from = [p.v, p.w, p.s].map((k) => b.hooks.find((h) => h.id === k)?.from);
+    need(new Set([...from, b.strs.find((s) => s.id === p.str)?.from]).size === 1, `${at}: "${p.title}" should take its hooks and structure from one video`);
     const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
     need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);
     need(p.title && p.value && p.angle && p.cta && p.fmt && p.edit && p.script && ["edu", "story", "auth"].includes(p.type), `${at}: "${p.title}" is missing one of its seven parts or its script`);
@@ -40,14 +49,14 @@ const odds = await read("odds");
 for (const [id, o] of Object.entries(odds)) {
   const b = boards.find((x) => x.id === id), at = `odds ${id}`;
   need(b, `${at}: no board called ${id}`);
-  const inputs = 1 + o.hooks.length + o.topics.length + 3 + 2 + 4 + 2;
+  const inputs = 1 + o.hooks.length + o.topics.length + 3 + 2 + 4 + 1;
   need(o.b.length === o.at.length && o.b.every((m) => m.length === inputs && m.every(Number.isFinite)), `${at}: every model needs ${inputs} numbers`);
   need(o.at.every((t, i) => !i || t > o.at[i - 1]), `${at}: the marks in "at" should go up`);
   for (const r of o.hooks) try { new RegExp(r, "i"); } catch { need(false, `${at}: a hook pattern doesn't work: ${r}`); }
   for (const k of o.pick) need(k.id && k.name && o.hooks[k.at] && k.hit >= 0 && k.rest >= 0, `${at}: hook style ${k.id} is missing something`);
   need(o.unseen > 0 && o.tested > 0 && o.record.length >= 3 && o.test.length >= 3 && o.test.every((t) => t.every((n) => n >= 0 && n <= 100)), `${at}: it needs a test on creators it didn't learn from`);
   need(Number.isFinite(o.typical.skew) && Number.isFinite(o.typical.form) && Number.isFinite(o.typical.sd), `${at}: typical numbers are missing`);
-  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && o.topics.includes(k) && i.like && i.n > 0 && o.bench.ideas[k]?.saves >= 0, `${at}: idea ${k} doesn't add up`);
+  for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && o.topics.includes(i.kind ?? k) && i.like && i.n > 0 && i.hit >= 0 && i.rest >= 0 && i.luck > 0 && i.luck <= 1 && o.bench.ideas[k]?.saves >= 0, `${at}: idea ${k} doesn't add up`);
 }
 for (const t of templates) {
   need(LINK.test(t.from?.url) && t.from.vid && t.name && t.hear && t.read && t.see && t.cta && t.fmt && t.edit && t.topic && t.value && t.angle && t.when, `template ${t.id}: something is missing`);

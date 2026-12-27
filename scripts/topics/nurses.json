@@ -4,14 +4,53 @@
   "nurse": "nurs|\\brn\\b|\\bshifts?\\b|dayshift|nightshift|hourshift|hospital|scrubs|\\ber\\b|\\bicu\\b|\\bnicu\\b|healthcare ?worker|clinicals?\\b|\\bcna\\b"
  },
  "ideas": {
-  "p1": { "all": ["\\b(eat|eats|eating|ate|eaten)\\b|whatieat|dayofeat", "@nurse"] },
-  "p2": { "all": ["meal ?prep|prepp?(ing|ed)?\\b.*(meal|food|lunch)|(meal|food|lunch).*\\bprep", "@nurse"] },
-  "p3": { "all": ["@food", "snack|no.?cook|quick|minute (meal|lunch|breakfast|snack)|break (food|meal|snack)|easy (lunch|snack|meal)|lazy"] },
-  "p4": { "all": ["lunch|\\bpack|meal|food|snack|\\bbag|dinner", "husband|wife|boyfriend|girlfriend|hubby|partner|my (son|daughter|brother|mom|kid)"] },
-  "p5": { "all": ["@nurse", "first (day|week|shift|year)|new (grad|nurse)|then (vs|and now)|\\bvs\\.?\\b|when i (first )?started|used to|before (and|&) after|wish i knew|wish someone"] },
-  "p6": { "all": ["@food", "grocer|budget|cheap|\\bhaul|\\$ ?\\d|cost\\b|save money|trader joe|costco|walmart|aldi|spend"] },
-  "p7": { "all": ["meal ?prep|prepp?(ing|ed)?\\b.*(meal|food|lunch)|(meal|food|lunch).*\\bprep", "easy|lazy|simple|quick|minute|realistic|hate|no.?cook|less than"] },
-  "p8": { "all": ["(\\bpack|what'?s in|everything i'?m packing).*(lunch|bag|shift|food)|(lunch|work|nurse) bag"], "not": "husband|wife|daughter|son\\b|hubby" },
-  "p9": { "all": ["@food", "challenge|\\b\\d+[- ]?(min|minute|sec)\\w*\\b|\\brace|speed|in (less than |under )?(an|1|one) hour"] }
+  "p1": {
+   "all": [
+    "\\b(eat|eats|eating|ate|eaten)\\b|whatieat|dayofeat",
+    "@nurse"
+   ]
+  },
+  "p2": {
+   "all": [
+    "meal ?prep|prepp?(ing|ed)?\\b.*(meal|food|lunch)|(meal|food|lunch).*\\bprep",
+    "@nurse"
+   ]
+  },
+  "p3": {
+   "all": [
+    "@nurse",
+    "\\bbreaks?\\b|\\blunch ?time|\\bnaps?\\b"
+   ]
+  },
+  "p4": {
+   "all": [
+    "lunch|\\bpack|meal|food|snack|\\bbag|dinner",
+    "husband|wife|boyfriend|girlfriend|hubby|partner|my (son|daughter|brother|mom|kid)"
+   ]
+  },
+  "p5": {
+   "all": [
+    "meal ?prep|prepp?(ing|ed)?\\b.*(meal|food|lunch)|(meal|food|lunch).*\\bprep",
+    "healthy|realistic|protein|used to"
+   ]
+  },
+  "p6": {
+   "all": [
+    "breakfast|overnight oats|egg (bites?|bake|cups?|muffins?)",
+    "prep|week|batch|make.?ahead"
+   ]
+  },
+  "p7": {
+   "all": [
+    "meal ?prep|prepp?(ing|ed)?\\b.*(meal|food|lunch)|(meal|food|lunch).*\\bprep",
+    "easy|lazy|simple|quick|minute|realistic|hate|no.?cook|less than"
+   ]
+  },
+  "p8": {
+   "all": [
+    "(\\bpack|what'?s in|everything i'?m packing).*(lunch|bag|shift|food)|(lunch|work|nurse) bag"
+   ],
+   "not": "husband|wife|daughter|son\\b|hubby"
+  }
  }
 }

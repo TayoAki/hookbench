@@ -1273,5 +1273,199 @@
     "fa": 16500
    }
   }
+ },
+ {
+  "id": "m-a-break-on-a-timer",
+  "at": 1798366000000,
+  "name": "A break on a timer",
+  "kind": "Story",
+  "when": "When you have a set amount of time and can let people sit in it with you",
+  "topic": "One long lunch break on a night shift",
+  "value": "Real time passing keeps people watching to see what you do with it",
+  "angle": "Day in the life",
+  "hear": "One more [length] break. Come take it with me",
+  "read": "[Length] break, timed",
+  "see": "Walk out of [work] filming yourself",
+  "cta": "How long is yours?",
+  "fmt": "Talking head",
+  "edit": "The minutes left stay at the top and change on each cut. Phone propped on the dash. No music.",
+  "timed": true,
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Says how long she has and invites you along",
+    "fill": "[Length], and it's all mine. Come sit with me."
+   },
+   {
+    "at": 5,
+    "label": "How it used to be",
+    "does": "Compares it with a worse time",
+    "fill": "In [worse season], I did this [the hard way]."
+   },
+   {
+    "at": 12,
+    "label": "The deadline",
+    "does": "Gives the time now and the time she is due back",
+    "fill": "It's [time]. I'm due back at [time]."
+   },
+   {
+    "at": 23,
+    "label": "Tonight",
+    "does": "Explains what was odd about this shift",
+    "fill": "Tonight I [what was different], so I haven't [usual thing] yet."
+   },
+   {
+    "at": 33,
+    "label": "Confession",
+    "does": "Admits what she would rather do",
+    "fill": "Most nights I'd skip [proper thing] and [what you do instead]."
+   },
+   {
+    "at": 43,
+    "label": "The real meal",
+    "does": "Shows what she brought",
+    "fill": "I packed [meal], and I'm eating it [your way]."
+   },
+   {
+    "at": 55,
+    "label": "Craving",
+    "does": "Names what she wishes she had",
+    "fill": "You know what this needs? [Treat]."
+   },
+   {
+    "at": 72,
+    "label": "Something sweet",
+    "does": "Tries to be good",
+    "fill": "Dessert is [fruit]. I'm trying."
+   },
+   {
+    "at": 77,
+    "label": "Snack and a show",
+    "does": "Pairs a snack with a series",
+    "fill": "This one's for [show]."
+   },
+   {
+    "at": 87,
+    "label": "Time check",
+    "does": "Turns on the clock",
+    "fill": "[Minutes] left. Pausing it."
+   },
+   {
+    "at": 97,
+    "label": "The nap",
+    "does": "Shows the odd thing she sleeps with",
+    "fill": "This [item] comes to every shift."
+   },
+   {
+    "at": 107,
+    "label": "Sign off",
+    "does": "Ends on a small worry",
+    "fill": "If I sleep through it, you know why."
+   }
+  ],
+  "from": {
+   "plat": "Shorts",
+   "vid": "IfiMZtDxv0o",
+   "url": "https://www.youtube.com/shorts/IfiMZtDxv0o",
+   "who": "Ciara Melle",
+   "title": "A night shift break, timestamped",
+   "views": 630000,
+   "foll": 141000,
+   "secs": 113,
+   "norm": {
+    "on": "2025-07-03",
+    "avg": 44350,
+    "of": 20,
+    "mid": 15.2,
+    "fb": 31000,
+    "fa": 52000
+   }
+  }
+ },
+ {
+  "id": "m-the-advice-i-stopped-following",
+  "at": 1798366000000,
+  "name": "The advice I stopped following",
+  "kind": "Story",
+  "when": "When common advice didn't work for you, and you can say what did",
+  "topic": "Eating on night shift as a new grad",
+  "value": "What everyone recommends, why it failed, and what works instead",
+  "angle": "Hot take",
+  "hear": "Nobody talks. The words on screen carry it",
+  "read": "What I really [do] during [hard thing]",
+  "see": "Open your [bag] and pull things out",
+  "cta": "What works for you?",
+  "fmt": "Visual",
+  "edit": "One line of text per shot, always in the same spot. No voice. You keep your hands busy the whole time.",
+  "timed": true,
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Promises the honest version",
+    "fill": "What I really [do] on [hard thing]."
+   },
+   {
+    "at": 4,
+    "label": "The advice",
+    "does": "Repeats what people recommend",
+    "fill": "Most people will tell you to [advice]."
+   },
+   {
+    "at": 9,
+    "label": "Why it failed",
+    "does": "Says what happened when she tried",
+    "fill": "I tried it, and I was [bad result]."
+   },
+   {
+    "at": 13,
+    "label": "The worst part",
+    "does": "Names the moment it hurt most",
+    "fill": "[Moment] was the worst."
+   },
+   {
+    "at": 15,
+    "label": "The reason",
+    "does": "Explains why",
+    "fill": "You're [doing hard thing] the whole time."
+   },
+   {
+    "at": 17,
+    "label": "What I do now",
+    "does": "Gives the answer",
+    "fill": "So now I [what works]."
+   },
+   {
+    "at": 19,
+    "label": "How long it took",
+    "does": "Admits it took a while",
+    "fill": "It took some trying."
+   },
+   {
+    "at": 21,
+    "label": "Works for me",
+    "does": "Leaves room for others",
+    "fill": "This is what works for me."
+   }
+  ],
+  "from": {
+   "plat": "Shorts",
+   "vid": "yzzTwSWDd00",
+   "url": "https://www.youtube.com/shorts/yzzTwSWDd00",
+   "who": "Brooke Loza",
+   "title": "What a new grad really eats on nights",
+   "views": 16000,
+   "foll": 118,
+   "secs": 25,
+   "norm": {
+    "on": "2026-06-09",
+    "avg": 1545,
+    "of": 20,
+    "mid": 12.3,
+    "fb": 1350,
+    "fa": 2100
+   }
+  }
  }
 ]

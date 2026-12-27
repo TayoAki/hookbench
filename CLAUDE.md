@@ -11,12 +11,13 @@ Pushing to `main` puts the change live.
 
 1. Break the topic into 6 subtopics. Find 5 questions people really ask, with links.
 2. Find 25 to 40 short videos on YouTube Shorts, TikTok or Reels. For each, read the views and the creator's followers from the page. Never guess a number. Leave a video out if either number is missing. Then score it against its creator's usual (see "Scores" below).
-3. Put the 8 best that fit the topic in `vids`, at most 2 per creator, and the rest in `pool`.
-4. For every hit that has talking, read its transcript with times. Write a template with 5 to 11 timed parts.
-5. Write 4 or more hooks of each kind (hear, read, see), 4 structures, and 6 videos. Every video needs all seven parts (topic, hooks, value, angle and structure, CTA, format, editing style) and a script.
-6. Draw a draft for every video (see "Drafts" below).
-7. Add a forecast for every video (see "Forecasts" below).
-8. Add the board to `public/data/boards.json` and the templates to `public/data/templates.json`. Run `npm run check`, then commit and push.
+3. **Watch how every hit opens**, meaning every video at 2x or more. Play it, and look at the frames at 0, 1, 2, 3, 4 and 6 seconds. Write what it really does in `open`: `v` is what they say, in your own words. `w` is the words on screen, quoted. `s` is the first shot. A title or a transcript isn't enough. If nobody talks, say so.
+4. Put the biggest hits in `vids`, one for each idea, at most 2 per creator. The rest go in `pool`.
+5. For every hit, write a template with 5 to 12 timed parts. Use its transcript, or the text on screen if nobody talks.
+6. Write one idea for each of the biggest hits. **Nothing is made up.** Its three hooks, its structure and its first shot all come from that one video, moved to the person's own life. Every idea needs all seven parts (topic, hooks, value, angle and structure, CTA, format, editing style) and a script that follows the video's parts in order.
+7. Draw a draft for every video (see "Drafts" below).
+8. Add a forecast for every video (see "Forecasts" below).
+9. Add the board to `public/data/boards.json` and the templates to `public/data/templates.json`. Run `npm run check`, then commit and push.
 
 ## Rules for the data
 
@@ -24,7 +25,8 @@ Pushing to `main` puts the change live.
 - Raise `rev` by 1 each time you change a board that's already live. The page then merges in the changes the person made in their browser.
 - Keep ids stable. Changing an id loses the person's ticks and edits for it.
 - Set `quiet: true` on a video where nobody talks.
-- Titles, parts and templates are in your own words. Never put a transcript, or more than four of a video's words in a row, in this repo.
+- Every hook and structure has a `from` that points at a hit on the board, and the page shows what that video really does beside it. `npm run check` stops the deploy if one is missing. If the person asks for an idea that no hit supports, find a hit first, or tell them there isn't one.
+- Hooks are rewritten for the person, not copied. Titles, parts and templates are in your own words. Never put a transcript in this repo. The one quote allowed for each video is the short line of text on screen in its opening.
 - Never invent the person's results. Write `[your ...]` where they need to add their own number or story.
 - The repo is public. No keys, no private information.
 
@@ -53,14 +55,18 @@ To make one for a new board:
 4. **Run it.** `node scripts/forecast.js creators.json scripts/topics/<board>.json scripts/topics/hooks.json skip.json > model.json`. If the videos are in a browser tab, paste the function there instead.
 5. **Read `test` first.** Each creator is forecast by models that never saw them. Compare `miss` with `missIfAverage`: if it isn't lower, the model does no better than guessing the average, so say so on the page. `picks` is how often a hit gets better odds than a miss, and 0.5 is a coin flip.
 6. **List a hook style in `pick` only if** its `luck` is under 0.02. With 18 styles, about one looks good by chance at 0.05.
-7. For `bench`, use TikTok, the only place where saves and shares are public. Store the middle, top quarter and top tenth, per 1,000 views. Skip rate and retention are private to each creator, so they can only come from the person's own videos.
-8. Store the models and counts only. No titles, names, links or transcripts.
+7. Each idea gets `hit`, `rest` and `luck`: how videos like it did against the same creators' other videos on the topic. Several ideas can be the same `kind`. The page calls an idea promising, or weak, only when `luck` is under 0.1. Say how many ideas were compared, because the best of nine can look good by chance.
+8. For `bench`, use TikTok, the only place where saves and shares are public. Store the middle, top quarter and top tenth, per 1,000 views. Skip rate and retention are private to each creator, so they can only come from the person's own videos.
+9. Store the models and counts only. No titles, names, links or transcripts.
 
 A change to the method stays only if it lowers `miss` on creators it hasn't seen. What's been tried so far:
 
-- Kept: account size, how spiky the last 20 views are, recent form, and the creator's own record with videos like this one.
+- Kept: account size, how spiky the last 20 views are, recent form, and the creator's own record on the topic as a whole. Changing which videos count as on topic moved `picks` from 0.62 to 0.55, so don't lean on small differences.
+- Dropped: a separate record for each idea and hook. It was no more accurate, and within one creator it was a coin flip (0.50), so it can't rank a person's own ideas.
+- Topic and hook words alone are a coin flip on unseen creators (0.51). So don't rank ideas by the forecast. Use `hit` against `rest`.
 - Dropped: matching past videos by idea and copying their results (the first two versions). It looked fine on the creators it came from, and on new ones it was close to a coin flip.
 - Dropped: guessing saves from the caption. It predicts saves a little, but those guesses don't predict views.
+- Looked at only the top fifth of forecasts: those hit 16 to 22 times in 100, against 10 to 13 for the rest. The gap wasn't reliable with the current idea kinds, and inside that group the order was no better.
 - After posting, a real save rate does help. In 452 TikToks, videos under 0.7x their creator's usual save rate hit 13 times in 100, and the rest 22.
 
 The person's own results are in their browser (`hookbench:me`, `hookbench:log`), and the page feeds them into the models. They aren't in this repo. If they share them in chat, use them, but don't commit them.
