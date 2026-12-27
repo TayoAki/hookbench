@@ -3898,6 +3898,18 @@
      "crowd": 1,
      "text": 0
     }
+   },
+   {
+    "id": "s3f",
+    "t": "s",
+    "x": "A child stops in front of a full room, drops what she is holding and points at one person",
+    "from": "e5",
+    "pic": "fg1a",
+    "look": {
+     "two": 1,
+     "crowd": 1,
+     "text": 0
+    }
    }
   ],
   "strs": [
@@ -4019,9 +4031,164 @@
     ],
     "tpl": "m-sign-it-mom",
     "from": "e1"
+   },
+   {
+    "id": "t3f",
+    "name": "One sentence, and every answer makes it worse",
+    "beats": [
+     "A child says it",
+     "It gets worse",
+     "The bully steps in",
+     "She stands up",
+     "The wrong accusation",
+     "The object explains it",
+     "A bigger question"
+    ],
+    "from": "e3"
    }
   ],
   "plan": [
+   {
+    "id": "fg1",
+    "title": "My 6-Year-Old Stopped a Wedding and Told Everyone the Truth",
+    "topic": "A flower girl exposes a secret at the altar",
+    "type": "story",
+    "angle": "Short drama",
+    "v": "v35",
+    "w": "w35",
+    "s": "s3f",
+    "str": "t3f",
+    "value": "You think you know what the child saw, and then the bride says one line that changes it",
+    "cta": "Cut on a question nobody has answered",
+    "fmt": "Cinematic live action",
+    "edit": "Hold the first frame clean for one second, then caption every line. A new face on every cut. The red boat is in the first shot and in the sixth.",
+    "keep": false,
+    "script": "HOOK\n[Wren stops halfway down the aisle. Her basket hits the floor, and a small red wooden boat rolls out of the petals. She points at the bride, and every guest turns]\nWREN: I've seen her in our house before with Daddy.\n\nIT GETS WORSE\n[Nora stands up in the front row. Theo, the best man, stops with the ring box open]\nNORA: When was this, Wren?\nWREN: When you were at work.\n\nTHE BULLY\n[Vivienne stands and snaps her fingers at an usher]\nVIVIENNE: Take that child outside.\n\nSHE STANDS UP\n[Nora steps into the aisle, in front of Wren]\nNORA: Nobody touches her. Theo?\n\nTHE ACCUSATION\n[Theo shuts the ring box. Gideon lets go of the bride's hand]\nGIDEON: You and my best man?\n\nTHE OBJECT\n[Sloane kneels in the petals and picks up the red boat. The same boat hangs from Theo's keys]\nSLOANE: I never touched him.\nGIDEON: Then why were you there?\n\nCUT\n[Sloane stands up and looks at Theo. Cut on his face]\nSLOANE: Ask him his real name.",
+    "draft": {
+     "secs": 27,
+     "shots": [
+      {
+       "at": 0,
+       "pic": "fg1a",
+       "film": "Wren stops halfway down the aisle",
+       "say": "WREN: I've seen her in our house before with Daddy."
+      },
+      {
+       "at": 5,
+       "pic": "fg1b",
+       "film": "Nora stands up in the front row",
+       "say": "NORA: When was this, Wren? WREN: When you were at work."
+      },
+      {
+       "at": 10,
+       "pic": "fg1c",
+       "film": "Vivienne stands and snaps her fingers at an usher",
+       "say": "VIVIENNE: Take that child outside."
+      },
+      {
+       "at": 13,
+       "pic": "fg1d",
+       "film": "Nora steps into the aisle, in front of Wren",
+       "say": "NORA: Nobody touches her. Theo?"
+      },
+      {
+       "at": 16,
+       "pic": "fg1e",
+       "film": "Theo shuts the ring box",
+       "say": "GIDEON: You and my best man?"
+      },
+      {
+       "at": 19,
+       "pic": "fg1f",
+       "film": "Sloane kneels in the petals and picks up the red boat",
+       "say": "SLOANE: I never touched him. GIDEON: Then why were you there?"
+      },
+      {
+       "at": 24,
+       "pic": "fg1g",
+       "film": "Sloane stands up and looks at Theo",
+       "say": "SLOANE: Ask him his real name."
+      }
+     ]
+    },
+    "mix": {
+     "topic": "e5",
+     "value": "e3",
+     "cta": "e4",
+     "fmt": "e2",
+     "edit": "e2"
+    },
+    "test": {
+     "lines": [
+      "v35",
+      "v37",
+      "v33"
+     ],
+     "shots": [
+      "s3f",
+      "s32",
+      "s34"
+     ],
+     "notes": {
+      "v35": "Wren says it. This is the main version.",
+      "v37": "Gideon says it to the bride at the altar. Then Wren says hers.",
+      "v33": "Vivienne says it to Nora when the basket falls. Then Wren says hers."
+     }
+    },
+    "fits": {
+     "lines": [
+      "v35",
+      "v37",
+      "v33"
+     ],
+     "words": {
+      "v35": [
+       "w35"
+      ],
+      "v37": [
+       "w37"
+      ],
+      "v33": [
+       "w33"
+      ]
+     },
+     "shots": [
+      "s3f",
+      "s32",
+      "s34"
+     ]
+    },
+    "eps": [
+     {
+      "t": "The Flower Girl",
+      "up": "My 6-Year-Old Stopped a Wedding and Told Everyone the Truth",
+      "sum": "A flower girl points at the bride. Everyone thinks it's an affair, until the bride tells them to ask the best man his real name.",
+      "gen": "THE FLOWER GIRL\nEPISODE 1\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Wren drops her basket in the middle of the aisle and points at the bride, in front of every guest.\n\nCHARACTERS\nNORA, 34. The groom's sister. Dark hair in a low bun, green dress, thin silver bracelet.\nTHEO, 37. Her husband, and the best man. Short brown beard, grey suit, a red wooden boat on his keyring.\nWREN, 6. Their daughter. Brown hair, flower crown, white dress, a basket of petals.\nSLOANE, 31. The bride. Long red hair, white lace dress.\nGIDEON, 36. The groom, and Nora's brother. Short dark hair, navy suit.\nVIVIENNE HALE, 63. Mother of Nora and Gideon. Silver hair, burgundy dress, pearls.\nMR. PRICE, 55. Her lawyer. Thin, round glasses, black suit, leather folder.\n\nSCENE 1. A WEDDING HALL ON A LAKE. DAY.\n\nWren stops halfway down the aisle. Her basket hits the floor, and a small red wooden boat rolls out of the petals. She points at the bride, and every guest turns.\n\nWREN: I've seen her in our house before with Daddy.\n\nNora stands up in the front row. Theo, the best man, stops with the ring box open.\n\nNORA: When was this, Wren?\nWREN: When you were at work.\n\nVivienne stands and snaps her fingers at an usher.\n\nVIVIENNE: Take that child outside.\n\nNora steps into the aisle, in front of Wren.\n\nNORA: Nobody touches her. Theo?\n\nTheo shuts the ring box. Gideon lets go of the bride's hand.\n\nGIDEON: You and my best man?\n\nSloane kneels in the petals and picks up the red boat. The same boat hangs from Theo's keys.\n\nSLOANE: I never touched him.\nGIDEON: Then why were you there?\n\nSloane stands up and looks at Theo. Cut on his face.\n\nSLOANE: Ask him his real name."
+     },
+     {
+      "t": "His Real Name",
+      "up": "My Husband Had a Secret Name and My Mother Already Knew It",
+      "sum": "Theo and the bride are brother and sister. Vivienne knows exactly who they are, and she sells the hall at six.",
+      "gen": "THE FLOWER GIRL\nEPISODE 2\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Theo drops his keys, and the red boat on them lands beside the one in Sloane's hand.\n\nCHARACTERS\nNORA, 34. The groom's sister. Dark hair in a low bun, green dress, thin silver bracelet.\nTHEO, 37. Her husband, and the best man. Short brown beard, grey suit, a red wooden boat on his keyring.\nWREN, 6. Their daughter. Brown hair, flower crown, white dress, a basket of petals.\nSLOANE, 31. The bride. Long red hair, white lace dress.\nGIDEON, 36. The groom, and Nora's brother. Short dark hair, navy suit.\nVIVIENNE HALE, 63. Mother of Nora and Gideon. Silver hair, burgundy dress, pearls.\nMR. PRICE, 55. Her lawyer. Thin, round glasses, black suit, leather folder.\n\nSCENE 1. THE WEDDING HALL. DAY.\n\nTheo drops his keys on the aisle. The red wooden boat on them lands next to the one in Sloane's hand. They are the same. The guests stand up to see.\n\nNORA: Why do you both have that?\n\nTheo picks up the keys. He can't look at her.\n\nTHEO: Our father carved them.\n\nGideon steps back from the bride.\n\nGIDEON: She's your sister?\n\nTheo puts the ring box down on a chair.\n\nTHEO: My name is Daniel Marsh.\n\nVivienne's glass hits the floor. She walks up the aisle, and the guests make room.\n\nVIVIENNE: Marsh? Get them off my land.\n\nSloane holds up the red boat.\n\nSLOANE: It was his land first.\n\nMr. Price opens his leather folder on the signing table and lays a pen across it.\n\nVIVIENNE: It's sold at six o'clock.\n\nNora steps between her mother and Theo, holding Wren's hand.\n\nNORA: Mom, what did you do?\nVIVIENNE: Choose, Nora. Him or your family."
+     },
+     {
+      "t": "Under the Hall",
+      "up": "My Husband's Sister Told Me the Truth About Our Wedding Day",
+      "sum": "Nora asks Theo if he married her for the land. She takes off her ring, and Wren finds what it rolled into.",
+      "gen": "THE FLOWER GIRL\nEPISODE 3\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Nora pulls the dust sheet off a half-built red boat while the guests look down through the open hatch.\n\nCHARACTERS\nNORA, 34. The groom's sister. Dark hair in a low bun, green dress, thin silver bracelet.\nTHEO, 37. Her husband, and the best man. Short brown beard, grey suit, a red wooden boat on his keyring.\nWREN, 6. Their daughter. Brown hair, flower crown, white dress, a basket of petals.\nSLOANE, 31. The bride. Long red hair, white lace dress.\nGIDEON, 36. The groom, and Nora's brother. Short dark hair, navy suit.\nVIVIENNE HALE, 63. Mother of Nora and Gideon. Silver hair, burgundy dress, pearls.\nMR. PRICE, 55. Her lawyer. Thin, round glasses, black suit, leather folder.\n\nSCENE 1. THE BOAT SHED UNDER THE HALL. DUSK.\n\nNora pulls the dust sheet off a half-built red boat. Theo and Sloane stop behind her. Guests look down through the open hatch.\n\nNORA: Did you marry me for this?\n\nTheo looks at the boat, not at her.\n\nTHEO: I came here for this.\n\nNora waits for him to look up.\n\nNORA: That isn't a no.\n\nSloane steps between them.\n\nSLOANE: He stopped, Nora. After Wren.\n\nNora takes off her wedding ring.\n\nNORA: After Wren? That's three years, Theo.\n\nVivienne leans over the hatch above them, with Mr. Price beside her.\n\nVIVIENNE: You were never married, sweetheart.\nMR. PRICE: Not under a false name.\n\nNora sets the ring on the boat's bench. It rolls and drops through a crack in the wood. Wren crawls in after it.\n\nWREN: Mommy, there's a box in here."
+     },
+     {
+      "t": "Six O'Clock",
+      "up": "My Daughter Found What My Mother Hid for 20 Years",
+      "sum": "A minute before the sale, Wren puts a dusty box on the contract. Then she recognizes somebody else.",
+      "gen": "THE FLOWER GIRL\nEPISODE 4\nVertical 9:16. About 35 seconds. One place. Cinematic. United States.\nNo establishing shot. The episode opens on: Wren climbs on a chair and drops a dusty box on top of the contract.\n\nCHARACTERS\nNORA, 34. The groom's sister. Dark hair in a low bun, green dress, thin silver bracelet.\nTHEO, 37. Her husband, and the best man. Short brown beard, grey suit, a red wooden boat on his keyring.\nWREN, 6. Their daughter. Brown hair, flower crown, white dress, a basket of petals.\nSLOANE, 31. The bride. Long red hair, white lace dress.\nGIDEON, 36. The groom, and Nora's brother. Short dark hair, navy suit.\nVIVIENNE HALE, 63. Mother of Nora and Gideon. Silver hair, burgundy dress, pearls.\nMR. PRICE, 55. Her lawyer. Thin, round glasses, black suit, leather folder.\n\nSCENE 1. THE WEDDING HALL. NIGHT.\n\nWren climbs on a chair and drops a dusty box on top of the contract. Vivienne's pen stops above it. The clock on the wall is a minute from six, and the whole hall is watching.\n\nVIVIENNE: Get her off that table.\n\nNora takes a third red boat out of the box and snaps it open. A rolled paper falls out.\n\nNORA: He hid it from you, Mom.\n\nMr. Price unrolls the paper. He takes off his glasses.\n\nMR. PRICE: This was never sold to you.\n\nVivienne puts her hand flat on the contract.\n\nVIVIENNE: He left it to rot.\nTHEO: You locked him out twenty years ago.\n\nThe clock strikes six. The buyers pick up their coats and walk out. Gideon takes Sloane's hand again.\n\nGIDEON: Then it's theirs.\n\nNora slides the contract back across the table to her mother.\n\nNORA: You asked me to choose.\n\nVivienne walks to the door with Mr. Price. Wren stops, and points at him.\n\nWREN: I've seen him in our house before.\n\nEvery head turns. Vivienne stops with her hand on the door. Cut on her face.\n\nNORA: With who?\nWREN: With Grandma."
+     }
+    ],
+    "season": {
+     "title": "The Flower Girl",
+     "who": "Nora has until six o'clock to find out who her husband really is, before her mother signs the hall away. Her daughter keeps telling the truth in front of everyone."
+    }
+   },
    {
     "id": "dr1",
     "title": "My Son Tried to Sell My Laundromat. I Sold It First.",
@@ -5073,6 +5240,6 @@
    }
   ],
   "note": "Every story here is original. Only the opening lines are quoted, word for word, from the videos on the board.",
-  "rev": 1
+  "rev": 2
  }
 ]

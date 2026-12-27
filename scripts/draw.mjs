@@ -26,6 +26,7 @@ const vance = who("#3a474d", "#2a353a", "short", { ...pale, hairC: W.grey }), ir
 const june = who(C.teal, C.tealD, "tail"), vivian = who("#7fb2d0", "#6597b5", "bun", { ...pale, hairC: W.red }), mark = who("#7d7391", "#675d7b", "short"), poppy = who("#f29db0", "#dd8299", "bun", { neck: "round" });
 const elena = who("#f3e3b8", "#dcc88f", "bun", pale), tessa = who(C.p, C.pD, "tail", { ...pale, hairC: "#5a3a24" }), nana = who("#d59f35", "#b98526", "bun", { ...pale, hairC: W.grey, neck: "round" });
 const carl = who("#4a565b", "#38444a", "short", pale), dana = who(C.o, C.oD, "tail"), helene = who("#3a5a45", "#2b4635", "bun", { ...pale, hairC: W.blond }), owen = who("#b08a57", "#957244", "short", pale), jonas = who(C.y, "#e0ab25", "short", dark);
+const nora = who("#2f6f5a", "#235646", "bun", pale), theo = who("#97a3aa", "#7e8b92", "short", { ...pale, hairC: "#5a3a24" }), wren = who("#fffaf0", "#e4dccb", "bun", { ...pale, hairC: "#6b4529", neck: "round" }), sloane = who("#fffdf8", "#e6dfd0", "tail", { ...pale, hairC: "#b5482a" }), gideon = who("#26395c", "#1b2a47", "short", pale), vivienne = who("#7a2740", "#5f1c31", "bun", { ...pale, hairC: "#c9c5c0" });
 const one = (bg, a, x = "") => bg + person(a) + x, duo = (bg, a, b, x = "") => bg + at(-34, 74, 0.76, person(a)) + at(78, 66, 0.78, person(b)) + x;
 const crowd = (y = 128, c = "#8fa9a8", d = "#7d9897") => [8, 38, 66, 96, 126, 156, 182].map((x, i) => dot(x, y + (i % 2) * 7, 11, i % 2 ? c : d) + path(`M${x - 17} ${y + 52}q0-38 17-38t17 38z`, i % 2 ? c : d)).join("");
 const washers = (y) => [0, 1, 2, 3].map((i) => rect(3 + i * 45, y, 40, 56, "#f4f8f8", 4) + rect(3 + i * 45, y, 40, 10, "#c4d3d6", 4) + dot(23 + i * 45, y + 33, 15, "#9fb7bd") + dot(23 + i * 45, y + 33, 11, ["#5a7f8a", "#8d73d8", "#e0a63a", "#c4452f"][i])).join("");
@@ -50,6 +51,13 @@ const book = (x, y, s = 1, r = 0) => at(x, y, s, rect(-28, -20, 56, 40, "#8a5a3a
 const toolbox = (x, y, s = 1) => at(x, y, s, line("M-14-14v-10h28v10", C.ink, 5) + rect(-32, -14, 64, 36, C.r, 4) + rect(-32, -14, 64, 9, "#8f2f1f", 4) + rect(-6, -8, 12, 8, C.y, 2) + [-22, 0, 20].map((a) => path(`M${a} 26q-5 9 0 12q5-3 0-12z`, "#5a9fc4")).join(""));
 const spoon = (x, y, s = 1, r = 0) => at(x, y, s, oval(0, 0, 9, 13, "#eef3f4") + oval(0, 0, 6, 9, "#cfd8db") + rect(-2.5, 12, 5, 44, "#eef3f4", 2), r);
 const child = (face, x, y, s = 0.52) => at(x, y, s, dot(62, 100, 14, C.hair) + dot(118, 100, 14, C.hair) + person(poppy(face)));
+const chapel = () => fill("#efe3cf") + path("M54 210V84Q54 40 90 40T126 84V210z", "#bfe0e6") + path("M54 150h72v60H54z", "#8fc0cc") + line("M54 210V84Q54 40 90 40T126 84V210M90 40V210M54 120H126", "#fffaf0", 5) + [[22, 60], [158, 60]].map(([x, y]) => flower(x, y, 1.5) + flower(x - 10, y + 20, 1.2, "#fff") + flower(x + 10, y + 22, 1.2, "#c9b4e6")).join("") + rect(0, 236, 180, 84, "#c9a878");
+const seats = crowd.bind(null, 156, "#b79a7a", "#a88b6c");
+const boat = (x, y, s = 1, r = 0) => at(x, y, s, path("M-26 0H26L16 15H-16z", C.r) + path("M-26 0H26l-2 4H-24z", "#8f2f1f") + line("M0 0V-30", C.woodD, 3) + path("M3-29L22-6H3z", "#fffaf0"), r);
+const crown = (s = 1) => at(90, 94, s, [-26, -13, 0, 13, 26].map((x, i) => flower(x, Math.abs(x) * 0.28, 0.75, ["#f7b9c4", "#fff", C.y][i % 3])).join(""));
+const basket = (x, y, s = 1, r = 0) => at(x, y, s, line("M-22 0Q0-40 22 0", C.woodD, 4) + path("M-26 0H26L18 30H-18z", "#d9a86c") + line("M-24 10H24M-21 20H21", C.woodD, 2), r);
+const petals = [[30, 262], [52, 286], [84, 272], [112, 292], [140, 268], [160, 292], [70, 304], [126, 308]].map(([x, y], i) => oval(x, y, 6, 4, ["#f7b9c4", "#fff", "#f29db0"][i % 3], `rotate(${i * 40} ${x} ${y})`)).join("");
+const girl = (face, x, y, s) => at(x, y, s, person(wren(face)) + crown());
 const pen = (x, y, r = 30) => at(x, y, 1, rect(-3, -26, 6, 44, C.ink, 2) + path("M-3 18h6l-3 9z", C.y), r);
 
 const shots = {
@@ -240,6 +248,13 @@ const shots = {
   "dr8c": one(yard() + truck(52, 118, 1), helene("angry")),
   "dr8d": one(yard(), jonas("shock")),
   "dr8e": duo(yard(), helene("oh"), jonas("shock"), line("M56 246L104 240", C.skin2, 15)),
+  "fg1a": chapel() + seats() + at(96, 62, 0.56, person(sloane("oh"))) + at(-30, 88, 0.54, person(gideon("flat"))) + rect(0, 252, 180, 68, "#c9a878") + petals + basket(134, 286, 0.9, 62) + boat(150, 258, 0.72, -8) + girl("oh", 18, 122, 0.62) + line("M102 262L124 196", C.skin2, 11) + dot(124, 194, 7, C.skin2),
+  "fg1b": chapel() + seats() + at(-34, 74, 0.76, person(nora("oh"))) + girl("flat", 84, 128, 0.6),
+  "fg1c": one(chapel() + seats(), vivienne("angry"), arm(152, 300, 150, 188, { cut: 0.55, sleeve: "#5f1c31", skin: C.skin2 }) + [66, 74, 82, 90, 98, 106, 114].map((x, i) => dot(x, 190 + (3 - Math.abs(3 - i)) * 4, 4.5, "#fffaf0")).join("")),
+  "fg1d": chapel() + seats() + girl("flat", 92, 124, 0.58) + at(-26, 40, 0.92, person(nora("angry"))),
+  "fg1e": duo(chapel(), gideon("angry"), sloane("oh")),
+  "fg1f": one(chapel() + seats(), sloane("flat"), arm(24, 318, 66, 258, { cut: 0.45, sleeve: "#e6dfd0", skin: C.skin2 }) + arm(156, 318, 114, 258, { cut: 0.45, sleeve: "#e6dfd0", skin: C.skin2 }) + boat(90, 244, 1.5)),
+  "fg1g": one(chapel() + seats(), theo("shock"), arm(152, 316, 134, 246, { cut: 0.5, sleeve: "#7e8b92", skin: C.skin2 }) + dot(134, 226, 9, C.y) + dot(134, 226, 5, "#c08a26") + boat(134, 256, 0.95)),
   "dr8f": yard() + path("M0 320L70 206h40L180 320z", "#b79663") + truck(20, 116, 1.25) + line("M168 150v-60h-20", C.o, 7) + line("M148 90v50", C.ink, 4),
 };
 function many2(list, f) { return list.map((a) => f(...a)).join(""); }

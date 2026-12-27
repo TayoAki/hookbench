@@ -123,6 +123,7 @@ A drama board has `kind: 'drama'`. It works like the others, with these differen
 - **No clear difference:** story type, length (150 pairs, 52 seconds against 56), a close-up face, a wedding, a visible fight, a child, a uniform. The one-minute rule from the nurses board didn't show up here. Pilots still stay near 30 seconds, since that's cheaper to make.
 - **Titles with a family member** looked strong at first (16 against 11). Without the videos found by searching, it was 14 against 12 (luck 0.127), so don't claim it.
 - Each idea has `eps`: full episode scripts in the format the video generator takes, with the characters repeated word for word. The idea with the best odds goes first and gets a whole season (`season`).
+- **The strongest drama is a `mix`**: the opening line, setting, reveal, object and ending each come from the winner that did it best, and `mix` names them. Score 10 or more titles with the forecast first. First person with a family member scores best, and episode numbers score worst, so each episode has its own title in `up`. These are gaps of a few points.
 - For a new account, `start` is the views to assume, and `fresh` is what new accounts did. They were found by searching, so say that it flatters them.
 - Label AI videos as altered or synthetic when posting.
 

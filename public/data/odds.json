@@ -1237,7 +1237,10 @@
     "creators": 91,
     "hit": 13,
     "rest": 12,
-    "luck": 0.352
+    "luck": 0.352,
+    "kinds": [
+     "k1"
+    ]
    },
    "dr2": {
     "like": "bosses and the rich",
@@ -1246,7 +1249,8 @@
     "creators": 106,
     "hit": 12,
     "rest": 12,
-    "luck": 0.551
+    "luck": 0.551,
+    "kinds": []
    },
    "dr5": {
     "like": "parents and children",
@@ -1255,7 +1259,10 @@
     "creators": 99,
     "hit": 14,
     "rest": 12,
-    "luck": 0.127
+    "luck": 0.127,
+    "kinds": [
+     "k3"
+    ]
    },
    "dr3": {
     "like": "working people",
@@ -1264,7 +1271,10 @@
     "creators": 69,
     "hit": 10,
     "rest": 12,
-    "luck": 0.308
+    "luck": 0.308,
+    "kinds": [
+     "k3"
+    ]
    },
    "dr4": {
     "like": "bosses and the rich",
@@ -1273,7 +1283,10 @@
     "creators": 106,
     "hit": 12,
     "rest": 12,
-    "luck": 0.551
+    "luck": 0.551,
+    "kinds": [
+     "k2"
+    ]
    },
    "dr8": {
     "like": "bosses and the rich",
@@ -1282,7 +1295,10 @@
     "creators": 106,
     "hit": 12,
     "rest": 12,
-    "luck": 0.551
+    "luck": 0.551,
+    "kinds": [
+     "k2"
+    ]
    },
    "dr7": {
     "like": "marriage and betrayal",
@@ -1291,7 +1307,8 @@
     "creators": 72,
     "hit": 14,
     "rest": 14,
-    "luck": 0.987
+    "luck": 0.987,
+    "kinds": []
    },
    "dr1": {
     "like": "parents and children",
@@ -1300,7 +1317,23 @@
     "creators": 99,
     "hit": 14,
     "rest": 12,
-    "luck": 0.127
+    "luck": 0.127,
+    "kinds": [
+     "k3"
+    ]
+   },
+   "fg1": {
+    "like": "weddings",
+    "kind": "k1",
+    "n": 937,
+    "creators": 91,
+    "hit": 13,
+    "rest": 12,
+    "luck": 0.352,
+    "kinds": [
+     "k1",
+     "k3"
+    ]
    }
   },
   "picks": 64,
