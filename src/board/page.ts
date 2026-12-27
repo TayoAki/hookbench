@@ -1,6 +1,6 @@
 /** The board's page. Its behaviour is in public/board.js and its looks are in public/board.css. */
-export const page = (v: string) => `<!DOCTYPE html>
-<html lang="en">
+export const page = (v: string, mine: boolean) => `<!DOCTYPE html>
+<html lang="en" data-mode="${mine ? "mine" : "shared"}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">

@@ -1,0 +1,1163 @@
+[
+ {
+  "id": "m-two-dishes-at-once",
+  "at": 1798357500000,
+  "name": "Two dishes at once",
+  "kind": "Educational",
+  "when": "When you make two things whose waiting times overlap",
+  "topic": "A week of protein breakfasts for two nurses",
+  "value": "Cook two breakfasts together, using one's oven time to prep the other",
+  "angle": "Tutorial",
+  "hear": "A week of [meal] for [who], from [who you are]",
+  "read": "[Who] work week prep",
+  "see": "Tip [the first ingredient] straight into the pan",
+  "cta": "Tell me what to make next week",
+  "fmt": "Angle change",
+  "edit": "A new overhead shot on every step. Dish names on screen, so nobody loses track of which one is cooking. Keep the sizzle and chop sounds.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Says who it is for and why they care",
+    "fill": "[Meal] for the whole week, for [who]. We both [job], so it has to be [quality]."
+   },
+   {
+    "at": 5,
+    "label": "Dish one",
+    "does": "Starts with a twist viewers asked for",
+    "fill": "First, [dish 1]. My comments kept asking for [twist], so here it is."
+   },
+   {
+    "at": 14,
+    "label": "Dish two",
+    "does": "Uses the wait to start the next dish",
+    "fill": "While that gets [crisp or tender], I start [dish 2]: [main ingredients]."
+   },
+   {
+    "at": 21,
+    "label": "Helper",
+    "does": "Brings in a second person",
+    "fill": "[Helper] is on [small job] while I [next step]."
+   },
+   {
+    "at": 29,
+    "label": "Time and swap",
+    "does": "Gives the exact time and an easy change",
+    "fill": "Give it [time] on [setting]. Want it [change]? Add [swap]."
+   },
+   {
+    "at": 39,
+    "label": "Strong opinion",
+    "does": "States a tip with real conviction",
+    "fill": "[Small trick] is the step most people skip, and it changes everything."
+   },
+   {
+    "at": 47,
+    "label": "Bring it together",
+    "does": "Joins the parts",
+    "fill": "Give both a stir halfway. Then in goes [ingredient] and [ingredient]."
+   },
+   {
+    "at": 55,
+    "label": "Finish",
+    "does": "Ends on the topping and the time",
+    "fill": "[Topping] goes on last, then [time] in the oven."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "YA2OZxDzqhU",
+   "url": "https://www.youtube.com/shorts/YA2OZxDzqhU",
+   "who": "Bri Bri The Nurse",
+   "title": "A nurse couple preps breakfast for the week",
+   "views": 2600000,
+   "foll": 10800,
+   "secs": 62
+  }
+ },
+ {
+  "id": "m-one-meal-for-each-break",
+  "at": 1798357499000,
+  "name": "One meal for each break",
+  "kind": "Educational",
+  "when": "When you can show a full set, one item at a time",
+  "topic": "Three meals for three night shifts",
+  "value": "Prep one hot breakfast, one snack box and one hearty bowl",
+  "angle": "Tutorial",
+  "hear": "Prep with me as a [job]: all the food for my next [number] shifts",
+  "read": "[Shift] prep",
+  "see": "Throw your arms up behind the finished stack",
+  "cta": "Tell me which one you would eat first",
+  "fmt": "Voiceover",
+  "edit": "One chapter per meal, with its name on screen. Fast cuts for cooking, one slow shot of each finished plate. Soft music under your voice.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Promises the full set",
+    "fill": "Prep with me as a [job]. This is every meal for my next [number] shifts."
+   },
+   {
+    "at": 4,
+    "label": "Meal one",
+    "does": "Names the dish and its parts",
+    "fill": "First, [meal 1], with [ingredient], [ingredient] and [ingredient]."
+   },
+   {
+    "at": 14,
+    "label": "How much",
+    "does": "Gives amounts people can copy",
+    "fill": "I use [amount] to make [number]. Season with [basics], then cook it [how]."
+   },
+   {
+    "at": 39,
+    "label": "Store and reheat",
+    "does": "Answers the question everyone has",
+    "fill": "Wrap them in [wrap]. They keep for [days] and reheat in [time]."
+   },
+   {
+    "at": 48,
+    "label": "Meal two",
+    "does": "Changes pace with something easy",
+    "fill": "[Meal 2] needed no cooking at all: a box of [favorite snacks]."
+   },
+   {
+    "at": 57,
+    "label": "Permission",
+    "does": "Takes the pressure off",
+    "fill": "It isn't all [healthy], and that's fine. You have to want to eat it."
+   },
+   {
+    "at": 65,
+    "label": "Meal three",
+    "does": "Saves the star for last",
+    "fill": "Then the one I look forward to at [hard hour]: [dish]."
+   },
+   {
+    "at": 92,
+    "label": "Secret ingredient",
+    "does": "Explains what makes it work",
+    "fill": "[Ingredient] is what makes it taste right. Add a little, taste, then add more."
+   },
+   {
+    "at": 105,
+    "label": "Finish",
+    "does": "Admits a swap and ends on the topping",
+    "fill": "I was out of [usual thing], so I used [what I had]. It worked. [Topping] on top, always."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "uwWIQ3htNbA",
+   "url": "https://www.youtube.com/shorts/uwWIQ3htNbA",
+   "who": "Ivana Tajik",
+   "title": "Night shift nurse cooks for three shifts",
+   "views": 142000,
+   "foll": 645,
+   "secs": 120
+  }
+ },
+ {
+  "id": "m-food-diary-with-real-life-in-it",
+  "at": 1798357498000,
+  "name": "Food diary with real life in it",
+  "kind": "Storytelling",
+  "when": "When your day is as interesting as your topic",
+  "topic": "A full ER shift told through food",
+  "value": "Let the meals carry the story of a hard day",
+  "angle": "Challenge",
+  "hear": "All the food that got me through [length] of [job]",
+  "read": "Everything I ate, [length]",
+  "see": "Grin at the camera in uniform, holding your first drink",
+  "cta": "Follow to see if I survive the next one",
+  "fmt": "Multitasking",
+  "edit": "Real, handheld and quick. Cut on each food, then hold a beat longer on the hard moment. Plain white captions, no music until the end.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Lists the food, with a joke about surviving",
+    "fill": "All the food that kept me upright for [length] as a [job]."
+   },
+   {
+    "at": 6,
+    "label": "Odd habit",
+    "does": "Shares something small and true",
+    "fill": "Mornings, I only want [odd choice]. I can't explain it."
+   },
+   {
+    "at": 11,
+    "label": "Why I go",
+    "does": "Shows who it is all for",
+    "fill": "That's [pet or person]. They're the reason I get up."
+   },
+   {
+    "at": 19,
+    "label": "Small failure",
+    "does": "Lets something go wrong",
+    "fill": "I left my [thing] at home, so I'm buying [backup]."
+   },
+   {
+    "at": 28,
+    "label": "Hard moment",
+    "does": "Tells the worst part of the day",
+    "fill": "Then [someone] [did something rough], because [why it was hard]."
+   },
+   {
+    "at": 40,
+    "label": "Comfort food",
+    "does": "Answers it with snacks",
+    "fill": "So: [snack], [snack] and [snack]. This is what holds me together."
+   },
+   {
+    "at": 46,
+    "label": "Kind moment",
+    "does": "Turns the mood",
+    "fill": "Then [coworkers] showed up with [treat]. I love them."
+   },
+   {
+    "at": 60,
+    "label": "Sign off",
+    "does": "Keeps the ending honest",
+    "fill": "After all that, I'm not cooking. [Easy dinner], and I made it."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "njiJKDqmFMM",
+   "url": "https://www.youtube.com/shorts/njiJKDqmFMM",
+   "who": "Nurse Alex",
+   "title": "Everything he eats on a 12-hour ER shift",
+   "views": 387000,
+   "foll": 3000,
+   "secs": 69
+  }
+ },
+ {
+  "id": "m-the-plan-for-people-who-hate-it",
+  "at": 1798357497000,
+  "name": "The plan for people who hate it",
+  "kind": "Educational",
+  "when": "When your audience dreads the thing you teach",
+  "topic": "Prep for three shifts from someone who doesn't enjoy cooking",
+  "value": "Two tiny recipes are enough to eat well for a week",
+  "angle": "Tip",
+  "hear": "[Topic] with a [job] who's bad at [skill]",
+  "read": "[Number] shifts, [number] recipes",
+  "see": "Tie your hair back at the stove and sigh",
+  "cta": "Save this for your next [hard stretch]",
+  "fmt": "Voiceover",
+  "edit": "Relaxed pace. Ingredient lists pop up on screen as you name them. One bright title color, soft light, everyday kitchen sound.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Admits the weakness, then her exact job",
+    "fill": "[Topic] with a [exact job] who really doesn't like [skill]."
+   },
+   {
+    "at": 7,
+    "label": "Promise",
+    "does": "Says what it gets her through",
+    "fill": "This is what's carried me through [hard stretch] lately."
+   },
+   {
+    "at": 10,
+    "label": "Recipe one",
+    "does": "Keeps it tiny",
+    "fill": "[Number] ingredients: [list]. All of it goes in the [appliance] for [time]."
+   },
+   {
+    "at": 18,
+    "label": "Temptation",
+    "does": "Names what makes it hard",
+    "fill": "It's tough when everyone around you is [temptation]. Having this ready helps."
+   },
+   {
+    "at": 26,
+    "label": "Permission",
+    "does": "Allows a treat",
+    "fill": "I still get [treat]. I'm not trying to be perfect."
+   },
+   {
+    "at": 36,
+    "label": "Recipe two",
+    "does": "Adds a second small win",
+    "fill": "For [other meal]: [ingredient], [ingredient] and [ingredient]. Done."
+   },
+   {
+    "at": 40,
+    "label": "Quick tip",
+    "does": "Shares a storage trick",
+    "fill": "One trick: [storage trick]. It lasts longer and saves you time."
+   },
+   {
+    "at": 45,
+    "label": "Why bother",
+    "does": "Compares it to buying one",
+    "fill": "It's my version of the [shop item], for a fraction of the price."
+   },
+   {
+    "at": 63,
+    "label": "My mistake",
+    "does": "Warns with her own slip",
+    "fill": "Please [step]. I forgot, and I paid for it with [consequence]."
+   },
+   {
+    "at": 76,
+    "label": "Easy sides",
+    "does": "Finishes with no-effort extras",
+    "fill": "The sides are [frozen thing] and [easy carb]. That's the whole plan."
+   },
+   {
+    "at": 83,
+    "label": "Takeaway",
+    "does": "Lowers the bar",
+    "fill": "[Topic] should take work off your plate, not add to it."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "a3UO2zuVcWc",
+   "url": "https://www.youtube.com/shorts/a3UO2zuVcWc",
+   "who": "Peyton Dowling",
+   "title": "Oncology nurse keeps her prep simple",
+   "views": 57000,
+   "foll": 1470,
+   "secs": 89
+  }
+ },
+ {
+  "id": "m-beat-the-clock-for-someone-you-love",
+  "at": 1798357496000,
+  "name": "Beat the clock for someone you love",
+  "kind": "Complex",
+  "when": "When you do something for someone and can time it",
+  "topic": "Packing two shifts of food for his wife",
+  "value": "A full work lunch for two shifts takes under an hour",
+  "angle": "Challenge",
+  "hear": "My [partner] is a [job], so I pack [thing] for them",
+  "read": "Packed for a [job]",
+  "see": "Hands closing the lid on a full box",
+  "cta": "What should I pack next time?",
+  "fmt": "Visual",
+  "edit": "Put a running clock in the corner from the first second. Overhead shots, clean counter, a cut on each new item. End on the final time.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Says who it is for before what it is",
+    "fill": "My [partner] works [length] shifts as a [job]. I pack the food."
+   },
+   {
+    "at": 4,
+    "label": "Start the clock",
+    "does": "Sets a challenge",
+    "fill": "I don't have long today, so I'm timing it. Starting at [time]."
+   },
+   {
+    "at": 8,
+    "label": "First item",
+    "does": "Makes extra for himself",
+    "fill": "[Meal 1] first. They need [number], I'm making [more], because I'm eating some."
+   },
+   {
+    "at": 25,
+    "label": "How they reheat it",
+    "does": "Adds one useful detail",
+    "fill": "At work: [method], [time], and it's hot."
+   },
+   {
+    "at": 28,
+    "label": "The box",
+    "does": "Builds the main meal",
+    "fill": "Then the lunch box: [protein], [crunchy thing] and [something fun]."
+   },
+   {
+    "at": 39,
+    "label": "Their request",
+    "does": "Shows he listens",
+    "fill": "They asked for [request]. I bought it. No shame."
+   },
+   {
+    "at": 43,
+    "label": "Cheap trick",
+    "does": "Gives the tip people comment on",
+    "fill": "[Fruit] for the snack. [Cheap trick] keeps it fresh, and I like it better than [usual way]."
+   },
+   {
+    "at": 56,
+    "label": "Time",
+    "does": "Pays off the challenge",
+    "fill": "Finished at [time]. [Total] minutes for [number] days of food."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "cCPA7Y7Nt1o",
+   "url": "https://www.youtube.com/shorts/cCPA7Y7Nt1o",
+   "who": "Mad About Food",
+   "title": "Wife preps two shifts of meals for her nurse",
+   "views": 1000000,
+   "foll": 33000,
+   "secs": 60
+  }
+ },
+ {
+  "id": "m-same-base-new-twist",
+  "at": 1798357495000,
+  "name": "Same base, new twist",
+  "kind": "Easy",
+  "when": "When you repeat a routine and want it to feel fresh",
+  "topic": "Weekly prep from pantry staples",
+  "value": "Keep the routine and change one flavor each week",
+  "angle": "Tip",
+  "hear": "Prep with me for my [length] shifts",
+  "read": "Prep with a [job]",
+  "see": "Set two jars down on the counter",
+  "cta": "Tell me next week's flavor",
+  "fmt": "Voiceover",
+  "edit": "Quick and warm. The same opening shot every week, so people recognize the series. Small captions, jar and chop sounds.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Invites you in",
+    "fill": "Prep with me for a week of [length] shifts."
+   },
+   {
+    "at": 2,
+    "label": "Running joke",
+    "does": "Rewards regular viewers",
+    "fill": "If you've been here before, you know what's for [meal]. It works, so it stays."
+   },
+   {
+    "at": 5,
+    "label": "The twist",
+    "does": "Changes one thing",
+    "fill": "This week it's [flavor]. Try it before you judge it."
+   },
+   {
+    "at": 10,
+    "label": "No-cook lunch",
+    "does": "Makes random snacks count",
+    "fill": "Lunch is a bunch of [snacks] in one box, and I'm calling that a meal."
+   },
+   {
+    "at": 17,
+    "label": "Overlap",
+    "does": "Saves time out loud",
+    "fill": "While the [item] cooks, the [next item] goes on."
+   },
+   {
+    "at": 23,
+    "label": "What's inside",
+    "does": "Lists the box",
+    "fill": "In the box: [item], [item], [item] and [item]."
+   },
+   {
+    "at": 35,
+    "label": "Parts, not meals",
+    "does": "Preps building blocks",
+    "fill": "For dinner I only cook the pieces: [protein], [carb] and [vegetable]."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "7R02ouQBPF0",
+   "url": "https://www.youtube.com/shorts/7R02ouQBPF0",
+   "who": "Alyssa Perry",
+   "title": "Nurse preps lunches from pantry staples",
+   "views": 328000,
+   "foll": 23900,
+   "secs": 42
+  }
+ },
+ {
+  "id": "m-timestamped-shift",
+  "at": 1798357494000,
+  "name": "Timestamped shift",
+  "kind": "Easy",
+  "when": "When your day runs on unusual hours",
+  "topic": "A night shift told by the clock",
+  "value": "Time stamps turn a food list into a story",
+  "angle": "Tutorial",
+  "hear": "What I ate on a [length] [shift], hour by hour",
+  "read": "[Shift], timed",
+  "see": "Lift a full lunch bag at the camera",
+  "cta": "Tell me what time you eat lunch",
+  "fmt": "Voiceover",
+  "edit": "One clip per time, two seconds each. The clock sits in the same spot every time. No music needed, just your voice.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Promises the whole list",
+    "fill": "Every single thing I ate on a [length] [shift]."
+   },
+   {
+    "at": 3,
+    "label": "Before work",
+    "does": "Starts before the shift",
+    "fill": "Before I leave, it's [drink]. That's my [reason]."
+   },
+   {
+    "at": 6,
+    "label": "The real meal",
+    "does": "Gives a surprising time",
+    "fill": "At [odd hour], my proper meal: [dish] with [side]."
+   },
+   {
+    "at": 11,
+    "label": "Small detail",
+    "does": "Recommends one useful thing",
+    "fill": "It's in [container], because [reason]."
+   },
+   {
+    "at": 16,
+    "label": "Break snack",
+    "does": "Adds an unexpected trick",
+    "fill": "On break, [snack]. Try it [unexpected way]."
+   },
+   {
+    "at": 21,
+    "label": "End",
+    "does": "Stops without fuss",
+    "fill": "Plus [drink] all night. That's the lot."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "lnYldDH-dWE",
+   "url": "https://www.youtube.com/shorts/lnYldDH-dWE",
+   "who": "Ciara Melle",
+   "title": "Timestamped night shift meals",
+   "views": 445000,
+   "foll": 141000,
+   "secs": 24
+  }
+ },
+ {
+  "id": "m-open-it-then-react",
+  "at": 1798357493000,
+  "name": "Open it, then react",
+  "kind": "Easy",
+  "when": "When what you bought is a surprise to you too",
+  "topic": "Unpacking a treat dinner on a night shift",
+  "value": "Let the reveal and your face do the work",
+  "angle": "Challenge",
+  "hear": "It's [treat day], and I have no idea what's in here",
+  "read": "What I got tonight",
+  "see": "Hold the closed package right up to the lens",
+  "cta": "Guess what I open next week",
+  "fmt": "Reaction",
+  "edit": "Hold on your face for a full second after each reveal. Dish names on screen. Keep the crinkle of the packaging.",
+  "beats": [
+   {
+    "at": 1,
+    "label": "Treat day",
+    "does": "Sets the mood and shows the package",
+    "fill": "It's [treat day], and look at how this is packed."
+   },
+   {
+    "at": 11,
+    "label": "First reveal",
+    "does": "Names the first dish",
+    "fill": "First one: [dish]. Even the box is good."
+   },
+   {
+    "at": 24,
+    "label": "Surprise",
+    "does": "Opens the one you hoped for",
+    "fill": "And a surprise: [favorite dish]."
+   },
+   {
+    "at": 33,
+    "label": "Verdict",
+    "does": "Gives a one-line reaction",
+    "fill": "[One honest word] about how this tastes."
+   },
+   {
+    "at": 44,
+    "label": "Comparison",
+    "does": "Compares it to home",
+    "fill": "This tastes like [someone] made it for me."
+   },
+   {
+    "at": 58,
+    "label": "Sweet finish",
+    "does": "Ends on dessert",
+    "fill": "And [dessert] to close the night."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "0aBjnTnYEA8",
+   "url": "https://www.youtube.com/shorts/0aBjnTnYEA8",
+   "who": "Itsanshuees",
+   "title": "Food diary from a night shift",
+   "views": 143000,
+   "foll": 1800,
+   "secs": 63
+  }
+ },
+ {
+  "id": "m-call-them-out-then-hand-it-over",
+  "at": 1798357492000,
+  "name": "Call them out, then hand it over",
+  "kind": "Educational",
+  "when": "When you have one simple answer for one kind of person",
+  "topic": "One high-protein meal for three shifts",
+  "value": "One hour gives you four meals to grab and go",
+  "angle": "Tutorial",
+  "hear": "If you're a [job] who needs [thing], save this",
+  "read": "[Thing] for [number] shifts",
+  "see": "Slide the finished meal toward the camera",
+  "cta": "Save this for Sunday",
+  "fmt": "Angle change",
+  "edit": "Fast overhead steps with temperatures and times on screen. Finish on the row of packed boxes. Upbeat, low music.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Names the viewer and the need",
+    "fill": "If you're a [job] with [hard stretch] coming up, this one's for you."
+   },
+   {
+    "at": 5,
+    "label": "Why this one",
+    "does": "Stacks three quick reasons",
+    "fill": "About [time], high in [benefit], and hard to mess up."
+   },
+   {
+    "at": 9,
+    "label": "Step one",
+    "does": "Gives heat and time",
+    "fill": "Chop [ingredient]. [Appliance], [temperature], [time]."
+   },
+   {
+    "at": 18,
+    "label": "Step two",
+    "does": "Uses the wait",
+    "fill": "While that cooks, start the [protein]. You need [amount]."
+   },
+   {
+    "at": 28,
+    "label": "Servings",
+    "does": "Says how far it goes",
+    "fill": "That's [number] meals."
+   },
+   {
+    "at": 35,
+    "label": "When to eat it",
+    "does": "Fits it into the day",
+    "fill": "Have it before you go in or when you get home, so you skip [stressful alternative]."
+   },
+   {
+    "at": 41,
+    "label": "Combine",
+    "does": "Finishes the dish",
+    "fill": "Toss it all together with [finish]."
+   },
+   {
+    "at": 45,
+    "label": "Portion",
+    "does": "Saves future effort",
+    "fill": "Box it up now. On the day, you just take one and leave."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "tu7jG3QRBYA",
+   "url": "https://www.youtube.com/shorts/tu7jG3QRBYA",
+   "who": "Gaige Matthews",
+   "title": "Meal prep for a 12-hour shift",
+   "views": 26000,
+   "foll": 486,
+   "secs": 55
+  }
+ },
+ {
+  "id": "m-i-used-to-fail-at-this",
+  "at": 1798357491000,
+  "name": "I used to fail at this",
+  "kind": "Educational",
+  "when": "When you once got it wrong and can show the fix",
+  "topic": "High-protein food that tastes like treats",
+  "value": "Healthy prep sticks when it tastes like something you crave",
+  "angle": "Common mistake",
+  "hear": "I kept failing at [goal] until I changed [one thing]",
+  "read": "What I make now",
+  "see": "Show the sad old version, then swap it for the new one",
+  "cta": "The recipes are in the caption",
+  "fmt": "Voiceover",
+  "edit": "Dull color for the old way, bright for the new. Protein numbers pop up as you say them. Quick cuts, happy music.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Admits the old result, then the change",
+    "fill": "Every time I tried [goal], I got [bad result] and lost [time]. Then I changed how I [do it]."
+   },
+   {
+    "at": 5,
+    "label": "Promise",
+    "does": "Says what is coming",
+    "fill": "Here's what I made this week, and I'd eat all of it for fun."
+   },
+   {
+    "at": 8,
+    "label": "First recipe",
+    "does": "Sells it as a treat",
+    "fill": "[Recipe 1] first, because [treat] for [meal] is always a yes."
+   },
+   {
+    "at": 14,
+    "label": "Easy part",
+    "does": "Removes an objection",
+    "fill": "It's one [bowl or pan], so there's barely anything to wash."
+   },
+   {
+    "at": 18,
+    "label": "Benefits",
+    "does": "Stacks what you get",
+    "fill": "[Benefit], [benefit] and [benefit], and it still tastes like [treat]."
+   },
+   {
+    "at": 25,
+    "label": "Second recipe",
+    "does": "Leads with a number",
+    "fill": "Next, [recipe 2]: [number] of [benefit] in [time]."
+   },
+   {
+    "at": 30,
+    "label": "Swap",
+    "does": "Includes more people",
+    "fill": "Not a fan of [ingredient]? [Option] works too."
+   },
+   {
+    "at": 36,
+    "label": "Compare",
+    "does": "Beats the shop version",
+    "fill": "Buying this every day would cost you far more."
+   },
+   {
+    "at": 39,
+    "label": "The treat",
+    "does": "Remakes a childhood favorite",
+    "fill": "And something sweet: my take on [childhood favorite]."
+   },
+   {
+    "at": 50,
+    "label": "Ask",
+    "does": "Sends you to the caption",
+    "fill": "Every recipe is written out below."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "D9NApgkg_Rg",
+   "url": "https://www.youtube.com/shorts/D9NApgkg_Rg",
+   "who": "Miranda Brady",
+   "title": "High-protein prep for staying on track",
+   "views": 1600000,
+   "foll": 48400,
+   "secs": 53
+  }
+ },
+ {
+  "id": "m-simple-picks-for-a-busy-week",
+  "at": 1798357490000,
+  "name": "Simple picks for a busy week",
+  "kind": "Educational",
+  "when": "When your best advice is the easy option",
+  "topic": "Another round of food for a nurse",
+  "value": "Shortcuts count, as long as the food gets eaten",
+  "angle": "Tip",
+  "hear": "My [partner] is a [job], and this week we had no time",
+  "read": "Easy week for a [job]",
+  "see": "Line up the finished boxes",
+  "cta": "Which shortcut would you use?",
+  "fmt": "Visual",
+  "edit": "Overhead and tidy, with each shortcut labeled on screen. End on the treat setting in the fridge.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Says who it is for",
+    "fill": "This is what I pack when my [partner] has [number] shifts as a [job]."
+   },
+   {
+    "at": 4,
+    "label": "The limit",
+    "does": "Explains why it is simple",
+    "fill": "We barely had time this week, so everything here is easy."
+   },
+   {
+    "at": 7,
+    "label": "Breakfast",
+    "does": "Adds one smart ingredient",
+    "fill": "Breakfast is [dish]. I use [ingredient] for extra [benefit]."
+   },
+   {
+    "at": 20,
+    "label": "Lunch",
+    "does": "Turns a shortcut into a feature",
+    "fill": "Lunch is [dish] with [shortcut], which saves me cooking [hard part]."
+   },
+   {
+    "at": 35,
+    "label": "Sauce",
+    "does": "Makes it taste better",
+    "fill": "[Sauce] ties it together."
+   },
+   {
+    "at": 39,
+    "label": "Snack",
+    "does": "Keeps it plain",
+    "fill": "Snack is [vegetable] with [dip]. Nothing fancy."
+   },
+   {
+    "at": 43,
+    "label": "Their wish",
+    "does": "Finally makes the thing they asked for",
+    "fill": "They've wanted [trend] for weeks, so today's the day."
+   },
+   {
+    "at": 47,
+    "label": "How",
+    "does": "Shows it in two steps",
+    "fill": "[Base], then [topping], then into the fridge."
+   },
+   {
+    "at": 56,
+    "label": "Verdict",
+    "does": "Rates it honestly",
+    "fill": "I'd make those again tomorrow."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "7clLRnZvZJo",
+   "url": "https://www.youtube.com/shorts/7clLRnZvZJo",
+   "who": "Mad About Food",
+   "title": "Another meal prep for a nurse",
+   "views": 409000,
+   "foll": 33000,
+   "secs": 60
+  }
+ },
+ {
+  "id": "m-a-day-on-a-strange-clock",
+  "at": 1798357489000,
+  "name": "A day on a strange clock",
+  "kind": "Easy",
+  "when": "When your schedule is the opposite of most people's",
+  "topic": "A night nurse's eating schedule",
+  "value": "Odd hours make ordinary food interesting",
+  "angle": "Tutorial",
+  "hear": "What a day of eating looks like when you work [shift]",
+  "read": "Lunch at [odd hour]",
+  "see": "Alarm goes off, and it's dark outside",
+  "cta": "What time is your lunch?",
+  "fmt": "Voiceover",
+  "edit": "A clock on screen for every clip. Dark, moody light for the late hours. Fast, about three seconds per item.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Sets up the odd schedule",
+    "fill": "Here's how a [job] on [shift] eats in a day."
+   },
+   {
+    "at": 2,
+    "label": "Wake up",
+    "does": "Opens with a surprising time",
+    "fill": "I'm up at [odd hour], and nothing happens before [drink]."
+   },
+   {
+    "at": 7,
+    "label": "Honest mess",
+    "does": "Admits what isn't working",
+    "fill": "I bought [food] for two. Guess who's eating all of it."
+   },
+   {
+    "at": 12,
+    "label": "Maybe a snack",
+    "does": "Stays realistic",
+    "fill": "On a good day I remember to bring [snack]."
+   },
+   {
+    "at": 14,
+    "label": "Lunch",
+    "does": "Says the time that makes people comment",
+    "fill": "Lunch is around [odd hour]. Tonight it's [dish]."
+   },
+   {
+    "at": 18,
+    "label": "The craving",
+    "does": "Names a pattern people share",
+    "fill": "By [late hour] I need something sweet. Every time."
+   },
+   {
+    "at": 22,
+    "label": "End",
+    "does": "Stops quickly",
+    "fill": "That's a day. Goodnight, or good morning."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "BAePGEy9X5g",
+   "url": "https://www.youtube.com/shorts/BAePGEy9X5g",
+   "who": "Linda’s Journal",
+   "title": "A night shift nurse’s food, start to end",
+   "views": 20000,
+   "foll": 1780,
+   "secs": 24
+  }
+ },
+ {
+  "id": "m-if-this-then-that",
+  "at": 1798357488000,
+  "name": "If this, then that",
+  "kind": "Educational",
+  "when": "When you can plan for a day going right or wrong",
+  "topic": "Food for a shift that may not have a lunch break",
+  "value": "Pack one plan for a real break and one for no break",
+  "angle": "Tip",
+  "hear": "I'm nearly late, but here's what I packed",
+  "read": "Break or no break?",
+  "see": "Talk while pulling on your shoes",
+  "cta": "Save this for your next long day",
+  "fmt": "Multitasking",
+  "edit": "Shot on the move. Split the screen for the two plans, green for break, red for no break. Quick cuts, a light beat.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Talks while running late",
+    "fill": "I should have left already, but look what I packed for [length]."
+   },
+   {
+    "at": 6,
+    "label": "Belief",
+    "does": "Says why it matters",
+    "fill": "[Goal] doesn't happen by accident. It gets packed the night before."
+   },
+   {
+    "at": 9,
+    "label": "On the way",
+    "does": "Starts with the commute",
+    "fill": "In the car: [breakfast] and [drink]."
+   },
+   {
+    "at": 17,
+    "label": "Backup",
+    "does": "Plans for more hunger",
+    "fill": "Still hungry? [Backup snack]."
+   },
+   {
+    "at": 20,
+    "label": "If I get a break",
+    "does": "Shows the good version",
+    "fill": "If I get a break, I sit down with [proper meal]."
+   },
+   {
+    "at": 32,
+    "label": "If I don't",
+    "does": "Shows the real version",
+    "fill": "If I don't, [pocket snack] gets me through."
+   },
+   {
+    "at": 36,
+    "label": "Cravings",
+    "does": "Handles the sweet tooth",
+    "fill": "[Low-effort treat] for when the craving hits."
+   },
+   {
+    "at": 41,
+    "label": "Home",
+    "does": "Pays off the plan",
+    "fill": "And [dinner] is already made for when I walk in."
+   },
+   {
+    "at": 50,
+    "label": "Payoff",
+    "does": "Says how it feels",
+    "fill": "Full, and still a person at the end of it."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "GafmoX0L5ko",
+   "url": "https://www.youtube.com/shorts/GafmoX0L5ko",
+   "who": "shiftfitsystem",
+   "title": "Eating through 12-hour shifts",
+   "views": 16000,
+   "foll": 1570,
+   "secs": 57
+  }
+ },
+ {
+  "id": "m-why-first-then-the-food",
+  "at": 1798357487000,
+  "name": "Why first, then the food",
+  "kind": "Educational",
+  "when": "When your reason is stronger than your recipe",
+  "topic": "Prep that stops the after-lunch crash",
+  "value": "Protein-heavy meals keep energy steady through a long shift",
+  "angle": "Tip",
+  "hear": "[Habit] is how I get through [hard stretch]",
+  "read": "No crash after lunch",
+  "see": "Hold the finished bowl up in uniform",
+  "cta": "What keeps you going?",
+  "fmt": "Voiceover",
+  "edit": "Slow, close shots of one dish. Ingredient names appear one at a time. Calm music.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Says what the habit does for her",
+    "fill": "[Habit] is the reason I make it through [hard stretch]."
+   },
+   {
+    "at": 6,
+    "label": "Concession",
+    "does": "Agrees with the other side",
+    "fill": "I'm all for [fun food], but it doesn't come first."
+   },
+   {
+    "at": 10,
+    "label": "Reason",
+    "does": "Explains the choice",
+    "fill": "I need [benefit], or I'm done by [time]."
+   },
+   {
+    "at": 17,
+    "label": "Why it works",
+    "does": "Praises how easy it is",
+    "fill": "This one was quick, and it's still good after the microwave."
+   },
+   {
+    "at": 21,
+    "label": "What's in it",
+    "does": "Lists the bowl",
+    "fill": "[Base], [side], and [protein] in [marinade]."
+   },
+   {
+    "at": 26,
+    "label": "Finish",
+    "does": "Adds one fresh thing",
+    "fill": "[Fresh topping] goes on at work."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "ah3A3bHb49s",
+   "url": "https://www.youtube.com/shorts/ah3A3bHb49s",
+   "who": "Brit Rose Lang",
+   "title": "Nurse preps for the work week",
+   "views": 22000,
+   "foll": 3120,
+   "secs": 29
+  }
+ },
+ {
+  "id": "m-a-diary-with-a-hack-in-the-middle",
+  "at": 1798357486000,
+  "name": "A diary with a hack in the middle",
+  "kind": "Easy",
+  "when": "When one small trick is worth the whole video",
+  "topic": "Everything eaten on a night shift",
+  "value": "Hide your best tip two thirds of the way in",
+  "angle": "Tip",
+  "hear": "Everything I ate on [shift], because food is how I cope",
+  "read": "The [snack] trick",
+  "see": "Struggle with a lid, then hold up the food",
+  "cta": "Try it and tell me if I'm wrong",
+  "fmt": "Voiceover",
+  "edit": "Handheld, one clip per food. Slow down for the trick and show the inside in close-up. Clock on screen after midnight.",
+  "beats": [
+   {
+    "at": 0,
+    "label": "Hook",
+    "does": "Gives a funny reason to watch",
+    "fill": "The full list from [length] of [shift]. Eating is my coping plan."
+   },
+   {
+    "at": 4,
+    "label": "First bite",
+    "does": "Explains why it starts early",
+    "fill": "No time for [meal] at home, so I open with [snack]."
+   },
+   {
+    "at": 9,
+    "label": "Trend",
+    "does": "Reviews something popular",
+    "fill": "[Trend] is all over my feed. Fair enough, it's good."
+   },
+   {
+    "at": 16,
+    "label": "Thank you",
+    "does": "Shares a small kindness",
+    "fill": "Someone left [treat] in the break room. Whoever you are, thank you."
+   },
+   {
+    "at": 22,
+    "label": "Real meal",
+    "does": "Gives the time and a personal note",
+    "fill": "Around [odd hour] I eat properly, and for me that always means [staple]."
+   },
+   {
+    "at": 27,
+    "label": "The slump",
+    "does": "Names the hard hour",
+    "fill": "By [late hour] I'm fading, so I make [drink] at work."
+   },
+   {
+    "at": 36,
+    "label": "The hack",
+    "does": "Gives the reason people save it",
+    "fill": "[Snack] is fine. [Snack] [unexpected way] for [time] is a different food."
+   },
+   {
+    "at": 47,
+    "label": "Proof",
+    "does": "Shows the result up close",
+    "fill": "Look at the middle. That's what [time] does."
+   },
+   {
+    "at": 55,
+    "label": "End",
+    "does": "Closes on a running favorite",
+    "fill": "[Usual snack] to finish, like always."
+   }
+  ],
+  "timed": true,
+  "from": {
+   "plat": "Shorts",
+   "vid": "IbhgV_Mn-ls",
+   "url": "https://www.youtube.com/shorts/IbhgV_Mn-ls",
+   "who": "Ciara Melle",
+   "title": "A full night shift of food",
+   "views": 1000000,
+   "foll": 141000,
+   "secs": 60
+  }
+ }
+]

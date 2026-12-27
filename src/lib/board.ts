@@ -9,7 +9,7 @@ const id = z.string().regex(/^[\w-]{1,40}$/);
 const link = z.string().max(600).refine((u) => !u || /^https:\/\//.test(u));
 const opt = <X extends z.ZodType>(x: X) => x.nullish();
 
-const Vid = z.object({ id, who: T(80), plat: T(12), title: T(140), cap: T(60), views: opt(z.number()), foll: opt(z.number()), k: z.number().int().min(0).max(99), url: opt(link), vid: opt(T(60)), secs: opt(z.number()), ok: opt(z.boolean()), open: opt(z.object({ v: opt(T(200)), w: opt(T(200)), s: opt(T(200)) })) });
+const Vid = z.object({ id, who: T(80), plat: T(12), title: T(140), cap: T(60), views: opt(z.number()), foll: opt(z.number()), k: z.number().int().min(0).max(99), url: opt(link), vid: opt(T(60)), secs: opt(z.number()), ok: opt(z.boolean()), quiet: opt(z.boolean()), open: opt(z.object({ v: opt(T(200)), w: opt(T(200)), s: opt(T(200)) })) });
 const Hook = z.object({ id, t: z.enum(["v", "w", "s"]), x: T(200), from: opt(id), own: opt(z.boolean()), tpl: opt(id) });
 const Str = z.object({ id, name: T(80), beats: z.array(T(200)).max(12), from: opt(id), tpl: opt(id) });
 const Plan = z.object({ id, title: T(140), topic: opt(T(200)), type: z.enum(["edu", "story", "auth"]), angle: T(60), v: opt(id), w: opt(id), s: opt(id), str: opt(id), value: T(500), fmt: T(80), cta: T(240), edit: opt(T(400)), keep: opt(z.boolean()), script: opt(T(9000)), tpl: opt(id) });

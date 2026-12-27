@@ -1,7 +1,7 @@
 import { timingSafeEqual, createHash } from "node:crypto";
 import { betterAuth } from "better-auth";
 import { APIError, createAuthMiddleware } from "better-auth/api";
-import first from "@/board/first.json";
+import boards from "../../public/data/boards.json";
 import { db, sql } from "./db";
 
 const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
@@ -14,6 +14,7 @@ const same = (a: string, b: string) => {
   return timingSafeEqual(h(a), h(b));
 };
 
+const first = boards.find((b) => b.id === "nurses")!;
 const decode = (s?: string | null) => { try { return decodeURIComponent(s ?? "").trim(); } catch { return ""; } };
 
 // Built on first use, so `next build` works before the database exists.

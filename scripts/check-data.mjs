@@ -1,0 +1,29 @@
+// Checks public/data before every build. If something is wrong the build stops, and the last good version stays live.
+import { readFile } from "node:fs/promises";
+
+const read = async (f) => JSON.parse(await readFile(new URL(`../public/data/${f}.json`, import.meta.url), "utf8"));
+const wrong = [];
+const need = (ok, what) => { if (!ok) wrong.push(what); };
+const twice = (all) => all.filter((x, i) => all.indexOf(x) !== i);
+const LINK = /^https:\/\/(www\.youtube\.com\/shorts\/[\w-]+|www\.tiktok\.com\/@[\w.-]+\/video\/\d+|www\.instagram\.com\/reel\/[\w-]+\/)$/;
+
+const boards = await read("boards"), templates = await read("templates");
+need(!twice([...boards, ...templates].map((x) => x.id)).length, `two things share an id: ${twice([...boards, ...templates].map((x) => x.id))}`);
+for (const b of boards) {
+  const at = `board ${b.id}`, vids = [...b.vids, ...(b.pool ?? [])], ids = new Set(vids.map((v) => v.id));
+  need(b.topic && b.live === true && Number.isInteger(b.rev) && b.at > 1.7e12 && b.pos, `${at}: needs topic, live, rev, at and pos`);
+  need(!twice([...vids, ...b.hooks, ...b.strs, ...b.plan].map((x) => x.id)).length, `${at}: repeated ids ${twice([...vids, ...b.hooks, ...b.strs, ...b.plan].map((x) => x.id))}`);
+  for (const v of vids) need(LINK.test(v.url) && v.vid && v.who && v.title && v.views > 0 && v.foll > 0, `${at}: video ${v.id} needs a link, creator, title, views and followers`);
+  for (const h of [...b.hooks, ...b.strs]) { need(!h.from || ids.has(h.from), `${at}: ${h.id} points at a missing video`); need(!h.tpl || templates.some((t) => t.id === h.tpl), `${at}: ${h.id} points at a missing template`); }
+  for (const p of b.plan) {
+    const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
+    need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);
+    need(p.title && p.value && p.angle && p.cta && p.fmt && p.edit && p.script && ["edu", "story", "auth"].includes(p.type), `${at}: "${p.title}" is missing one of its seven parts or its script`);
+  }
+}
+for (const t of templates) {
+  need(LINK.test(t.from?.url) && t.from.vid && t.name && t.hear && t.read && t.see && t.cta && t.fmt && t.edit && t.topic && t.value && t.angle && t.when, `template ${t.id}: something is missing`);
+  need(t.beats.length >= 3 && t.beats[0].at <= 2 && t.beats.every((b, i, all) => b.label && b.does && b.fill && (!i || b.at > all[i - 1].at) && (!t.from.secs || b.at < t.from.secs)), `template ${t.id}: its parts are out of order or past the end of the video`);
+}
+if (wrong.length) { console.error("data: " + wrong.join("\ndata: ")); process.exit(1); }
+console.log(`data: ${boards.length} search${boards.length === 1 ? "" : "es"} and ${templates.length} templates, all good`);

@@ -1,0 +1,968 @@
+[
+ {
+  "id": "nurses",
+  "topic": "Meal prep for nurses",
+  "live": true,
+  "real": "YouTube Shorts, checked Dec 27",
+  "at": 1798352000000,
+  "subs": [
+   "Night shift meals",
+   "Packing for three shifts",
+   "Two-minute break food",
+   "Cooking for a nurse",
+   "New grad lunch bags",
+   "Eating after a shift"
+  ],
+  "qs": [
+   {
+    "q": "What should I pack for my first 12-hour shifts?",
+    "src": "allnurses.com",
+    "url": "https://allnurses.com/hour-shifts-what-bring-t578821"
+   },
+   {
+    "q": "How do you eat when there is no lunch break?",
+    "src": "allnurses.com",
+    "url": "https://allnurses.com/lunch-dinner-breaks-t147311"
+   },
+   {
+    "q": "Which snacks work in two minutes?",
+    "src": "allnurses.com",
+    "url": "https://allnurses.com/healthy-clinical-lunch-t204820/?page=2"
+   },
+   {
+    "q": "What do night nurses eat during a shift?",
+    "src": "allnurses.com",
+    "url": "https://allnurses.com/night-shift-dinner-time-t486511/?page=3"
+   },
+   {
+    "q": "How do I stop overeating when I get home?",
+    "src": "allnurses.com",
+    "url": "https://allnurses.com/staying-healthy-new-nurse-t683223"
+   }
+  ],
+  "vids": [
+   {
+    "id": "c1",
+    "who": "Bri Bri The Nurse",
+    "plat": "Shorts",
+    "title": "A nurse couple preps breakfast for the week",
+    "cap": "Couple work week prep",
+    "views": 2600000,
+    "foll": 10800,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/YA2OZxDzqhU",
+    "open": {
+     "v": "Says it is breakfast for two working nurses",
+     "w": "A plain label over the first shot",
+     "s": "A bag of potatoes tipped into a baking pan"
+    },
+    "vid": "YA2OZxDzqhU",
+    "secs": 62
+   },
+   {
+    "id": "c2",
+    "who": "Ivana Tajik",
+    "plat": "Shorts",
+    "title": "Night shift nurse cooks for three shifts",
+    "cap": "Night shift prep",
+    "views": 142000,
+    "foll": 645,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/uwWIQ3htNbA",
+    "open": {
+     "v": "Invites you to prep along for her next three shifts",
+     "w": "Three words in big yellow type",
+     "s": "Arms thrown up behind a finished stack of food"
+    },
+    "vid": "uwWIQ3htNbA",
+    "secs": 120
+   },
+   {
+    "id": "c3",
+    "who": "Nurse Alex",
+    "plat": "Shorts",
+    "title": "Everything he eats on a 12-hour ER shift",
+    "cap": "Everything I ate",
+    "views": 387000,
+    "foll": 3000,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/njiJKDqmFMM",
+    "open": {
+     "v": "Promises the full food list, with a joke about not passing out",
+     "w": "The same promise, word by word",
+     "s": "In scrubs, grinning, holding up a coffee"
+    },
+    "vid": "njiJKDqmFMM",
+    "secs": 69
+   },
+   {
+    "id": "c4",
+    "who": "SafiyaMarz",
+    "plat": "Shorts",
+    "title": "Timestamped food diary from a day shift",
+    "cap": "12-hour food diary",
+    "views": 88000,
+    "foll": 1000,
+    "k": 4,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/uI7IYTmJMiE",
+    "open": {
+     "w": "What I eat, plus the shift length",
+     "s": "Selfie in scrubs, fixing her hair"
+    },
+    "vid": "uI7IYTmJMiE",
+    "quiet": true
+   },
+   {
+    "id": "c5",
+    "who": "Peyton Dowling",
+    "plat": "Shorts",
+    "title": "Oncology nurse keeps her prep simple",
+    "cap": "Three-shift prep",
+    "views": 57000,
+    "foll": 1470,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/a3UO2zuVcWc",
+    "open": {
+     "v": "Names her exact job in the first line",
+     "w": "Big pink title with her specialty",
+     "s": "Tying her hair up at the stove"
+    },
+    "vid": "a3UO2zuVcWc",
+    "secs": 89
+   },
+   {
+    "id": "c6",
+    "who": "Mad About Food",
+    "plat": "Shorts",
+    "title": "Wife preps two shifts of meals for her nurse",
+    "cap": "Packed for a nurse",
+    "views": 1000000,
+    "foll": 33000,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/cCPA7Y7Nt1o",
+    "open": {
+     "v": "Says who the food is for before what it is",
+     "w": "Four words, centered",
+     "s": "Hands closing a lid on sliced apples"
+    },
+    "vid": "cCPA7Y7Nt1o",
+    "secs": 60
+   },
+   {
+    "id": "c7",
+    "who": "Alyssa Perry",
+    "plat": "Shorts",
+    "title": "Nurse preps lunches from pantry staples",
+    "cap": "Prep with a nurse",
+    "views": 328000,
+    "foll": 23900,
+    "k": 6,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/7R02ouQBPF0",
+    "open": {
+     "v": "A plain invitation to prep along",
+     "w": "Small text, easy to miss",
+     "s": "Two jars set down on the counter"
+    },
+    "vid": "7R02ouQBPF0",
+    "secs": 42
+   },
+   {
+    "id": "c8",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "Timestamped night shift meals",
+    "cap": "Night shift, timed",
+    "views": 445000,
+    "foll": 141000,
+    "k": 7,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/lnYldDH-dWE",
+    "open": {
+     "v": "Starts listing food straight away",
+     "w": "Three lines, including the word timestamps",
+     "s": "A full lunch bag lifted at the camera"
+    },
+    "vid": "lnYldDH-dWE",
+    "secs": 24
+   }
+  ],
+  "hooks": [
+   {
+    "id": "v1",
+    "t": "v",
+    "x": "Everything I ate in 12 hours to stay on my feet",
+    "from": "c3"
+   },
+   {
+    "id": "v2",
+    "t": "v",
+    "x": "My husband works nights, so I pack his bag",
+    "from": "c6"
+   },
+   {
+    "id": "v3",
+    "t": "v",
+    "x": "Three night shifts, one hour of cooking",
+    "from": "c2"
+   },
+   {
+    "id": "v4",
+    "t": "v",
+    "x": "You get two minutes to eat. Here is the plan",
+    "from": null
+   },
+   {
+    "id": "w1",
+    "t": "w",
+    "x": "12 hours, timestamped",
+    "from": "c4"
+   },
+   {
+    "id": "w2",
+    "t": "w",
+    "x": "Night shift prep, 1 hour",
+    "from": "c2"
+   },
+   {
+    "id": "w3",
+    "t": "w",
+    "x": "Packed for a nurse",
+    "from": "c6"
+   },
+   {
+    "id": "w4",
+    "t": "w",
+    "x": "Food for a 2-minute break",
+    "from": null
+   },
+   {
+    "id": "s1",
+    "t": "s",
+    "x": "In scrubs, holding up your first coffee of the shift",
+    "from": "c3"
+   },
+   {
+    "id": "s2",
+    "t": "s",
+    "x": "Arms up behind a finished stack of containers",
+    "from": "c2"
+   },
+   {
+    "id": "s3",
+    "t": "s",
+    "x": "Hands snap a lid onto a packed glass box",
+    "from": "c6"
+   },
+   {
+    "id": "s4",
+    "t": "s",
+    "x": "Lift a full lunch bag straight at the camera",
+    "from": "c8"
+   },
+   {
+    "id": "v5",
+    "t": "v",
+    "x": "My lunch bag in week one, and what I pack now",
+    "from": "c12"
+   },
+   {
+    "id": "w5",
+    "t": "w",
+    "x": "Week one vs. now",
+    "from": "c4"
+   },
+   {
+    "id": "s5",
+    "t": "s",
+    "x": "Drop both lunch bags on the table, side by side",
+    "from": "c8"
+   },
+   {
+    "id": "v6",
+    "t": "v",
+    "x": "One grocery receipt fed me for three night shifts",
+    "from": "c2"
+   },
+   {
+    "id": "w6",
+    "t": "w",
+    "x": "3 shifts, 1 receipt",
+    "from": "c6"
+   },
+   {
+    "id": "s6",
+    "t": "s",
+    "x": "Unroll a long grocery receipt at the camera",
+    "from": null
+   },
+   {
+    "id": "v7",
+    "t": "v",
+    "x": "Meal prep with a nurse who would rather do anything else",
+    "from": null,
+    "tpl": "m-the-plan-for-people-who-hate-it"
+   },
+   {
+    "id": "w7",
+    "t": "w",
+    "x": "3 shifts, 2 recipes",
+    "from": null,
+    "tpl": "m-the-plan-for-people-who-hate-it"
+   },
+   {
+    "id": "s7",
+    "t": "s",
+    "x": "Tie your hair back at the stove and sigh",
+    "from": null,
+    "tpl": "m-the-plan-for-people-who-hate-it"
+   },
+   {
+    "id": "v8",
+    "t": "v",
+    "x": "I might not get a lunch break, so I pack for both",
+    "from": null,
+    "tpl": "m-if-this-then-that"
+   },
+   {
+    "id": "w8",
+    "t": "w",
+    "x": "Break or no break?",
+    "from": null,
+    "tpl": "m-if-this-then-that"
+   },
+   {
+    "id": "s8",
+    "t": "s",
+    "x": "Hold up two lunch bags and shrug",
+    "from": null,
+    "tpl": "m-if-this-then-that"
+   },
+   {
+    "id": "v9",
+    "t": "v",
+    "x": "I have 20 minutes to pack a night shift. Go",
+    "from": null,
+    "tpl": "m-beat-the-clock-for-someone-you-love"
+   },
+   {
+    "id": "w9",
+    "t": "w",
+    "x": "20 minutes, 1 shift",
+    "from": null,
+    "tpl": "m-beat-the-clock-for-someone-you-love"
+   },
+   {
+    "id": "s9",
+    "t": "s",
+    "x": "Slap a kitchen timer down on the counter",
+    "from": null,
+    "tpl": "m-beat-the-clock-for-someone-you-love"
+   }
+  ],
+  "strs": [
+   {
+    "id": "t1",
+    "name": "Timestamped shift",
+    "beats": [
+     "What you eat before work",
+     "Your first real break",
+     "The 3 a.m. slump",
+     "The drive home"
+    ],
+    "from": "c4"
+   },
+   {
+    "id": "t2",
+    "name": "Batch in an hour",
+    "beats": [
+     "Show the finished stack",
+     "Cook the base",
+     "Split it three ways",
+     "Pack and label"
+    ],
+    "from": "c2"
+   },
+   {
+    "id": "t3",
+    "name": "Packed for someone",
+    "beats": [
+     "Say who it is for",
+     "What they asked for",
+     "How you pack it",
+     "Their reaction"
+    ],
+    "from": "c6"
+   },
+   {
+    "id": "t4",
+    "name": "Speed test",
+    "beats": [
+     "Set the two-minute rule",
+     "Foods that fail",
+     "Foods that pass",
+     "Name the winner"
+    ],
+    "from": null
+   },
+   {
+    "id": "t5",
+    "name": "Then and now",
+    "beats": [
+     "Show both bags",
+     "What week one looked like",
+     "The three swaps that stuck",
+     "What you would tell a new nurse"
+    ],
+    "from": "c12"
+   },
+   {
+    "id": "t6",
+    "name": "Split one receipt",
+    "beats": [
+     "Show the receipt",
+     "Night one",
+     "Night two",
+     "Night three and the total"
+    ],
+    "from": "c2"
+   },
+   {
+    "id": "t7",
+    "name": "The plan for people who hate it",
+    "beats": [
+     "Hook",
+     "Promise",
+     "Recipe one",
+     "Temptation",
+     "Permission",
+     "Recipe two",
+     "Quick tip",
+     "Why bother",
+     "My mistake",
+     "Easy sides",
+     "Takeaway"
+    ],
+    "from": null,
+    "tpl": "m-the-plan-for-people-who-hate-it"
+   },
+   {
+    "id": "t8",
+    "name": "If this, then that",
+    "beats": [
+     "Hook",
+     "Belief",
+     "On the way",
+     "Backup",
+     "If I get a break",
+     "If I don't",
+     "Cravings",
+     "Home",
+     "Payoff"
+    ],
+    "from": null,
+    "tpl": "m-if-this-then-that"
+   },
+   {
+    "id": "t9",
+    "name": "Beat the clock for someone you love",
+    "beats": [
+     "Hook",
+     "Start the clock",
+     "First item",
+     "How they reheat it",
+     "The box",
+     "Their request",
+     "Cheap trick",
+     "Time"
+    ],
+    "from": null,
+    "tpl": "m-beat-the-clock-for-someone-you-love"
+   }
+  ],
+  "plan": [
+   {
+    "id": "p1",
+    "title": "What I ate on a 12-hour night shift",
+    "type": "story",
+    "angle": "Day in the life",
+    "v": "v1",
+    "w": "w1",
+    "s": "s1",
+    "str": "t1",
+    "value": "Real food at real times, including what got you past 3 a.m.",
+    "fmt": "Voiceover",
+    "cta": "Follow for the next shift",
+    "keep": false,
+    "script": "BEFORE WORK\nEverything I ate in 12 hours to stay on my feet.\n[In scrubs, hold up your coffee]\nAt 6 p.m. I had [your meal]. This is the big one, because I might not sit down again.\n\nFIRST BREAK\nIt's [your time]. I have about two minutes.\n[Show the clock, then the food]\nSo it's [your quick food]. No fork, no microwave.\n\nTHE 3 A.M. SLUMP\nThis is where I used to hit the vending machine.\n[Vending machine, then your lunch bag]\nNow I pack [your snack].\n\nTHE DRIVE HOME\nOne small thing before bed: [your food].\nFollow for the next shift.",
+    "edit": "Hold each clip about 2 seconds, cutting on the time stamps. White captions, the clock in yellow top left. Break-room sound, no music."
+   },
+   {
+    "id": "p2",
+    "title": "Three shifts of food in one hour",
+    "type": "edu",
+    "angle": "Tutorial",
+    "v": "v3",
+    "w": "w2",
+    "s": "s2",
+    "str": "t2",
+    "value": "One protein, two bases and three sauces, with amounts",
+    "fmt": "Angle change",
+    "cta": "Comment SHIFT for the grocery list",
+    "keep": false,
+    "edit": "Fast overhead cuts of each cooking step, then slow for the finished stack. White captions, amounts in yellow. Sizzle and lid clicks, light beat.",
+    "script": "SHOW THE FINISHED STACK\nThree night shifts, one hour of cooking.\n[Arms up behind a finished stack of containers. On screen: Night shift prep, 1 hour]\nOne protein, two bases, three sauces. Here's how.\n\nCOOK THE BASE\nTwo pounds of chicken thighs. Salt, garlic powder, into a 425 oven for about 25 minutes, until the middle hits 165.\n[Fast overhead cuts. Amounts on screen in yellow]\nOn a second tray, two sweet potatoes, cubed.\nWhile those cook, one and a half cups of dry rice goes on the stove.\n\nSPLIT IT THREE WAYS\n[Three open containers in a row]\nNight one is rice and salsa with lime.\nNight two is sweet potato and pesto.\nNight three is rice with two spoons of soy sauce and one of honey.\nSame chicken. It won't taste like the same dinner.\n\nPACK AND LABEL\n[Lids clicking on. Tape and a marker]\nSauces go in their own little cups, so nothing gets soggy.\nWrite the night on each lid. At 3 a.m., you won't want to decide.\nComment SHIFT and I'll send you the grocery list."
+   },
+   {
+    "id": "p3",
+    "title": "Foods you can finish in two minutes",
+    "type": "edu",
+    "angle": "Comparison",
+    "v": "v4",
+    "w": "w4",
+    "s": "s4",
+    "str": "t4",
+    "value": "Time five break-room foods on camera and show the results",
+    "fmt": "Visual",
+    "cta": "Save this before your next shift",
+    "keep": false,
+    "edit": "A countdown timer in yellow fills the corner. Hard cut to a tick or a cross after each food. White captions, a buzzer when time runs out.",
+    "script": "SET THE TWO-MINUTE RULE\nYou get two minutes to eat. Here is the plan.\n[Lift a full lunch bag straight at the camera. On screen: Food for a 2-minute break]\nFive foods, one timer. If I can't finish it in two minutes, it's out.\n\nFOODS THAT FAIL\n[Start the timer. It fills the corner of the screen]\nBig salad. [your time]. Way too much chewing.\n[Red cross, buzzer]\nLeftover soup. [your time]. Too hot to go fast.\n[Red cross, buzzer]\n\nFOODS THAT PASS\nPeanut butter and banana, rolled in a tortilla. [your time].\n[Green tick]\nTwo string cheeses and a handful of grapes. [your time].\n[Green tick]\nA drinkable yogurt and a granola bar. [your time].\n[Green tick]\n\nNAME THE WINNER\n[Hold it up next to the timer]\nThe winner is [your winner], at [your time]. No fork, no microwave, and one hand stays free.\nSave this before your next shift."
+   },
+   {
+    "id": "p4",
+    "title": "Packing my husband's night shift bag",
+    "type": "story",
+    "angle": "Story",
+    "v": "v2",
+    "w": "w3",
+    "s": "s3",
+    "str": "t3",
+    "value": "What he asked for, what you added, and what came home uneaten",
+    "fmt": "Visual",
+    "cta": "Tell me what to pack next",
+    "keep": false,
+    "edit": "Slow, close shots of each item going in the bag. White captions, his request in yellow. Quiet kitchen sound under your voice.",
+    "script": "SAY WHO IT IS FOR\nMy husband works nights, so I pack his bag.\n[Hands snap a lid onto a packed glass box. On screen: Packed for a nurse]\nTonight is shift [number] of three.\n\nWHAT THEY ASKED FOR\n[Show his text or his note on screen]\nHe asked for [his request].\nHe also said, and I quote, \"[his exact words]\".\n\nHOW YOU PACK IT\n[Slow, close shots. One item at a time]\n[Main meal] goes on the bottom, because it's the heaviest.\nThen something he can eat with one hand: [one-hand snack].\nThen the thing he didn't ask for: [your extra].\n[Slip in a note, but don't show what it says]\n\nTHEIR REACTION\n[Next morning. Open the bag on the counter]\nLet's see what came home.\n[Eaten item], gone. [Uneaten item], not touched. Noted.\nTell me what to pack next."
+   },
+   {
+    "id": "p5",
+    "title": "My first-week lunch bag vs. now",
+    "type": "auth",
+    "angle": "Transformation",
+    "v": "v5",
+    "w": "w5",
+    "s": "s5",
+    "str": "t5",
+    "value": "Both bags side by side, and the three swaps that stuck",
+    "fmt": "Clone",
+    "cta": "Follow if you just started nursing",
+    "keep": false,
+    "edit": "First week on the left, now on the right, held long enough to compare. White captions, each swap circled in yellow. Soft beat.",
+    "script": "SHOW BOTH BAGS\nMy lunch bag in week one, and what I pack now.\n[Drop both bags on the table, side by side. On screen: Week one vs. now]\n\nWHAT WEEK ONE LOOKED LIKE\n[You on the left, dressed for your first week]\nWeek one, I brought [what you packed].\nI ate [how much of it], at [time], standing up.\nBy the end of the shift I was [how you felt].\n\nTHE THREE SWAPS THAT STUCK\n[Cut between the two of you. Circle each swap in yellow]\nSwap one. [Old item] became [new item], because [reason].\nSwap two. One big lunch became three small things I can eat on the move.\nSwap three. I stopped trusting the vending machine and started packing [your snack].\n\nWHAT YOU WOULD TELL A NEW NURSE\n[Only you now, holding the new bag]\nIf it's your first week, don't pack the perfect lunch. Pack the one you'll get to eat.\nFollow if you just started nursing."
+   },
+   {
+    "id": "p6",
+    "title": "One grocery receipt, three night shifts",
+    "type": "edu",
+    "angle": "Tutorial",
+    "v": "v6",
+    "w": "w6",
+    "s": "s6",
+    "str": "t6",
+    "value": "Your real receipt split across three shifts, with the cost per meal",
+    "fmt": "Voiceover",
+    "cta": "Comment LIST for the receipt",
+    "keep": false,
+    "edit": "Receipt on screen, each line lit in yellow as you say it, then cut to the meal. White captions, cost per meal in yellow. Till beep on each price.",
+    "script": "SHOW THE RECEIPT\nOne grocery receipt fed me for three night shifts.\n[Unroll a long grocery receipt at the camera. On screen: 3 shifts, 1 receipt]\nThe total was [your total]. Here's where every dollar went.\n\nNIGHT ONE\n[Light up three lines on the receipt in yellow, then cut to the meal]\n[Item], [item] and [item] became [meal one].\nThat's [cost] for dinner at work.\n\nNIGHT TWO\n[Light up the next lines, then cut to the meal]\nSame [base] from last night, plus [new item].\n[Cost], because I'd already paid for half of it.\n\nNIGHT THREE AND THE TOTAL\n[Light up the last lines, then cut to the meal]\nNight three is whatever's left: [meal three], for [cost].\nSo that's [cost per meal] a meal, against [price] in the cafeteria.\nComment LIST and I'll send you the receipt."
+   },
+   {
+    "id": "p7",
+    "title": "Meal prep for a nurse who hates cooking",
+    "topic": "Two easy recipes for three shifts",
+    "type": "edu",
+    "angle": "Tip",
+    "v": "v7",
+    "w": "w7",
+    "s": "s7",
+    "str": "t7",
+    "value": "Two recipes, eight ingredients and one hour cover three shifts",
+    "cta": "Save this for your next three in a row",
+    "fmt": "Voiceover",
+    "edit": "Relaxed pace. Ingredients pop up in yellow as you name them, white captions for the rest. Soft light and real kitchen sound, no music.",
+    "keep": false,
+    "tpl": "m-the-plan-for-people-who-hate-it",
+    "script": "HOOK\nMeal prep with a nurse who would rather do anything else.\n[Tie your hair back at the stove and sigh. On screen: 3 shifts, 2 recipes]\n\nPROMISE\nTwo recipes. That's all I make for [number] shifts.\n\nRECIPE ONE\n[Overhead. Ingredients pop up in yellow]\nChicken, a jar of salsa, a can of black beans, corn.\nAll of it in the slow cooker. Four hours on high, until the chicken hits 165.\n\nTEMPTATION\n[Your phone, open on a delivery app]\nOn shift, everyone orders [what your unit orders]. This is how I say no. Most of the time.\n\nPERMISSION\nI still get [your treat]. I'm not a robot.\n\nRECIPE TWO\n[Muffin tin, close up]\nBreakfast is egg cups. Eggs, spinach, cheese, cottage cheese. 350 for about 25 minutes.\n\nQUICK TIP\nFreeze the spinach first. It crumbles right in, and you stop throwing it away.\n\nMY MISTAKE\nGrease the pan. I forgot once, and [what happened].\n\nEASY SIDES\n[Two bags out of the freezer]\nFrozen rice, frozen veg. I will not be taking questions.\n\nTAKEAWAY\n[Finished boxes in the fridge]\nIt doesn't have to be pretty. It has to be there at 3 a.m.\nSave this for your next three in a row."
+   },
+   {
+    "id": "p8",
+    "title": "Packing for the break you may not get",
+    "topic": "Lunch when you might not get a break",
+    "type": "edu",
+    "angle": "Tip",
+    "v": "v8",
+    "w": "w8",
+    "s": "s8",
+    "str": "t8",
+    "value": "Pack one sit-down meal and one no-break kit you can eat from a pocket",
+    "cta": "Save this for your next long day",
+    "fmt": "Multitasking",
+    "edit": "Split the screen for the two plans, green for a break, red for none. Shot while you get ready. Quick cuts, a light beat, white captions.",
+    "keep": false,
+    "tpl": "m-if-this-then-that",
+    "script": "HOOK\nI might not get a lunch break, so I pack for both.\n[Hold up two lunch bags and shrug. On screen: Break or no break?]\n\nBELIEF\n[Pulling your shoes on]\nYou can't plan the shift. You can plan the bag.\n\nON THE WAY\nIn the car, it's [your breakfast]. If I skip that, I'm done by nine.\n\nBACKUP\nStill hungry at the door? [Your backup]. It lives in the glove box.\n\nIF I GET A BREAK\n[Green side of the screen]\nIf I get a break, I sit down with [your real meal] and I don't talk to anyone.\n\nIF I DON'T\n[Red side of the screen]\nIf I don't, this fits in a pocket: a cheese stick, a bag of almonds and a squeeze pouch.\nTwo minutes. One hand.\n\nCRAVINGS\nFor the 3 a.m. sugar wall, [your sweet thing]. One, not the bag. Okay, the bag.\n\nHOME\n[Open your fridge]\nAnd dinner's already in here, so future me can't order pizza.\n\nPAYOFF\n[Sit down, still in scrubs]\nEither way, I ate.\nSave this for your next long day."
+   },
+   {
+    "id": "p9",
+    "title": "Racing the clock to pack one shift of food",
+    "topic": "One shift of food, against a timer",
+    "type": "story",
+    "angle": "Challenge",
+    "v": "v9",
+    "w": "w9",
+    "s": "s9",
+    "str": "t9",
+    "value": "A full night of food packed in 20 minutes, with the order that makes it work",
+    "cta": "Tell me your time",
+    "fmt": "Visual",
+    "edit": "A running clock in the corner from the first second, in yellow. Overhead shots, a hard cut on each finished item, and the timer's own ring at the end.",
+    "keep": false,
+    "tpl": "m-beat-the-clock-for-someone-you-love",
+    "script": "HOOK\nI have 20 minutes to pack a night shift. Go.\n[Slap a kitchen timer down on the counter. On screen: 20 minutes, 1 shift]\n\nSTART THE CLOCK\n[Clock starts in the corner]\nIt's [time], and I leave at [time].\n\nFIRST ITEM\nEggs first, because they need the longest. Four in the pot, ten minutes.\n\nHOW I REHEAT IT\n[Leftovers into a glass box]\nLast night's [dinner] goes in glass, so it can go straight in the microwave. Damp paper towel on top.\n\nTHE BOX\nWhile the eggs boil: crackers, [your cheese], grapes, cucumber. No cooking, just hands.\n\nTHE REQUEST\n[Read your own sticky note]\nPast me asked for [your request]. Past me was right.\n\nCHEAP TRICK\nApple slices get a quick dip in salted water, then a rinse. They stay pale until morning.\n\nTIME\n[Eggs peeled, lids on, timer rings]\nThat's [your time]. [Under or over] by [difference].\nTell me your time."
+   }
+  ],
+  "pos": {},
+  "pool": [
+   {
+    "id": "c9",
+    "who": "Brooke Loza",
+    "plat": "Shorts",
+    "title": "What a new grad really eats on nights",
+    "cap": "Real night shift food",
+    "views": 16000,
+    "foll": 118,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/yzzTwSWDd00",
+    "vid": "yzzTwSWDd00",
+    "quiet": true
+   },
+   {
+    "id": "c10",
+    "who": "Itsanshuees",
+    "plat": "Shorts",
+    "title": "Food diary from a night shift",
+    "cap": "Night shift eats",
+    "views": 143000,
+    "foll": 1800,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/0aBjnTnYEA8",
+    "vid": "0aBjnTnYEA8",
+    "secs": 63
+   },
+   {
+    "id": "c11",
+    "who": "Gaige Matthews",
+    "plat": "Shorts",
+    "title": "Meal prep for a 12-hour shift",
+    "cap": "12-hour shift prep",
+    "views": 26000,
+    "foll": 486,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/tu7jG3QRBYA",
+    "vid": "tu7jG3QRBYA",
+    "secs": 55
+   },
+   {
+    "id": "c12",
+    "who": "Miranda Brady",
+    "plat": "Shorts",
+    "title": "High-protein prep for staying on track",
+    "cap": "High-protein prep",
+    "views": 1600000,
+    "foll": 48400,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/D9NApgkg_Rg",
+    "vid": "D9NApgkg_Rg",
+    "secs": 53
+   },
+   {
+    "id": "c13",
+    "who": "Mad About Food",
+    "plat": "Shorts",
+    "title": "Another meal prep for a nurse",
+    "cap": "Made for a nurse",
+    "views": 409000,
+    "foll": 33000,
+    "k": 4,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/7clLRnZvZJo",
+    "vid": "7clLRnZvZJo",
+    "secs": 60
+   },
+   {
+    "id": "c14",
+    "who": "Linda’s Journal",
+    "plat": "Shorts",
+    "title": "A night shift nurse’s food, start to end",
+    "cap": "Night nurse food",
+    "views": 20000,
+    "foll": 1780,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/BAePGEy9X5g",
+    "vid": "BAePGEy9X5g",
+    "secs": 24
+   },
+   {
+    "id": "c15",
+    "who": "shiftfitsystem",
+    "plat": "Shorts",
+    "title": "Eating through 12-hour shifts",
+    "cap": "12-hour shift eats",
+    "views": 16000,
+    "foll": 1570,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/GafmoX0L5ko",
+    "vid": "GafmoX0L5ko",
+    "secs": 57
+   },
+   {
+    "id": "c16",
+    "who": "Brit Rose Lang",
+    "plat": "Shorts",
+    "title": "Nurse preps for the work week",
+    "cap": "Work week prep",
+    "views": 22000,
+    "foll": 3120,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/ah3A3bHb49s",
+    "vid": "ah3A3bHb49s",
+    "secs": 29
+   },
+   {
+    "id": "c17",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "A full night shift of food",
+    "cap": "Everything, one shift",
+    "views": 1000000,
+    "foll": 141000,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/IbhgV_Mn-ls",
+    "vid": "IbhgV_Mn-ls",
+    "secs": 60
+   },
+   {
+    "id": "c18",
+    "who": "ahnestkitchen",
+    "plat": "Shorts",
+    "title": "Mom packs Korean food for resident doctors",
+    "cap": "Packed for doctors",
+    "views": 5100000,
+    "foll": 1070000,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/aWR09XlMAPw",
+    "vid": "aWR09XlMAPw"
+   },
+   {
+    "id": "c19",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "A night shift break, timestamped",
+    "cap": "Break, timed",
+    "views": 630000,
+    "foll": 141000,
+    "k": 4,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/IfiMZtDxv0o",
+    "vid": "IfiMZtDxv0o"
+   },
+   {
+    "id": "c20",
+    "who": "Alyssa Perry",
+    "plat": "Shorts",
+    "title": "Food from a new grad’s 12-hour shift",
+    "cap": "New grad shift eats",
+    "views": 90000,
+    "foll": 23900,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/j_BObPFafzk",
+    "vid": "j_BObPFafzk"
+   },
+   {
+    "id": "c21",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "Meals across a 12-hour night shift",
+    "cap": "Night shift meals",
+    "views": 230000,
+    "foll": 141000,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/FSp36ZXNG90",
+    "vid": "FSp36ZXNG90"
+   },
+   {
+    "id": "c22",
+    "who": "Tracie",
+    "plat": "Shorts",
+    "title": "Packing lunch for a 12-hour night shift",
+    "cap": "Pack my lunch",
+    "views": 20000,
+    "foll": 17300,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/udwPB8gLG0Y",
+    "vid": "udwPB8gLG0Y"
+   },
+   {
+    "id": "c23",
+    "who": "NurseZee",
+    "plat": "Shorts",
+    "title": "Fuel for getting through a night shift",
+    "cap": "Night shift fuel",
+    "views": 62000,
+    "foll": 115000,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/zDH_TSyi3SM",
+    "vid": "zDH_TSyi3SM"
+   },
+   {
+    "id": "c24",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "Eating before, during and after nights",
+    "cap": "Before, during, after",
+    "views": 51000,
+    "foll": 141000,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/kOc6_U5UaHc",
+    "vid": "kOc6_U5UaHc"
+   },
+   {
+    "id": "c25",
+    "who": "wlytmab",
+    "plat": "Shorts",
+    "title": "Packing a husband’s night shift lunch",
+    "cap": "Lunch for his shift",
+    "views": 27000,
+    "foll": 84000,
+    "k": 4,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/bBzpTvbCQ60",
+    "vid": "bBzpTvbCQ60"
+   },
+   {
+    "id": "c26",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "What a night peds nurse ate at work",
+    "cap": "Peds nurse eats",
+    "views": 42000,
+    "foll": 141000,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/CeH4u-5gc8s",
+    "vid": "CeH4u-5gc8s"
+   },
+   {
+    "id": "c27",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "Everything eaten around a night shift",
+    "cap": "Around the shift",
+    "views": 40000,
+    "foll": 141000,
+    "k": 0,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/kJuGpLNyxGw",
+    "vid": "kJuGpLNyxGw"
+   },
+   {
+    "id": "c28",
+    "who": "Jack Brinkman",
+    "plat": "Shorts",
+    "title": "A nurse’s meal prep",
+    "cap": "Nurse meal prep",
+    "views": 46000,
+    "foll": 218000,
+    "k": 1,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/295qFu6IOWQ",
+    "vid": "295qFu6IOWQ"
+   },
+   {
+    "id": "c29",
+    "who": "Ciara Melle",
+    "plat": "Shorts",
+    "title": "Travel nurse preps breakfast",
+    "cap": "Travel nurse prep",
+    "views": 24000,
+    "foll": 141000,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/iLhzSEjLr3w",
+    "vid": "iLhzSEjLr3w"
+   },
+   {
+    "id": "c30",
+    "who": "Anna The Nurse",
+    "plat": "Shorts",
+    "title": "Food across a 12-hour shift",
+    "cap": "12 hours of food",
+    "views": 103000,
+    "foll": 550000,
+    "k": 3,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/wPqiNjhAg0s",
+    "vid": "wPqiNjhAg0s"
+   },
+   {
+    "id": "c31",
+    "who": "NurseZee",
+    "plat": "Shorts",
+    "title": "A meal prep trick for nurses",
+    "cap": "Prep trick",
+    "views": 17000,
+    "foll": 115000,
+    "k": 4,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/AH6omlw0jJE",
+    "vid": "AH6omlw0jJE"
+   },
+   {
+    "id": "c32",
+    "who": "Janelle Rohner",
+    "plat": "Shorts",
+    "title": "A nurse’s high-protein day of food at work",
+    "cap": "High-protein shift",
+    "views": 7800,
+    "foll": 72600,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/lP-WBs0tSKM",
+    "vid": "lP-WBs0tSKM"
+   }
+  ],
+  "note": "All 32 are scored, and 15 of the best have timed parts. SafiyaMarz and Brooke Loza never speak in theirs, so those two have none.",
+  "rev": 1
+ }
+]

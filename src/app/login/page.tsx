@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+import { personal } from "@/lib/mode";
 import { person } from "@/lib/user";
 import { Mark } from "../mark";
 import { Form } from "./form";
@@ -8,7 +9,8 @@ export const metadata: Metadata = { title: "Sign in to Hookbench", robots: { ind
 export const dynamic = "force-dynamic";
 
 export default async function Login({ searchParams }: { searchParams: Promise<{ new?: string }> }) {
-  const missing = ["DATABASE_URL", "BETTER_AUTH_SECRET"].filter((k) => !process.env[k]);
+  if (personal()) redirect("/app");
+  const missing = ["BETTER_AUTH_SECRET"].filter((k) => !process.env[k]);
   if (!missing.length && (await person())) redirect("/app");
   return (
     <div className="mat">

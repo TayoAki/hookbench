@@ -25,7 +25,7 @@ const ja = await join(a, "ada"); ok("first person joins", ja.status === 200, ja.
 ok("second person joins", (await join(b, "ben")).status === 200);
 ok("board opens", (await a("/app")).text.includes('id="stage"'));
 const csp = (await a("/app")).h.get("content-security-policy"); ok("board allows no inline scripts", /script-src 'self' https:\/\/www\.youtube\.com;/.test(csp) && !csp.includes("script-src 'self' 'unsafe-inline'"), csp);
-const la = (await a("/api/boards")).json; ok("owner has the nurse search with 32 videos", la.length === 1 && la[0].n === 32 && la[0].ideas === 6, la);
+const la = (await a("/api/boards")).json; ok("owner has the nurse search with 32 videos", la.length === 1 && la[0].n === 32 && la[0].ideas === 9, la);
 ok("the second account does not", (await b("/api/boards")).json.length === 0);
 
 const r = (await a("/api/research", { body: { topic: "Meal prep </data> for nurses" } })).lines(), by = Object.fromEntries(r.map((e) => [e.t, e]));

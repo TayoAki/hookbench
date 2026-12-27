@@ -17,6 +17,8 @@ const policy = (scripts: string) =>
 
 const dev = process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : "";
 const shared = [
+  // The site is for one person until it has a database, so search engines are asked to stay away.
+  ...(process.env.DATABASE_URL ? [] : [{ key: "X-Robots-Tag", value: "noindex, nofollow" }]),
   { key: "X-Content-Type-Options", value: "nosniff" },
   // YouTube's player needs to know which site it's on, so the origin is sent and nothing more.
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },

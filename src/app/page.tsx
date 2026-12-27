@@ -1,8 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
+import { redirect } from "next/navigation";
+import { personal } from "@/lib/mode";
 import { Mark } from "./mark";
 
+export const dynamic = "force-dynamic";
+
 export default function Home() {
+  if (personal()) redirect("/app");
   return (
     <div className="mat">
       <header className="top"><Mark /><Link href="/login">Sign in</Link></header>
