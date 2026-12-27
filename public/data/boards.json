@@ -55,7 +55,12 @@
     "open": {
      "v": "“Meal prep breakfast for the week for me and my husband”",
      "w": "A plain label: who they are, then what they're making",
-     "s": "Both of them hold up the finished breakfasts, laughing"
+     "s": "Both of them hold up the finished breakfasts, laughing",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     },
     "vid": "YA2OZxDzqhU",
     "secs": 62,
@@ -82,7 +87,12 @@
     "open": {
      "v": "“Meal prep with me as a night shift nurse”",
      "w": "A plain label with the same idea, in big yellow type",
-     "s": "Stands behind the finished stack, arms wide, then flings them up"
+     "s": "Stands behind the finished stack, arms wide, then flings them up",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     },
     "vid": "uwWIQ3htNbA",
     "secs": 120,
@@ -118,7 +128,12 @@
     "open": {
      "v": "“Here's everything I ate during my 12-hour night shift”",
      "w": "The same line, building up word by word in yellow",
-     "s": "Poses in scrubs with a food bag held up in each hand"
+     "s": "Poses in scrubs with a food bag held up in each hand",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     }
    },
    {
@@ -135,7 +150,12 @@
     "open": {
      "v": "“Meal prep with me as an oncology nurse who can't cook”",
      "w": "The same line, in pink and white",
-     "s": "Ties her hair up at the counter, then sets down the slow cooker"
+     "s": "Ties her hair up at the counter, then sets down the slow cooker",
+     "look": {
+      "face": 0,
+      "text": 1,
+      "thing": 0
+     }
     },
     "vid": "a3UO2zuVcWc",
     "secs": 89,
@@ -171,7 +191,12 @@
     "open": {
      "v": "“Another day, another 1 hour and 15 minute lunch break”",
      "w": "The break length in big yellow numbers, marked as timed",
-     "s": "A selfie, grinning, as she walks out into the dark"
+     "s": "A selfie, grinning, as she walks out into the dark",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     },
     "secs": 113
    },
@@ -189,7 +214,12 @@
     "open": {
      "v": "“My wife is a nurse and this is what I meal prepped for her”",
      "w": "A plain label saying who it's for",
-     "s": "Her packed lunch box from straight above, then lids going on"
+     "s": "Her packed lunch box from straight above, then lids going on",
+     "look": {
+      "face": 0,
+      "text": 1,
+      "thing": 1
+     }
     },
     "vid": "cCPA7Y7Nt1o",
     "secs": 60,
@@ -226,7 +256,12 @@
     "open": {
      "v": "Nobody talks. The words on screen tell the story",
      "w": "“Here's everything I actually eat during a 12 hour night shift”",
-     "s": "In scrubs, opens her lunch bag and pulls things out one by one"
+     "s": "In scrubs, opens her lunch bag and pulls things out one by one",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     },
     "secs": 25
    },
@@ -254,7 +289,12 @@
     "open": {
      "v": "“I used to try to eat healthy, but”, and then what went wrong",
      "w": "A plain label promising prep that's healthy and realistic",
-     "s": "Closes the lids on a counter full of finished boxes"
+     "s": "Closes the lids on a counter full of finished boxes",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     }
    },
    {
@@ -281,7 +321,76 @@
     "open": {
      "v": "“I'm about to be late for work but I wanted to show you guys”",
      "w": "A plain two-part label: his job, then meal prep",
-     "s": "Sits in scrubs behind a wall of packed food, snacks in both hands"
+     "s": "Sits in scrubs behind a wall of packed food, snacks in both hands",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
+    }
+   },
+   {
+    "id": "c3",
+    "who": "Nurse Alex",
+    "plat": "Shorts",
+    "title": "Everything he eats on a 12-hour ER shift",
+    "cap": "Everything I ate",
+    "views": 387000,
+    "foll": 3000,
+    "k": 2,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/njiJKDqmFMM",
+    "open": {
+     "v": "Says it's everything he ate on a 12-hour shift, so he doesn't pass out",
+     "w": "“Everything I ate during a 12 hour shift as a nurse”",
+     "s": "Grins in scrubs, holding his coffee up to the camera",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
+    },
+    "vid": "njiJKDqmFMM",
+    "secs": 69,
+    "norm": {
+     "on": "2026-10-13",
+     "avg": 49640,
+     "of": 20,
+     "mid": 9.8,
+     "fb": 37500,
+     "fa": 111500
+    }
+   },
+   {
+    "id": "c14",
+    "who": "Linda’s Journal",
+    "plat": "Shorts",
+    "title": "A night shift nurse’s food, start to end",
+    "cap": "Night nurse food",
+    "views": 20000,
+    "foll": 1780,
+    "k": 5,
+    "ok": true,
+    "url": "https://www.youtube.com/shorts/BAePGEy9X5g",
+    "vid": "BAePGEy9X5g",
+    "secs": 24,
+    "norm": {
+     "on": "2025-05-09",
+     "avg": 2571,
+     "of": 20,
+     "mid": 16.7,
+     "fb": 1600,
+     "fa": 1300
+    },
+    "open": {
+     "v": "Says this is what an eating schedule looks like on night shift",
+     "w": "“What I eat in a day as a night shift nurse”",
+     "s": "Unwraps a snack bar at the nurses' station and takes a bite",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     }
    }
   ],
@@ -474,6 +583,33 @@
     "t": "s",
     "x": "In scrubs, sit behind everything you packed, a snack in each hand",
     "from": "c15"
+   },
+   {
+    "id": "v14",
+    "t": "v",
+    "x": "Here's everything I actually eat during a 12-hour night shift",
+    "from": "c9",
+    "q": true
+   },
+   {
+    "id": "v15",
+    "t": "v",
+    "x": "What I eat in a day as a night shift nurse",
+    "from": "c14",
+    "q": true
+   },
+   {
+    "id": "w15",
+    "t": "w",
+    "x": "What I eat in a day as a night shift nurse",
+    "from": "c14",
+    "q": true
+   },
+   {
+    "id": "s15",
+    "t": "s",
+    "x": "In scrubs, grin and hold your coffee up to the camera",
+    "from": "c3"
    }
   ],
   "strs": [
@@ -630,9 +766,377 @@
     ],
     "from": "c15",
     "tpl": "m-if-this-then-that"
+   },
+   {
+    "id": "t13",
+    "name": "A diary with a hack in the middle",
+    "beats": [
+     "Hook",
+     "First bite",
+     "Real meal",
+     "The slump",
+     "The hack",
+     "Proof",
+     "End"
+    ],
+    "from": "c17",
+    "tpl": "m-a-diary-with-a-hack-in-the-middle"
+   },
+   {
+    "id": "t14",
+    "name": "The advice I stopped following",
+    "beats": [
+     "Hook",
+     "The advice",
+     "Why it failed",
+     "The worst part",
+     "What I do now",
+     "How long it took",
+     "Works for me"
+    ],
+    "from": "c9",
+    "tpl": "m-the-advice-i-stopped-following"
+   },
+   {
+    "id": "t15",
+    "name": "A day on a strange clock",
+    "beats": [
+     "Hook",
+     "Wake up",
+     "Honest mess",
+     "Maybe a snack",
+     "Lunch",
+     "The craving",
+     "End"
+    ],
+    "from": "c14",
+    "tpl": "m-a-day-on-a-strange-clock"
    }
   ],
   "plan": [
+   {
+    "id": "p13",
+    "title": "Everything I ate on nights, with one trick",
+    "topic": "Everything you eat on one night shift",
+    "type": "story",
+    "angle": "Day in the life",
+    "v": "v1",
+    "w": "w1",
+    "s": "s3",
+    "str": "t13",
+    "value": "Your real food for one shift, with your best trick saved for two thirds in",
+    "cta": "Try it and tell me if I'm wrong",
+    "fmt": "Voiceover",
+    "edit": "The time sits at the top in big yellow numbers and changes on each cut. One slow clip per food. Put your hook on screen from the very first frame.",
+    "keep": false,
+    "tpl": "m-a-diary-with-a-hack-in-the-middle",
+    "mix": {
+     "topic": "c17",
+     "value": "c17",
+     "cta": "c17",
+     "fmt": "c2",
+     "edit": "c19"
+    },
+    "script": "HOOK\n[Stand behind everything you packed, arms wide, then fling them up. On screen: Everything I ate during my 12-hour night shift]\nHere's everything I ate during my 12-hour night shift.\n\nFIRST BITE\n[Pull out the first snack]\nFirst up, because I never eat before work: [your first snack].\n\nREAL MEAL\n[Sit down with the real meal]\nAround [your time] I sit down for the real one: [your meal].\n\nTHE SLUMP\n[The break room clock]\nBy 3 a.m. I'm running on [your drink].\n\nTHE HACK\n[The bag of grapes, frosted]\nNow, the trick. Grapes, left in the freezer overnight. They turn into candy.\n\nPROOF\n[One grape, cut open, close up]\nLook at the middle.\n\nEND\n[Wave, still in scrubs]\nAnd [your usual snack], like always. Try the grapes and tell me if I'm wrong.",
+    "draft": {
+     "shots": [
+      {
+       "at": 0,
+       "pic": "wall-of-food",
+       "film": "Stand behind everything you packed, arms wide, then fling them up",
+       "say": "Here's everything I ate during my 12-hour night shift.",
+       "title": true,
+       "ref": {
+        "id": "c2",
+        "at": 0
+       }
+      },
+      {
+       "at": 4,
+       "pic": "counter-snack",
+       "film": "Pull out the first snack",
+       "say": "First up, because I never eat before work: [your first snack].",
+       "clock": "7:00 PM",
+       "ref": {
+        "id": "c17",
+        "at": 4
+       }
+      },
+      {
+       "at": 8,
+       "pic": "sit-down-meal",
+       "film": "Sit down with the real meal",
+       "say": "Around [your time] I sit down for the real one: [your meal].",
+       "clock": "[your time]",
+       "ref": {
+        "id": "c17",
+        "at": 22
+       }
+      },
+      {
+       "at": 13,
+       "pic": "wall-clock",
+       "film": "The break room clock",
+       "say": "By 3 a.m. I'm running on [your drink].",
+       "clock": "3:00 AM",
+       "ref": {
+        "id": "c17",
+        "at": 27
+       }
+      },
+      {
+       "at": 17,
+       "pic": "frozen-grapes",
+       "film": "The bag of grapes, frosted",
+       "say": "Now, the trick. Grapes, left in the freezer overnight. They turn into candy.",
+       "clock": "3:00 AM",
+       "ref": {
+        "id": "c17",
+        "at": 36
+       }
+      },
+      {
+       "at": 22,
+       "pic": "grape-close",
+       "film": "One grape, cut open, close up",
+       "say": "Look at the middle.",
+       "clock": "3:00 AM",
+       "ref": {
+        "id": "c17",
+        "at": 47
+       }
+      },
+      {
+       "at": 24,
+       "pic": "nurse-wave",
+       "film": "Wave, still in scrubs",
+       "say": "And [your usual snack], like always. Try the grapes and tell me if I'm wrong.",
+       "clock": "7:00 AM",
+       "ref": {
+        "id": "c17",
+        "at": 55
+       }
+      }
+     ],
+     "secs": 30
+    }
+   },
+   {
+    "id": "p14",
+    "title": "What I really eat on a night shift",
+    "topic": "Eating on nights when the usual advice fails",
+    "type": "story",
+    "angle": "Hot take",
+    "v": "v14",
+    "w": "w12",
+    "s": "s1",
+    "str": "t14",
+    "value": "The advice, why it failed you, and what you eat now",
+    "cta": "What works for you?",
+    "fmt": "Talking head",
+    "edit": "Say it to the camera, and keep one line of white text in the same spot for every shot. The time at the top in yellow once the food starts. Put your hook on screen from the very first frame.",
+    "keep": false,
+    "tpl": "m-the-advice-i-stopped-following",
+    "mix": {
+     "topic": "c9",
+     "value": "c9",
+     "cta": "c9",
+     "fmt": "c19",
+     "edit": "c19"
+    },
+    "script": "HOOK\n[In scrubs, hold up a food bag in each hand. On screen: Here's everything I actually eat during a 12-hour night shift]\nHere's everything I actually eat during a 12-hour night shift.\n\nTHE ADVICE\n[Shut the bag]\nEveryone says not to eat overnight.\n\nWHY IT FAILED\n[Go back in for a snack]\nI tried that. I was starving by [your time].\n\nTHE WORST PART\n[Open the fridge at home]\nThen I'd get home and eat [what you ate].\n\nWHAT I DO NOW\n[Eat a proper meal]\nSo now I eat like it's daytime. [Your meal] at [your time].\n[Your lunch bag, snack out]\nAnd [your snack] at 3 a.m.\n\nHOW LONG IT TOOK\n[Fill your cup]\nIt took me [how long] to figure that out.\n\nWORKS FOR ME\n[Tie your shoes]\nThis works for me. What works for you?",
+    "draft": {
+     "shots": [
+      {
+       "at": 0,
+       "pic": "bags-up",
+       "film": "In scrubs, hold up a food bag in each hand",
+       "say": "Here's everything I actually eat during a 12-hour night shift.",
+       "title": true,
+       "ref": {
+        "id": "c17",
+        "at": 0
+       }
+      },
+      {
+       "at": 4,
+       "pic": "counter-closed",
+       "film": "Shut the bag",
+       "say": "Everyone says not to eat overnight.",
+       "ref": {
+        "id": "c9",
+        "at": 4
+       }
+      },
+      {
+       "at": 7,
+       "pic": "counter-snack",
+       "film": "Go back in for a snack",
+       "say": "I tried that. I was starving by [your time].",
+       "ref": {
+        "id": "c9",
+        "at": 9
+       }
+      },
+      {
+       "at": 11,
+       "pic": "fridge-boxes",
+       "film": "Open the fridge at home",
+       "say": "Then I'd get home and eat [what you ate].",
+       "ref": {
+        "id": "c9",
+        "at": 13
+       }
+      },
+      {
+       "at": 15,
+       "pic": "sit-down-meal",
+       "film": "Eat a proper meal",
+       "say": "So now I eat like it's daytime. [Your meal] at [your time].",
+       "clock": "[your time]",
+       "ref": {
+        "id": "c9",
+        "at": 17
+       }
+      },
+      {
+       "at": 20,
+       "pic": "bag-at-night",
+       "film": "Your lunch bag, snack out",
+       "say": "And [your snack] at 3 a.m.",
+       "clock": "3:00 AM"
+      },
+      {
+       "at": 23,
+       "pic": "water-fill",
+       "film": "Fill your cup",
+       "say": "It took me [how long] to figure that out.",
+       "ref": {
+        "id": "c9",
+        "at": 19
+       }
+      },
+      {
+       "at": 27,
+       "pic": "tie-shoes",
+       "film": "Tie your shoes",
+       "say": "This works for me. What works for you?",
+       "ref": {
+        "id": "c9",
+        "at": 21
+       }
+      }
+     ],
+     "secs": 31
+    }
+   },
+   {
+    "id": "p15",
+    "title": "What I eat in a day, on a night shift clock",
+    "topic": "A full day of eating when lunch is at 2 a.m.",
+    "type": "story",
+    "angle": "Day in the life",
+    "v": "v15",
+    "w": "w15",
+    "s": "s15",
+    "str": "t15",
+    "value": "Normal meals at strange hours, so people compare them with their own day",
+    "cta": "Tell me your weirdest lunch hour",
+    "fmt": "Voiceover",
+    "edit": "Every shot opens on the time, in big yellow numbers, with the food's name under it. Two to four seconds each. Put your hook on screen from the very first frame.",
+    "keep": false,
+    "tpl": "m-a-day-on-a-strange-clock",
+    "mix": {
+     "topic": "c14",
+     "value": "c14",
+     "cta": "c19",
+     "fmt": "c17",
+     "edit": "c14"
+    },
+    "script": "HOOK\n[In scrubs, grin and hold your coffee up to the camera. On screen: What I eat in a day as a night shift nurse]\nWhat I eat in a day as a night shift nurse.\n\nWAKE UP\n[Your drink in the cup holder, parked]\nI wake up at [your time]. First thing is [your drink].\n\nHONEST MESS\n[Eat it straight out of the bag]\nThen [what you grab]. No plate.\n\nMAYBE A SNACK\n[The treat on the break room table]\nMaybe [a snack]. Maybe two.\n\nLUNCH\n[Sit down with the real meal]\nLunch is at [your odd hour], and it's [your meal].\n\nTHE CRAVING\n[The vending machine, lights low]\nBy 3 a.m. all I want is [your craving].\n\nEND\n[Sit down at home, still in scrubs]\nHome, [last bite], bed. Tell me your weirdest lunch hour.",
+    "draft": {
+     "shots": [
+      {
+       "at": 0,
+       "pic": "coffee-up",
+       "film": "In scrubs, grin and hold your coffee up to the camera",
+       "say": "What I eat in a day as a night shift nurse.",
+       "title": true,
+       "ref": {
+        "id": "c3",
+        "at": 0
+       }
+      },
+      {
+       "at": 5,
+       "pic": "car-breakfast",
+       "film": "Your drink in the cup holder, parked",
+       "say": "I wake up at [your time]. First thing is [your drink].",
+       "clock": "[wake-up time]",
+       "ref": {
+        "id": "c14",
+        "at": 2
+       }
+      },
+      {
+       "at": 10,
+       "pic": "counter-snack",
+       "film": "Eat it straight out of the bag",
+       "say": "Then [what you grab]. No plate.",
+       "clock": "[your time]",
+       "ref": {
+        "id": "c14",
+        "at": 7
+       }
+      },
+      {
+       "at": 12,
+       "pic": "treat",
+       "film": "The treat on the break room table",
+       "say": "Maybe [a snack]. Maybe two.",
+       "clock": "[your time]",
+       "ref": {
+        "id": "c14",
+        "at": 12
+       }
+      },
+      {
+       "at": 14,
+       "pic": "sit-down-meal",
+       "film": "Sit down with the real meal",
+       "say": "Lunch is at [your odd hour], and it's [your meal].",
+       "clock": "[your odd hour]",
+       "ref": {
+        "id": "c14",
+        "at": 14
+       }
+      },
+      {
+       "at": 18,
+       "pic": "vending",
+       "film": "The vending machine, lights low",
+       "say": "By 3 a.m. all I want is [your craving].",
+       "clock": "3:00 AM",
+       "ref": {
+        "id": "c14",
+        "at": 18
+       }
+      },
+      {
+       "at": 22,
+       "pic": "sofa-scrubs",
+       "film": "Sit down at home, still in scrubs",
+       "say": "Home, [last bite], bed. Tell me your weirdest lunch hour.",
+       "clock": "[home time]",
+       "ref": {
+        "id": "c14",
+        "at": 22
+       }
+      }
+     ],
+     "secs": 26
+    }
+   },
    {
     "id": "p11",
     "title": "A week of breakfasts for two",
@@ -1016,7 +1520,7 @@
     "edit": "Relaxed pace. Ingredients pop up in yellow as you name them, white captions for the rest. Soft light and real kitchen sound, no music.",
     "keep": false,
     "tpl": "m-the-plan-for-people-who-hate-it",
-    "script": "HOOK\n[Tie your hair up at the counter, slow cooker waiting. On screen: Meal prep with me as an oncology nurse who can't cook]\nMeal prep with me as an oncology nurse who can't cook.\n\nPROMISE\n[Two recipe cards, from above]\nTwo recipes. That's all I make for [number] shifts.\n\nRECIPE ONE\n[Ingredients popping up one by one]\nChicken, a jar of salsa, a can of black beans, corn.\n[Lid on, turn the dial]\nAll of it in the slow cooker. Four hours on high, until the chicken hits 165.\n\nTEMPTATION\n[Your phone, open on a delivery app]\nOn shift, everyone orders [what your unit orders]. This is how I say no. Most of the time.\n\nPERMISSION\n[Your treat, on the break room table]\nI still get [your treat]. I'm not a robot.\n\nRECIPE TWO\n[The muffin tin, close up]\nBreakfast is egg cups. Eggs, spinach, cheese, cottage cheese. 350 for about 25 minutes.\n\nQUICK TIP\n[Crumble the frozen bag]\nFreeze the spinach first. It crumbles right in, and you stop throwing it away.\n\nMY MISTAKE\n[Brush the empty tin]\nGrease the pan. I forgot once, and [what happened].\n\nEASY SIDES\n[Two bags out of the freezer]\nFrozen rice, frozen veg. I will not be taking questions.\n\nTAKEAWAY\n[Finished boxes in the fridge]\nIt doesn't have to be pretty. It has to be there at 3 a.m.\n[In scrubs, bag in hand]\nSave this for your next three in a row.",
+    "script": "HOOK\n[Tie your hair up at the counter, slow cooker waiting. On screen: Meal prep with me as an oncology nurse who can't cook]\nMeal prep with me as an oncology nurse who can't cook.\n\nPROMISE\n[Two recipe cards, from above]\nTwo recipes. That's all I make for [number] shifts.\n\nRECIPE ONE\n[Ingredients popping up one by one]\nChicken, a jar of salsa, a can of black beans, corn.\n[Lid on, turn the dial]\nAll in the slow cooker, four hours on high, until the chicken hits 165.\n\nTEMPTATION\n[Your phone, open on a delivery app]\nOn shift, everyone orders [what your unit orders]. This is how I say no.\n\nPERMISSION\n[Your treat, on the break room table]\nI still get [your treat]. I'm not a robot.\n\nRECIPE TWO\n[The muffin tin, close up]\nBreakfast is egg cups. Eggs, spinach, cheese, cottage cheese. 350 for about 25 minutes.\n\nQUICK TIP\n[Crumble the frozen bag]\nFreeze the spinach first. It crumbles right in, and you stop throwing it away.\n\nMY MISTAKE\n[Brush the empty tin]\nGrease the pan. I forgot once, and [what happened].\n\nEASY SIDES\n[Two bags out of the freezer]\nFrozen rice, frozen veg. I will not be taking questions.\n\nTAKEAWAY\n[Finished boxes in the fridge]\nIt doesn't have to be pretty. It has to be there at 3 a.m.\n[In scrubs, bag in hand]\nSave this for your next three in a row.",
     "draft": {
      "shots": [
       {
@@ -1055,21 +1559,21 @@
        "at": 14,
        "pic": "slow-cooker",
        "film": "Lid on, turn the dial",
-       "say": "All of it in the slow cooker. Four hours on high, until the chicken hits 165.",
+       "say": "All in the slow cooker, four hours on high, until the chicken hits 165.",
        "tag": "4 hours, 165°F inside"
       },
       {
-       "at": 21,
+       "at": 20,
        "pic": "delivery-app",
        "film": "Your phone, open on a delivery app",
-       "say": "On shift, everyone orders [what your unit orders]. This is how I say no. Most of the time.",
+       "say": "On shift, everyone orders [what your unit orders]. This is how I say no.",
        "ref": {
         "id": "c5",
         "at": 18
        }
       },
       {
-       "at": 28,
+       "at": 25,
        "pic": "treat",
        "film": "Your treat, on the break room table",
        "say": "I still get [your treat]. I'm not a robot.",
@@ -1079,7 +1583,7 @@
        }
       },
       {
-       "at": 32,
+       "at": 29,
        "pic": "muffin-tin",
        "film": "The muffin tin, close up",
        "say": "Breakfast is egg cups. Eggs, spinach, cheese, cottage cheese. 350 for about 25 minutes.",
@@ -1090,7 +1594,7 @@
        }
       },
       {
-       "at": 38,
+       "at": 35,
        "pic": "frozen-spinach",
        "film": "Crumble the frozen bag",
        "say": "Freeze the spinach first. It crumbles right in, and you stop throwing it away.",
@@ -1100,7 +1604,7 @@
        }
       },
       {
-       "at": 44,
+       "at": 41,
        "pic": "grease-pan",
        "film": "Brush the empty tin",
        "say": "Grease the pan. I forgot once, and [what happened].",
@@ -1110,7 +1614,7 @@
        }
       },
       {
-       "at": 48,
+       "at": 45,
        "pic": "freezer-bags",
        "film": "Two bags out of the freezer",
        "say": "Frozen rice, frozen veg. I will not be taking questions.",
@@ -1120,7 +1624,7 @@
        }
       },
       {
-       "at": 52,
+       "at": 49,
        "pic": "fridge-boxes",
        "film": "Finished boxes in the fridge",
        "say": "It doesn't have to be pretty. It has to be there at 3 a.m.",
@@ -1130,13 +1634,13 @@
        }
       },
       {
-       "at": 58,
+       "at": 55,
        "pic": "nurse-bag",
        "film": "In scrubs, bag in hand",
        "say": "Save this for your next three in a row."
       }
      ],
-     "secs": 62
+     "secs": 59
     }
    },
    {
@@ -1771,33 +2275,6 @@
   "pos": {},
   "pool": [
    {
-    "id": "c3",
-    "who": "Nurse Alex",
-    "plat": "Shorts",
-    "title": "Everything he eats on a 12-hour ER shift",
-    "cap": "Everything I ate",
-    "views": 387000,
-    "foll": 3000,
-    "k": 2,
-    "ok": true,
-    "url": "https://www.youtube.com/shorts/njiJKDqmFMM",
-    "open": {
-     "v": "Says it's everything he ate on a 12-hour shift, so he doesn't pass out",
-     "w": "“Everything I ate during a 12 hour shift as a nurse”",
-     "s": "Grins in scrubs, holding his coffee up to the camera"
-    },
-    "vid": "njiJKDqmFMM",
-    "secs": 69,
-    "norm": {
-     "on": "2026-10-13",
-     "avg": 49640,
-     "of": 20,
-     "mid": 9.8,
-     "fb": 37500,
-     "fa": 111500
-    }
-   },
-   {
     "id": "c4",
     "who": "SafiyaMarz",
     "plat": "Shorts",
@@ -1836,7 +2313,12 @@
     "open": {
      "v": "Invites you to prep with her for her 12-hour shifts, and jokes that you know the drill",
      "w": "“Meal prep with me as a nurse”",
-     "s": "Sets each ingredient down on the counter, one at a time"
+     "s": "Sets each ingredient down on the counter, one at a time",
+     "look": {
+      "face": 0,
+      "text": 1,
+      "thing": 1
+     }
     },
     "vid": "7R02ouQBPF0",
     "secs": 42,
@@ -1917,7 +2399,12 @@
     "open": {
      "v": "Calls out nurses who need a meal for their next three shifts",
      "w": "“12 hour shift meal prep”",
-     "s": "The lid comes off a full, steaming pan"
+     "s": "The lid comes off a full, steaming pan",
+     "look": {
+      "face": 0,
+      "text": 1,
+      "thing": 1
+     }
     }
    },
    {
@@ -1944,34 +2431,12 @@
     "open": {
      "v": "Says his wife's a nurse, and they were short on time this week",
      "w": "“Meal prep for a nurse”",
-     "s": "Finished boxes from straight above, then lids going on"
-    }
-   },
-   {
-    "id": "c14",
-    "who": "Linda’s Journal",
-    "plat": "Shorts",
-    "title": "A night shift nurse’s food, start to end",
-    "cap": "Night nurse food",
-    "views": 20000,
-    "foll": 1780,
-    "k": 5,
-    "ok": true,
-    "url": "https://www.youtube.com/shorts/BAePGEy9X5g",
-    "vid": "BAePGEy9X5g",
-    "secs": 24,
-    "norm": {
-     "on": "2025-05-09",
-     "avg": 2571,
-     "of": 20,
-     "mid": 16.7,
-     "fb": 1600,
-     "fa": 1300
-    },
-    "open": {
-     "v": "Says this is what an eating schedule looks like on night shift",
-     "w": "“What I eat in a day as a night shift nurse”",
-     "s": "Unwraps a snack bar at the nurses' station and takes a bite"
+     "s": "Finished boxes from straight above, then lids going on",
+     "look": {
+      "face": 0,
+      "text": 1,
+      "thing": 1
+     }
     }
    },
    {
@@ -1998,7 +2463,12 @@
     "open": {
      "v": "Says meal prep is the only thing that gets her through a work week",
      "w": "“Nurse work week meal prep”",
-     "s": "A chef's kiss over the finished boxes"
+     "s": "A chef's kiss over the finished boxes",
+     "look": {
+      "face": 1,
+      "text": 1,
+      "thing": 0
+     }
     }
    },
    {
@@ -2296,6 +2766,6 @@
    }
   ],
   "note": "31 of the 32 are scored against their creator's usual views. One is too new to score. SafiyaMarz and Brooke Loza never speak in theirs, so those two have no timed parts.",
-  "rev": 5
+  "rev": 6
  }
 ]

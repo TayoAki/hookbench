@@ -15,9 +15,10 @@ Pushing to `main` puts the change live.
 4. Put the biggest hits in `vids`, one for each idea, at most 2 per creator. The rest go in `pool`.
 5. For every hit, write a template with 5 to 12 timed parts. Use its transcript, or the text on screen if nobody talks.
 6. Write one idea for each of the biggest hits. **Nothing is made up.** Its three hooks, its structure and its first shot all come from that one video. Every idea needs all seven parts (topic, hooks, value, angle and structure, CTA, format, editing style) and a script that follows the video's parts in order.
-7. Draw a draft for every video (see "Drafts" below).
-8. Add a forecast for every video (see "Forecasts" below).
-9. Add the board to `public/data/boards.json` and the templates to `public/data/templates.json`. Run `npm run check`, then commit and push.
+7. **Then mix.** Add about 3 videos marked `mix` that take each piece from whichever hit did it best, going by `parts` in `odds.json`. Name the source of every piece: `mix: { topic, value, cta, fmt, edit }`, plus each hook's and structure's `from`. Keep the pieces about one subject, so it still makes sense as a video. Put mixes first in `plan`.
+8. Draw a draft for every video (see "Drafts" below).
+9. Add a forecast for every video (see "Forecasts" below).
+10. Add the board to `public/data/boards.json` and the templates to `public/data/templates.json`. Run `npm run check`, then commit and push.
 
 ## Rules for the data
 
@@ -73,6 +74,16 @@ A change to the method stays only if it lowers `miss` on creators it hasn't seen
 - After posting, a real save rate does help. In 452 TikToks, videos under 0.7x their creator's usual save rate hit 13 times in 100, and the rest 22.
 
 The person's own results are in their browser (`hookbench:me`, `hookbench:log`), and the page feeds them into the models. They aren't in this repo. If they share them in chat, use them, but don't commit them.
+
+## Which pieces work
+
+`parts` in `odds.json` rates pieces of a video, by comparing each hit with a miss by the same creator from around the same time. `scripts/parts.mjs` does the sums. The page adds each piece to the forecast (`add`, in log odds), so swapping a piece changes the odds.
+
+- **Keep every video to 60 seconds.** It's the clearest result so far. Over a minute hit 10 times in 100, and the same creator's nearest shorter video 20 (168 pairs, luck 0.009). `npm run check` stops a longer one.
+- **Open on a face, with the words up from the first frame** (35% of hits, 27% of misses). Don't open on food or a box with nobody in the shot (25% against 32%). Put this in `open.look`: `face`, `text` and `thing`, each 1 or 0, going by the first frame.
+- Together, the pieces picked the hit out of a pair 64 times in 100, on creators left out of the learning. The first-shot pieces were picked from ten, so expect a little less.
+- No clear difference: talking or not, how fast it cuts, bright or dark, food held up to the camera.
+- Not measured: value and calls to action. That needs transcripts from both hits and misses. YouTube started refusing requests after about 1,000 lookups in an hour, so collect slowly, over days, and stop when it says no.
 
 ## Drafts
 

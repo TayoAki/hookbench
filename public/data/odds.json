@@ -501,6 +501,24 @@
      "n": 75,
      "saves": 2.9,
      "shares": 0.5
+    },
+    "p13": {
+     "like": "what I eat",
+     "n": 80,
+     "saves": 4.6,
+     "shares": 0.7
+    },
+    "p14": {
+     "like": "what I eat",
+     "n": 80,
+     "saves": 4.6,
+     "shares": 0.7
+    },
+    "p15": {
+     "like": "what I eat",
+     "n": 80,
+     "saves": 4.6,
+     "shares": 0.7
     }
    }
   },
@@ -585,6 +603,33 @@
     "hit": 16,
     "rest": 13,
     "luck": 0.418
+   },
+   "p13": {
+    "like": "what nurses eat on a shift",
+    "kind": "p1",
+    "n": 133,
+    "creators": 36,
+    "hit": 21,
+    "rest": 10,
+    "luck": 0.05
+   },
+   "p14": {
+    "like": "what nurses eat on a shift",
+    "kind": "p1",
+    "n": 133,
+    "creators": 36,
+    "hit": 21,
+    "rest": 10,
+    "luck": 0.05
+   },
+   "p15": {
+    "like": "what nurses eat on a shift",
+    "kind": "p1",
+    "n": 133,
+    "creators": 36,
+    "hit": 21,
+    "rest": 10,
+    "luck": 0.05
    }
   },
   "picks": 60,
@@ -650,6 +695,46 @@
      0.57
     ]
    ]
+  },
+  "parts": {
+   "pairs": 151,
+   "creators": 61,
+   "right": 64,
+   "long": {
+    "hit": 10,
+    "rest": 20,
+    "pairs": 168,
+    "luck": 0.009
+   },
+   "face": {
+    "hits": 35,
+    "misses": 27,
+    "luck": 0.041
+   },
+   "thing": {
+    "hits": 25,
+    "misses": 32,
+    "luck": 0.083
+   },
+   "talk": {
+    "hit": 13,
+    "rest": 10,
+    "luck": 0.434
+   },
+   "slow": {
+    "hit": 22,
+    "rest": 16,
+    "pairs": 153,
+    "luck": 0.168
+   },
+   "add": {
+    "short": 0.22,
+    "long": -0.51,
+    "face": 0.18,
+    "noface": -0.07,
+    "thing": -0.28,
+    "nothing": 0.12
+   }
   }
  }
 }

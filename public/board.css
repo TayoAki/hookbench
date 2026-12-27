@@ -132,3 +132,4 @@ dialog textarea{width:100%;min-height:270px;border:1.5px solid var(--rule);borde
 .src .was{display:block;margin:4px 0 0;color:var(--soft);font-size:15px;line-height:1.4}.src .was b{font-weight:600;color:var(--ink)}.built{margin:6px 0 12px;color:var(--soft)}
 .odds .now{border-left:4px solid #ffcb45;padding:2px 0 2px 12px;margin:10px 0}
 #db td:nth-child(n+2){white-space:nowrap}
+.rate{display:block;margin:6px 0 4px;padding:6px 10px;background:#f1f5f4;border-left:3px solid #b9cbcf;font-size:15px;line-height:1.4;color:var(--soft)}.rate strong{color:var(--ink);font-weight:600}.rate.up{border-color:#5f9c4c}.rate.up strong{color:#2c6e49}.rate.down{border-color:#c4452f}.rate.down strong{color:#b23a22}.src .rate{margin:4px 0 14px}.was.from{margin:4px 0 0;color:var(--soft);font-size:15px}

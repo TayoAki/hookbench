@@ -25,6 +25,7 @@ for (const b of boards) {
     const v = b.vids.find((x) => x.id === h.from);
     need(v, `${at}: ${h.id} has no source. Every hook and structure needs a video on the board`);
     need(!v || (v.norm?.avg > 0 && v.views / v.norm.avg >= 2), `${at}: ${h.id} comes from a video that didn't reach 2x its creator's usual`);
+    need(!v || h.t !== "s" || v.open?.look, `${at}: ${h.id} needs open.look for video ${h.from}: face, text and thing in the first frame`);
     need(!v || !h.t || v.open?.[h.t], `${at}: ${h.id} needs video ${h.from} to say how it really opens (open.${h.t})`);
   }
   for (const p of b.plan) {
@@ -32,7 +33,10 @@ for (const b of boards) {
     const said = [p.v, p.w].map((k) => b.hooks.find((h) => h.id === k)).filter((h) => h?.q);
     need(said.length, `${at}: "${p.title}" needs its video's real opening line, word for word (q: true)`);
     need(said.every((h) => h.x.split(/\s+/).length < 15), `${at}: "${p.title}" quotes too much. Keep the exact line under 15 words`);
-    need(new Set([...from, b.strs.find((s) => s.id === p.str)?.from]).size === 1, `${at}: "${p.title}" should take its hooks and structure from one video`);
+    const all = new Set([...from, b.strs.find((s) => s.id === p.str)?.from]);
+    if (p.mix) { const put = ["topic", "value", "cta", "fmt", "edit"]; need(put.every((x) => b.vids.some((v) => v.id === p.mix[x])), `${at}: "${p.title}" is a mix, so every piece needs the video it comes from (${put})`); need(new Set([...all, ...Object.values(p.mix)]).size >= 2, `${at}: "${p.title}" is called a mix but uses one video`); }
+    else need(all.size === 1, `${at}: "${p.title}" should take its hooks and structure from one video, or be marked as a mix`);
+    need(p.draft?.secs <= 60, `${at}: "${p.title}" runs over a minute, and longer videos hit half as often`);
     const has = (list, id, t) => list.some((x) => x.id === id && (!t || x.t === t));
     need(has(b.hooks, p.v, "v") && has(b.hooks, p.w, "w") && has(b.hooks, p.s, "s") && has(b.strs, p.str), `${at}: "${p.title}" points at a missing hook or structure`);
     need(p.title && p.value && p.angle && p.cta && p.fmt && p.edit && p.script && ["edu", "story", "auth"].includes(p.type), `${at}: "${p.title}" is missing one of its seven parts or its script`);
@@ -57,7 +61,7 @@ for (const [id, o] of Object.entries(odds)) {
   need(o.at.every((t, i) => !i || t > o.at[i - 1]), `${at}: the marks in "at" should go up`);
   for (const r of o.hooks) try { new RegExp(r, "i"); } catch { need(false, `${at}: a hook pattern doesn't work: ${r}`); }
   for (const k of o.pick) need(k.id && k.name && o.hooks[k.at] && k.hit >= 0 && k.rest >= 0, `${at}: hook style ${k.id} is missing something`);
-  need(o.unseen > 0 && o.tested > 0 && o.top?.length === 2 && o.settle?.at.length > 3 && ["afterHit", "twoOfThree", "remakeHit", "remakeMiss"].every((k) => o.heat?.[k]?.hit >= 0 && o.heat[k].rest >= 0) && o.test.length >= 3 && o.test.every((t) => t.every((n) => n >= 0 && n <= 100)), `${at}: it needs a test on creators it didn't learn from`);
+  need(o.unseen > 0 && o.tested > 0 && o.top?.length === 2 && o.settle?.at.length > 3 && o.parts?.right > 0 && Object.values(o.parts.add).length === 6 && Object.values(o.parts.add).every(Number.isFinite) && ["afterHit", "twoOfThree", "remakeHit", "remakeMiss"].every((k) => o.heat?.[k]?.hit >= 0 && o.heat[k].rest >= 0) && o.test.length >= 3 && o.test.every((t) => t.every((n) => n >= 0 && n <= 100)), `${at}: it needs a test on creators it didn't learn from`);
   need(Number.isFinite(o.typical.skew) && Number.isFinite(o.typical.form) && Number.isFinite(o.typical.sd) && o.typical.heat?.length === 8, `${at}: typical numbers are missing`);
   for (const [k, i] of Object.entries(o.ideas)) need(b?.plan.some((p) => p.id === k) && o.topics.includes(i.kind ?? k) && i.like && i.n > 0 && i.hit >= 0 && i.rest >= 0 && i.luck > 0 && i.luck <= 1 && o.bench.ideas[k]?.saves >= 0, `${at}: idea ${k} doesn't add up`);
 }
