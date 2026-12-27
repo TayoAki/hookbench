@@ -17,6 +17,18 @@ So each idea is one winning video as a template (its structure, its parts and it
 - With three posts each, call it a clear win only at about 3x the others. Smaller gaps can be luck.
 - When the person shares results, use them to choose the next winners to templatize. Don't argue the odds with them, and don't add theory they didn't ask for.
 
+## The experiment
+
+The goal is a 50% chance, then a 90% chance, of a hit. The pass marks were set on December 27, 2026, before any results. Don't move them.
+
+What already happened, for creators in the data (`batch` in `odds.json`): at least one hit in 57% of runs of 5 posts and 72% of runs of 9, on this topic and under a minute. Across all videos it was 84% of runs of 18 and 94% of runs of 24. Nine versions of one video did about as well as nine different ones (52% against 59%, only 28 creators).
+
+1. **Three templates, nine ways each** (27 trial reels). Pass: 7 or more hits. At the average rate of 13%, luck does that 5 times in 100. A hit is double the average of the trial reels.
+2. **Remake the three winners** (9 posts: share each one, plus two new takes). Pass: 4 or more hits. Luck does that 2 times in 100. If the true rate is 50%, it passes 75 times in 100, so repeat it before giving up on a near miss.
+3. **Call it early.** Follow new Shorts from public feeds, from their first hours to 7 days. Set the rule on half of the creators and test it on the other half. Pass: 9 in 10 calls come true, over about 100 calls. This needs the person's yes before anything runs by itself.
+
+Finding out whether one thing doubles the hit rate takes about 145 posts of each version. Comparing views takes about 31 of each. So use rounds of nine to find winners, not to prove why they won.
+
 ## When asked to research a topic
 
 1. Break the topic into 6 subtopics. Find 5 questions people really ask, with links.
